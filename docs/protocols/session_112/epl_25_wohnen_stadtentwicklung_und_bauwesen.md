@@ -1,0 +1,64 @@
+# Wohnen, Stadtentwicklung und Bauwesen
+
+## Sitzungs-Metadaten
+- **Sitzung:** 112. Sitzung
+- **Datum:** 2026-11-26
+- **Tagesordnungspunkt (TOP):** Epl 25
+- **Originaltitel:** 112. Sitzung vom 26.11.2026. TOP Epl 25: Wohnen, Stadtentwicklung und Bauwesen
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=YhQBQib-kZ4)
+
+## Kurzzusammenfassung
+Die Debatte im Deutschen Bundestag konzentrierte sich auf den Haushaltsentwurf für das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen. Die Fraktionen diskutierten intensiv über die Mittelvergabe für sozialen Wohnungsbau, Wohngeld, Städtebauförderung und die geplante Bundeswohnungsbaugesellschaft. Während die Koalitionsfraktionen die Erhöhung der Mittel und geplante Maßnahmen als Fortschritt werteten, kritisierte die Opposition die inadequacy der Ausgaben, die fortbestehenden Probleme bei bezahlbarem Wohnraum sowie haushaltspolitische Bedenken.
+
+## Kernaussagen und Positionen der Fraktionen
+- **AfD**:
+  - Kritisiert den Haushalt als Paradebeispiel einer dysfunktionalen Regierung, insbesondere aufgrund hoher Ausgabenreste und des Umgangs mit dem Wohngeld.
+  - Bemängelt die fehlende Umsetzung von Haushaltsgrundsätzen wie Jährlichkeit und Klarheit.
+  - Lehnt die geplante Bundeswohnungsbaugesellschaft ab und plädiert stattdessen für die Reduzierung von Überregulierung im Baubereich.
+  - Kritisiert die als "Gigantomanie" bezeichneten staatlichen Bauprojekte als verschwenderisch.
+  - Betont die Notwendigkeit, Leistungsträger zu entlasten und CO2-Steuer sowie überflüssige Bauauflagen abzuschaffen.
+- **SPD**:
+  - Hebt die gestiegenen Mittel für sozialen Wohnungsbau, das Programm "Junges Wohnen" und die Förderung von Genossenschaften hervor.
+  - Betont, dass keine Haushalte im kommenden Jahr weniger Wohngeld erhalten werden.
+  - Stellt die Investition in lebenswerte Nachbarschaften und die Stärkung regionaler Entwicklungskonzepte in den Vordergrund.
+  - Unterstützt die geplante Bundeswohnungsbaugesellschaft, betont aber die Notwendigkeit eines überzeugenden Konzepts.
+- **Bündnis 90/Die Grünen**:
+  - Kritisiert, dass das Wohngeld eingefroren wird und keine vollständige Rücknahme der ursprünglich geplanten Kürzungen erfolgt, was eine schleichende Kürzung darstelle.
+  - Bemängelt das Ausbleiben von Maßnahmen zur besseren Mieterstruktur und kritisiert die Rolle der Regierung im Zusammenhang mit Vonovia.
+  - Stellt die Finanzierungslage der Bundesanstalt für Immobilienaufgaben (BIMA) infrage und kritisiert die Ziehung von Mitteln aus dem Klimafonds.
+  - Fordert mehr Geld für klimafeste Gebäude und die Klimaanpassung von Kommunen.
+- **CDU/CSU**:
+  - Betont die Bedeutung des Haushalts für junge Menschen, Familien und die Schaffung von Eigentum.
+  - Hebt die Aufstockung von Förderprogrammen im sozialen Wohnungsbau und die Verlängerung des Programms EH 55 Plus hervor.
+  - Kritisiert die linksgerichtete Ausrichtung der CDU und die Übernahme von Ideen aus der "sozialistischen Mottenkiste" durch die Koalition.
+  - Unterstützt die Städtebauförderung und betont die Wichtigkeit der Förderung von Genossenschaften und altersgerechtem Umbau.
+  - Kritisiert die hohen Baukosten und fordert eine Vereinfachung und Beschleunigung von Genehmigungsverfahren.
+- **Die Linke**:
+  - Stellt die steigenden Wohnkosten und deren Auswirkungen auf die finanzielle Belastung der Menschen in den Mittelpunkt.
+  - Kritisiert die Bundesregierung für die vermeintlichen Kürzungen beim Wohngeld und die unzureichenden Mittel.
+  - Fordert ein großes Investitionsprogramm in gemeinnützigen Wohnungsbau und einen bundesweiten Mietendeckel.
+  - Stellt die Pläne für die Bundeswohnungsbaugesellschaft infrage und fordert mehr Klarheit über deren Ausrichtung.
+
+## Chronologischer Debattenverlauf
+- **[00:00:00](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=0s)** - **Sitzungsbeginn / Einleitung**: Die Sitzung wird eröffnet und die Aussprache zum Tagesordnungspunkt 25 (Haushalt für Wohnen, Stadtentwicklung und Bauwesen) beginnt.
+- **[00:28](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=28s)** - **Eröffnungsrede (AfD)**: Der Abgeordnete Thomas Ladzinski (AfD) eröffnet die Debatte mit einer scharfen Kritik am Haushaltsentwurf. Er bemängelt hohe Ausgabenreste, die dysfunktionale Arbeitsweise des Ministeriums und die "Chaos-Reform" beim Wohngeld, die er als "haushaltspolitischer Voodoo-Tanz" bezeichnet. Er kritisiert auch die geplante Bundeswohnungsbaugesellschaft und fordert stattdessen die Reduzierung von Überregulierung.
+- **[08:19](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=8m19s)** - **Redebeitrag (SPD)**: Der Abgeordnete Norbert Stüber (SPD) hebt die Investitionen in den sozialen Wohnungsbau, die Förderung von Genossenschaften und die Sicherstellung, dass niemand weniger Wohngeld erhält, hervor. Er bedankt sich für die konstruktiven Haushaltsberatungen und betont die Wichtigkeit des sozialen Wohnungsbaus als Fundament der Wohnungspolitik.
+- **[12:36](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=12m36s)** - **Redebeitrag (Bündnis 90/Die Grünen)**: Die Abgeordnete Lisa Paus (Bündnis 90/Die Grünen) kritisiert, dass das Wohngeld eingefroren wird und die Kürzungen nicht vollständig zurückgenommen wurden, was eine schleichende Kürzung darstelle. Sie fordert eine Anhebung der Heizkostenkomponente und bemängelt die fehlenden Mieterschutzmaßnahmen. Sie kritisiert auch die Pläne zur Bundeswohnungsbaugesellschaft und die Unterstützung Vonovias.
+- **[18:47](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=18m47s)** - **Redebeitrag (CDU/CSU)**: Der Abgeordnete Jan Metzler (CDU/CSU) hebt die Bedeutung des Haushalts für bezahlbaren Wohnraum und die Lebensqualität in Städten und Gemeinden hervor. Er betont die Aufstockung der Mittel für sozialen Wohnungsbau, das Programm "Junges Wohnen" und die Städtebauförderung. Er dankt allen Beteiligten für die konstruktive Zusammenarbeit.
+- **[26:09](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=26m09s)** - **Redebeitrag (Die Linke)**: Der Abgeordnete Sascha Wagner (Die Linke) konstatiert, dass bezahlbares Wohnen eine der dringendsten sozialen Fragen sei. Er kritisiert die Prioritäten der Bundesregierung beim Wohngeld und fordert ein großes Investitionsprogramm in gemeinnützigen Wohnungsbau sowie einen Mietendeckel.
+- **[31:15](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=31m15s)** - **Bundesministerin für Wohnen, Stadtentwicklung und Bauwesen**: Bundesministerin Verena Hoppert (SPD) gratuliert zu ihrem Geburtstag und bedankt sich für die konstruktiven Haushaltsberatungen. Sie betont, dass bezahlbares Wohnen eine Priorität der Regierung bleibe und hebt die Mittel für Wohngeld, sozialen Wohnungsbau und das Programm "Junges Wohnen" hervor. Sie kündigt an, dass der Bund selbst mit anpacken werde und stellt die Mittel für die Bundeswohnungsbaugesellschaft vor.
+- **[36:16](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=36m16s)** - **Kurzintervention (Bündnis 90/Die Grünen)**: Die Abgeordnete Hanna Steinmüller (Bündnis 90/Die Grünen) fragt nach dem Zeitplan für ein fundiertes Konzept der Bundesbaugesellschaft. Die Ministerin antwortet, dass das Konzept in den letzten Zügen sei.
+- **[37:07](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=37m07s)** - **Redebeitrag (AfD)**: Der Abgeordnete Sebastian Münzenmaier (AfD) kritisiert die Regierung für ihre Wohnungspolitik und spricht von einer "handfesten Wohnungskrise", die durch Import von Flüchtlingen und steigende Nachfrage verschärft werde. Er wirft der Ministerin "vertödelt, verzögert und versagt" vor und kritisiert die Mittel für die Bundeswohnungsbaugesellschaft.
+- **[40:21](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=40m21s)** - **Redebeitrag (CDU/CSU)**: Der Abgeordnete Stefan Stracke (CDU/CSU) vergleicht den Bauhaushalt mit einem Seismographen und betont die Notwendigkeit, junge Menschen und Familien beim Wohneigentum zu unterstützen. Er hebt die Verlängerung des Programms EH 55 Plus und den Bauturbo hervor.
+- **[51:00](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=51m00s)** - **Redebeitrag (AfD)**: Die Abgeordnete Hanna Steinmüller (AfD) kritisiert die fortbestehenden Probleme trotz der Rücknahme von Wohngeldkürzungen und hebt die Kürzungen bei der BIMA hervor. Sie bemängelt das Fehlen von Geldern für altersgerechten Umbau und die mangelnde Barrierefreiheit.
+- **[52:49](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=52m49s)** - **Redebeitrag (Die Linke)**: Die Abgeordnete Karin Lay (Die Linke) kritisiert die Wohnungssuche in deutschen Großstädten und die unzureichenden Maßnahmen des Haushaltsentwurfs. Sie fordert ein Investitionsprogramm in gemeinnützigen Wohnungsbau und einen bundesweiten Mietendeckel.
+- **[57:13](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=57m13s)** - **Redebeitrag (SPD)**: Der Abgeordnete Ezra Limbacher (SPD) betont, dass extreme Positionen das Land nicht voranbrächten. Er hebt die Notwendigkeit hervor, schneller und kostengünstiger zu bauen und stellt die Investitionen in den sozialen Wohnungsbau sowie die geplante Bundeswohnungsbaugesellschaft als gute Grundlage dar. Er betont auch die Bedeutung des ländlichen Raums.
+- **[01:00:16](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h00m16s)** - **Redebeitrag (AfD)**: Der Abgeordnete Stefan Bandner (AfD) kritisiert die als "Gigantomanie" bezeichneten staatlichen Bauprojekte und die Verschwendung von Steuergeldern. Er kritisiert die SPD für ihre Politik und die Förderung von "abgehalfterten Genossen".
+- **[01:03:49](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h03m49s)** - **Redebeitrag (CDU/CSU)**: Der Abgeordnete Axel Knörig (CDU/CSU) betont die Bedeutung des Haushalts für die Schaffung von Wohnraum, insbesondere für Studierende und Auszubildende. Er hebt die Förderung von Eigenheimen und den Bauturbo hervor. Er kritisiert die Pläne der Linken bezüglich Enteignungen.
+- **[01:10:23](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h10m23s)** - **Redebeitrag (Bündnis 90/Die Grünen)**: Die Abgeordnete Silvia Rietenberg (Bündnis 90/Die Grünen) lobt die Städtebauförderung für die Schaffung von Gemeinschaftsorten, kritisiert aber das Hin und Her beim Wohngeld und das Fehlen von Mitteln für Klimaanpassung. Sie fordert eine stärkere Investition in dauerhaft bezahlbares Wohnen.
+- **[01:14:07](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h14m07s)** - **Redebeitrag (SPD)**: Der Abgeordnete Hendrik Wollmann (SPD) betont die Generationengerechtigkeit in der Wohnungspolitik und hebt die Sicherstellung des Wohngeldes, die Förderung des sozialen Wohnungsbaus und des Programms "Junges Wohnen" hervor. Er betont die Bedeutung der Städtebauförderung für die Lebensqualität in Städten und Gemeinden.
+- **[01:28:11](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h28m11s)** - **Redebeitrag (AfD)**: Der Abgeordnete Volker Scheurell (AfD) kritisiert die Politik der Regierung als wirtschaftsschädigend und betont die Notwendigkeit, Leistungsträger zu entlasten. Er lehnt die CO2-Steuer ab und fordert die Abschaffung von Geldverbrennung und Staatsfirmen.
+- **[01:35:14](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h35m14s)** - **Redebeitrag (SPD)**: Die Abgeordnete Angelika Glöckner (SPD) betont, dass die Rücknahme der Wohngeldkürzungen ein Erfolg der parlamentarischen Arbeit sei. Sie hebt die Bedeutung des sozialen Wohnungsbaus und der Förderung genossenschaftlichen Wohnens hervor und dankt allen Beteiligten für die Zusammenarbeit.
+- **[01:39:00](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h39m00s)** - **Redebeitrag (AfD)**: Der Abgeordnete Otto Strasser (AfD) kritisiert die Wohnungspolitik als gescheitert und die geplanten Maßnahmen als unzureichend. Er betont die Notwendigkeit konsequenten staatlichen Handelns gegen Schrottimmobilien und Sozialleistungsbetrug und lehnt Mietendeckel und Enteignungen ab.
+- **[01:42:04](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h42m04s)** - **Schlusswort (CDU/CSU)**: Der Abgeordnete Dr. Jan Marco Luczak (CDU/CSU) fasst die Debatte zusammen und betont die schwierige haushalterische Lage. Er hebt die Erfolge des Bauturbos und die Bedeutung der Baugesetzbuchnovelle hervor. Er äußert sich vorsichtig zur Bundeswohnungsbaugesellschaft und betont die Notwendigkeit, die Baukosten zu senken, insbesondere durch den Gebäudetyp E.
+- **[01:48:26](https://www.youtube.com/watch?v=YhQBQib-kZ4&t=01h48m26s)** - **Abstimmung**: Der Einzelplan 25 (Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen) wird mit den Stimmen der Unionsfraktion und der SPD-Fraktion angenommen, während die AfD, Bündnis 90/Die Grünen und Die Linke dagegen stimmen. Anschließend wird der Einzelplan 10 (Bundesministerium für Landwirtschaft, Ernährung und Heimat) aufgerufen.
