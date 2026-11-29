@@ -1,0 +1,230 @@
+{
+  "synthesis": "Die Debatte um den Bundeshaushalt 2027 im Bundestag war geprägt von scharfen Gegensätzen zwischen den Fraktionen. Während die Regierungsparteien die Notwendigkeit von Investitionen in Sozialleistungen, Infrastruktur und Verteidigung betonten, kritisierten Oppositionsparteien wie die AfD und Die Linke die Höhe der Schulden und die Ausgabenpolitik. Abgeordnete der CDU/CSU und FDP äußerten sich differenzierter, forderten teils mehr Ausgabenkritik oder Strukturreformen, verteidigten aber auch notwendige Investitionen. Externe Äußerungen spiegeln diese Debatten wider, wobei einige Abgeordnete ihre im Plenum geäußerten Positionen in Pressemitteilungen oder Interviews bekräftigten und ihre Kritik oder Unterstützung des Haushalts begründeten.",
+  "sources": [
+    {
+      "name": "Gerte",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Katrin Michel",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont die Notwendigkeit von Investitionen in den Zoll zur Bekämpfung von Abgabenbetrug und Geldwäsche, inklusive KI-gestützter Ermittlungsarbeit und automatisiertem Datenaustausch. Sie hebt hervor, dass Deutschland über Jahre zu wenig investiert habe und der aktuelle Haushalt diesen Investitionsstau auflöse.",
+      "source_title": "Bundeshaushalt 2027: Investieren, reformieren und jeden Euro auf seine Wirkung prüfen | SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Leon Eckert",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Kritisiert die Haushaltsplanung der Regierung scharf, bezeichnet sie als 'klapprige Bretterbude' mit 'morschen Stellen' und bemängelt das Verschieben von Problemen in die Zukunft. Insbesondere kritisiert er die Kürzung des Ansatzes für das Grundsicherungsgeld als 'aberwitzige Behauptung'.",
+      "source_title": "Bundestag beschließt Ausgaben von 555,94 Milliarden Euro für 2027",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Jannik Buri",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont die Notwendigkeit, das Ausgabenwachstum von der Wirtschaftsleistung zu entkoppeln und Sozialversicherungsbeiträge zu stabilisieren. Er hebt die Herausforderungen und den Druck hervor, unter dem das Land steht, und spricht sich für eine ehrliche Kommunikation über Zielkonflikte aus.",
+      "source_title": "Haushalt 2027: Mehr als ein Drittel des Haushalts für Arbeit und Soziales",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Tamara Matzi",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Kritisiert den Haushalt als 'Politik der Verelendung' und bemängelt Kürzungen bei Rente, Pflege und Grundsicherung. Sie fordert Investitionen in soziale und ökologische Bereiche und bezeichnet den Haushalt als 'Politik gegen die eigene Bevölkerung'.",
+      "source_title": "Haushalt 2027: Politik gegen die eigene Bevölkerung - Fraktion Die Linke im Bundestag",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Alexander Schweizer",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass Arbeit das Fundament der Gesellschaft ist und der Sozialstaat stabilisiert wurde. Er spricht von Schutz und Chancen und der Notwendigkeit, den Arbeitsmarkt angesichts globaler Herausforderungen neu zu gestalten, und verteidigt die Investitionen in Arbeitsmarktpolitik und Rente.",
+      "source_title": "Bundeshaushalt 2027: Mehr als ein Drittel des Haushalts für Arbeit und Soziales",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Peter Brunnhof",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Johannes Winkel",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Kritisiert die Haushaltsplanung der Bundesregierung als 'auf Dauer nicht tragfähig' und warnt vor einer Finanzpolitik in die falsche Richtung. Er bemängelt ungebremste Ausgaben und äußert die Sorge, dass es 'gar keine Grenzen mehr' gäbe.",
+      "source_title": "JU-Chef keilt bei „Lanz“ gegen die Regierung: „Es gibt gar keine Grenzen mehr. Wir geben Geld ohne Ende aus“ - Tagesspiegel",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ricarda Lang",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Steffen Bilger",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Stellt die neuen Finanzierungsmodelle für die Verkehrsinfrastruktur vor und betont die Rekordinvestitionen in Straße, Schiene und Wasserstraßen. Er hebt die Bedeutung einer leistungsfähigen Infrastruktur für Wirtschaft und Wohlstand hervor und verteidigt die Kreditfähigkeit der Autobahn GmbH.",
+      "source_title": "Verkehrsetat bleibt größter Investitionshaushalt - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Mark BiDutsch",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Anja Trofchafzig",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Stefan Seitler",
+      "party": "fraktionslos",
+      "found": false,
+      "statement": "Kritisiert die mangelnde Transparenz des Ministeriums und die fehlende langfristige Finanzierungsperspektive für die Schiene. Er fordert eine stärkere Finanzierung der Seehäfen durch den Bund.",
+      "source_title": "Bundestag | Aktuelle Themen - opinioiuris.de",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Daniel Kölbe",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Thomas Stefan",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Pascal Reddig",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Fordert eine Neuausrichtung der Finanzpolitik und mehr Ausgabenkritik, um den Bundeshaushalt zu stabilisieren. Er betont die Notwendigkeit einer strukturell nachhaltigen und generationengerechten Neuausrichtung, statt nur auf Übergangslösungen zu setzen.",
+      "source_title": "Vor Koalitionsausschuss - CDU-Politiker Reddig warnt vor \"Glaubwürdigkeitskrise\" - Deutschlandfunk",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Stefan Brandner",
+      "party": "AfD",
+      "found": true,
+      "statement": "Greift die Politik der Bundesregierung scharf an und wirft ihr 'sozialpolitische Bankrotterklärung' und 'Karneval der Bigotterie' vor. Er kritisiert Ausgaben für Migration und bezeichnet die Unterstützung für Selenski als 'Geschenke'.",
+      "source_title": "BRANDNER AfD LASHES OUT! FINAL ROUND IN THE BUDGET DISPUTE - YouTube",
+      "url": "https://www.youtube.com/watch?v=h62f4l9RjR0",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Wolfgang Wier",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Julia Verlinten",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Vincens Glaser",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Karl Philipsenrat",
+      "party": "FDP",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Isabel Klein Matori",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Michael Meister",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Oliver Pöpsel",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Michael Espendiller",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisiert den Bundeshaushalt als 'Volksverdummung' und betont, dass 'nur beim Bürger gespart' werde. Er wirft der Koalition 'Verfassungswidrige Buchungstricks' vor und fordert eine ehrlichere Haushaltspolitik.",
+      "source_title": "Dr. Michael Espendiller, MdB — Haushaltspolitischer Sprecher der AfD-Bundestagsfraktion",
+      "url": "https://michael-espendiller.de/",
+      "platform": "Website"
+    }
+  ]
+}
