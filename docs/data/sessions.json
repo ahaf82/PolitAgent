@@ -1,5 +1,18 @@
 [
   {
+    "id": "Zu_yos4WKpw",
+    "title": "113. Sitzung des Bundestages – LIVE",
+    "session": 113,
+    "date": "2026-11-27",
+    "top": "N/A",
+    "topic": "113. Sitzung des Bundestages – Debatte über den Bundeshaushalt 2027",
+    "summary_path": "protocols/session_113/top_unknown_113_sitzung_des_bundestages_live.md",
+    "documents_path": "protocols/session_113/top_unknown_113_sitzung_des_bundestages_live_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=Zu_yos4WKpw",
+    "processed_at": "2026-11-29T08:02:08.101580"
+  },
+  {
     "id": "rRjmwiKazJs",
     "title": "111. Sitzung, EPL 04, 22: Bundes­kanzler und Bundes­kanzler­amt",
     "session": 111,
@@ -8,9 +21,48 @@
     "topic": "Debatte über den Bundeshaushalt: Bundeskanzler und Bundeskanzleramt",
     "summary_path": "protocols/session_111/top_unknown_111_sitzung_epl_04_22_bundes_kanzler_und_bundes_ka.md",
     "documents_path": null,
-    "speakers_path": null,
+    "speakers_path": "protocols/session_111/top_unknown_111_sitzung_epl_04_22_bundes_kanzler_und_bundes_ka_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=rRjmwiKazJs",
     "processed_at": "2026-11-28T08:05:59.520642"
+  },
+  {
+    "id": "ahVSbrxJzEg",
+    "title": "Einzelplan on repeat 🔂",
+    "session": 0,
+    "date": "2026-11-27",
+    "top": "N/A",
+    "topic": "Einzelpläne auf Wiederholung 🔂",
+    "summary_path": "protocols/session_unknown/top_unknown_einzelplan_on_repeat.md",
+    "documents_path": "protocols/session_unknown/top_unknown_einzelplan_on_repeat_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=ahVSbrxJzEg",
+    "processed_at": "2026-11-29T08:01:25.166413"
+  },
+  {
+    "id": "Db_uR7_Fh5M",
+    "title": "Da ist er nun: Der Bundeshaushalt 2027 ist beschlossen.",
+    "session": 0,
+    "date": "2026-11-27",
+    "top": "N/A",
+    "topic": "Bundeshaushalt 2027 Verabschiedet",
+    "summary_path": "protocols/session_unknown/top_unknown_da_ist_er_nun_der_bundeshaushalt_2027_ist_beschlos.md",
+    "documents_path": "protocols/session_unknown/top_unknown_da_ist_er_nun_der_bundeshaushalt_2027_ist_beschlos_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=Db_uR7_Fh5M",
+    "processed_at": "2026-11-29T08:02:23.743758"
+  },
+  {
+    "id": "OIcD7xq4b_c",
+    "title": "Pssst 🤫 Das ist dieses Jahr das geheime Codewort im Bundestag.",
+    "session": 0,
+    "date": "2026-11-27",
+    "top": "N/A",
+    "topic": "Pssst 🤫 Das geheime Codewort im Bundestag für dieses Jahr",
+    "summary_path": "protocols/session_unknown/top_unknown_pssst_das_ist_dieses_jahr_das_geheime_codewort_im_.md",
+    "documents_path": "protocols/session_unknown/top_unknown_pssst_das_ist_dieses_jahr_das_geheime_codewort_im__documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=OIcD7xq4b_c",
+    "processed_at": "2026-11-29T08:03:32.442764"
   },
   {
     "id": "EvfLbashIcg",
@@ -24,6 +76,19 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=EvfLbashIcg",
     "processed_at": "2026-11-28T08:05:33.916086"
+  },
+  {
+    "id": "YhQBQib-kZ4",
+    "title": "112. Sitzung vom 26.11.2026. TOP Epl 25: Wohnen, Stadtentwicklung und Bauwesen",
+    "session": 112,
+    "date": "2026-11-26",
+    "top": "Epl 25",
+    "topic": "Wohnen, Stadtentwicklung und Bauwesen",
+    "summary_path": "protocols/session_112/epl_25_wohnen_stadtentwicklung_und_bauwesen.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_112/epl_25_wohnen_stadtentwicklung_und_bauwesen_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=YhQBQib-kZ4",
+    "processed_at": "2026-11-29T08:01:07.546962"
   },
   {
     "id": "szrmYKy1Rzo",

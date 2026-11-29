@@ -1,0 +1,185 @@
+{
+  "synthesis": "Die Debatte im Bundestag zum Thema Wohnen, Stadtentwicklung und Bauwesen zeigte unterschiedliche Positionen der Abgeordneten. Während die Regierungsparteien die Haushaltsmittel und die geplanten Maßnahmen zur Schaffung von bezahlbarem Wohnraum lobten, übte die Opposition scharfe Kritik an der Effizienz und Prioritätensetzung der Regierung. Externe Aussagen der Abgeordneten spiegeln diese Debatten wider: Die AfD kritisiert die Ausgaben und die geplante Bundeswohnungsbaugesellschaft, während die SPD die Anstrengungen zur Schaffung von bezahlbarem Wohnraum betont. Bündnis 90/Die Grünen äußern Bedenken bezüglich der Wohngeldanpassungen und der Klimaschutzförderung, während CDU/CSU die Schaffung von Wohneigentum hervorhebt. Die Linke fordert stärkere Investitionen in den gemeinnützigen Wohnungsbau und einen bundesweiten Mietendeckel.",
+  "sources": [
+    {
+      "name": "Thomas Ladzinski",
+      "party": "AfD",
+      "found": false,
+      "statement": "Kritisiert den Bauhaushalt als Paradebeispiel für Dysfunktionalität und bemängelt hohe Ausgabenreste sowie die unzureichende Finanzierung des Wohngeldes. Er lehnt zudem das \"Ideologieprojekt\" einer staatlichen Wohnungsbaugesellschaft ab und fordert stattdessen Bürgerentlastung.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Norbert Stüber",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass die parlamentarischen Beratungen den Haushalt verbessert hätten und hebt die Investitionen in sozialen Wohnungsbau, Genossenschaftsförderung und das Wohngeld hervor. Er stellt sicher, dass niemand weniger Wohngeld erhalten wird.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Lisa Paus",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Kritisiert, dass das Wohngeld trotz steigender Energiekosten eingefroren und damit schleichend gekürzt werde. Sie bemängelt auch fehlende Konzepte für die geplante Bundesbaugesellschaft und die Sorge um Konzerne wie Vonovia.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Jan Metzler",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont die Notwendigkeit einer guten Mittelausstattung für Wohnungsbau und Städtebauförderung und hebt die Schwerpunkte des Einzelplans 25 hervor, darunter den sozialen Wohnungsbau.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Sascha Wagner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Beschreibt die steigenden Wohnkosten als finanzielle Belastungsprobe und kritisiert die Bundesregierung für widersprüchliche Prioritäten beim Wohngeld sowie mangelnde Investitionen in den gemeinnützigen Wohnungsbau. Er fordert ein großes Investitionsprogramm und einen bundesweiten Mietendeckel.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Verena Hubertz",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass bezahlbares Wohnen eine Priorität der Regierung bleibt, kein Haushalt weniger Wohngeld erhält und die Mittel für den sozialen Wohnungsbau steigen. Sie stellt die neue Bundeswohnungsbaugesellschaft und ihre Finanzierung vor.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Hanna Steinmüller",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Stellt eine Kurzintervention zur Bundesbaugesellschaft und fragt nach einem fundierten Konzept und Zeitplan, da sie als Berichterstatterin für bezahlbares Wohnen der Grünen Bundestagsfraktion agiert.",
+      "source_title": "Wer baut? Wer entscheidet? Wer wohnt? – Perspektiven auf Bauen, Wohnen und Gleichberechtigung | Bundestagsfraktion Bündnis 90/Die Grünen",
+      "url": "https://www.gruene-bundestag.de/unsere-politik/unsere-ziele/wohnen-stadtentwicklung-bauwesen/wer-baut-wer-entscheidet-wer-wohnt-perspektiven-auf-bauen-wohnen-und-gleichberechtigung",
+      "platform": "Presse"
+    },
+    {
+      "name": "Sebastian Münzenmaier",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisiert die Realität steigender Mieten und die Politik der Regierung, stellt das Wohngeld in Frage und kritisiert die geplante Bundeswohnungsbaugesellschaft. Er wirft der Regierung falsche Prioritäten vor.",
+      "source_title": "Rents are exploding, construction costs are soaring! - Sebastian Münzenmaier - YouTube",
+      "url": "https://www.youtube.com/watch?v=YhQBQib-kZ4",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Stefan Stracke",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Beschreibt den Haushalt als Seismographen für Lebensqualität und hebt die gute Mittelausstattung, die Förderung des sozialen Wohnungsbaus und die Verlängerung des EH 55 Plus Programms hervor. Er kritisiert die Linken für ihre Enteignungsfantasien.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Karin Lay",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Beschreibt die Wohnungsnot und Unzufriedenheit mit dem Haushaltsentwurf und kritisiert die Mittel für den sozialen Wohnungsbau sowie die sinkende Zahl von Sozialwohnungen. Sie fordert ein Investitionsprogramm in gemeinnützige Wohnungen.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ezra Limbacher",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont die Bedeutung von bezahlbarem Wohnraum und einer vernünftigen Wohnungspolitik, hebt die Investitionen in den sozialen Wohnungsbau und die Bundeswohnungsbaugesellschaft hervor und spricht sich für die Belange ländlicher Regionen aus.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Stefan Bandner",
+      "party": "AfD",
+      "found": false,
+      "statement": "Kritisiert die \"Gigantomanie\" bei Bauprojekten des Bundes und die Verschwendung von Steuergeldern. Er verurteilt die Politik der Koalition und fordert Entlastung der Leistungsträger, Abschaffung der CO2-Steuer und Streichung von Staatsfirmen.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Axel Knörig",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Erörtert die Auswirkungen des Haushalts auf verschiedene Lebensphasen, betont die Bedeutung von Eigentum und die Förderung des sozialen Wohnungsbaus. Er ist stellvertretender Vorsitzender des Ausschusses für Wohnen, Stadtentwicklung, Bauwesen und Kommunen.",
+      "source_title": "AG Wohnen, Stadtentwicklung, Bauwesen - CDU/CSU-Fraktion im Deutschen Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Silvia Rietenberg",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Lobte die Städtebauförderung als Mittel zur Stärkung des gesellschaftlichen Zusammenhalts, kritisierte jedoch die Unsicherheit bezüglich des Wohngeldes und die mangelnden Investitionen in Klimaanpassung.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Hendrik Wollmann",
+      "party": "SPD",
+      "found": false,
+      "statement": "Beschreibt die Wohnungspolitik als Frage der Generationengerechtigkeit und hebt die Sicherstellung des Wohngeldes sowie die Investitionen in sozialen Wohnungsbau und das Programm \"Junges Wohnen\" hervor. Er betont die Bedeutung der Städtebauförderung für die Lebensqualität.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Olaf Hilmer",
+      "party": "AfD",
+      "found": false,
+      "statement": "Kritisiert die steigenden Baukosten und Mieten sowie die Staatsverschuldung und verurteilt die geplante Bundeswohnungsbaugesellschaft. Er fordert die Abschaffung der \"staatlichen Abzocke\".",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Volker Scheurell",
+      "party": "AfD",
+      "found": false,
+      "statement": "Verweigert die Zustimmung zum Haushaltsplan und kritisiert die Politik der Regierung als wirtschaftlichen Untergang. Er betont die Notwendigkeit, Leistungsträger zu entlasten und die CO2-Steuer abzuschaffen.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Angelika Glöckner",
+      "party": "SPD",
+      "found": false,
+      "statement": "Erklärt, dass die Kürzungen beim Wohngeld moderat ausgefallen seien, was finanzielle Sicherheit für Rentner und Alleinerziehende bedeute. Sie dankt allen Beteiligten für die gute Zusammenarbeit.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Otto Strasser",
+      "party": "AfD",
+      "found": false,
+      "statement": "Kritisiert die Wohnungskrise und die Reaktion der Regierung mit mehr \"Staatsknete\" und Bürokratie. Er bezweifelt die Wirksamkeit des Bauturbos und fordert konsequentes staatliches Handeln gegen Schrottimmobilien.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Jan Marco Luczak",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Fasst die haushalterische Lage zusammen, hebt die Erfolge des Bauturbos und die Bedeutung der Neugestaltung der Förderprogramme hervor. Er betont die Notwendigkeit einer schlanken und staatsfernen Bundeswohnungsbaugesellschaft.",
+      "source_title": "7,85 Milliarden Euro für Bauministerin Hubertz - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}

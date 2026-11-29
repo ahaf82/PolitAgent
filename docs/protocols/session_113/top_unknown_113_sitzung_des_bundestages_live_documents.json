@@ -1,0 +1,101 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Antrag: Schlanker Staat statt Kostenexplosion – Beamtenzahl und Pensionslasten senken",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 21/9415",
+      "title": "Änderungsantrag zum Haushaltsbegleitgesetz 2027",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9415&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/7860",
+      "title": "Gesetzentwurf (Ausschussfassung)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7860&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/8534",
+      "title": "Gesetzentwurf (Ausschussfassung)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F8534&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/9408",
+      "title": "Beschlussempfehlung: Gesetzentwurf in Ausschussfassung annehmen",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9408&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 20/12345",
+      "title": "Kleine Anfrage: Umbau der Tierhaltung",
+      "url": "https://dserver.bundestag.de/btd/20/123/2012345.pdf",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 20/12507",
+      "title": "Antwort der Bundesregierung auf die Kleine Anfrage (Drucksache 20/12345)",
+      "url": "https://dserver.bundestag.de/btd/20/125/2012507.pdf",
+      "type": "Unterrichtung"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Deutsche Bundestag hat den Bundeshaushalt für 2027 mit Ausgaben von 555,94 Milliarden Euro in namentlicher Abstimmung beschlossen. Die Einzelpläne 11 (Arbeit und Soziales) und 12 (Verkehr) wurden ebenfalls angenommen.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?idx=all&date=2026-11-27",
+    "overall_result": {
+      "ja": 317,
+      "nein": 260,
+      "enthaltung": 0,
+      "nicht_abgegeben": 0
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 203,
+        "nein": 2,
+        "enthaltung": 0,
+        "nicht_abgegeben": 3
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 131,
+        "enthaltung": 0,
+        "nicht_abgegeben": 19
+      },
+      {
+        "faction": "SPD",
+        "ja": 112,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 77,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 49,
+        "enthaltung": 0,
+        "nicht_abgegeben": 15
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 1,
+        "nein": 1,
+        "enthaltung": 0,
+        "nicht_abgegeben": 1
+      }
+    ]
+  }
+}

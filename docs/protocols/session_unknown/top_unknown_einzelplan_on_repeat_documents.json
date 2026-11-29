@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Schlanker Staat statt Kostenexplosion – Beamtenzahl und Pensionslasten senken",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 20/12345",
+      "title": "Umbau der Tierhaltung",
+      "url": "https://dserver.bundestag.de/btd/20/123/2012345.pdf",
+      "type": "Kleine Anfrage"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Die Debatte befasste sich mit der Beratung des Haushaltsgesetzes, bei der Einzelpläne des Gesetzes einzeln zur Abstimmung gestellt werden, bevor am Freitag die Schlussabstimmung über das gesamte Haushaltsgesetz stattfindet. Konkret wurde Einzelplan 02 zur Abstimmung aufgerufen, der den Deutschen Bundestag und seine Verwaltung betrifft. Da keine namentliche Abstimmung stattfand, ist der Verfahrensstand die Beratung und Überweisung der Einzelpläne.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": []
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "synthesis": "Die externen Äußerungen der im Bundestag zu diesem Thema aufgetretenen Abgeordneten spiegeln die kontroversen Debatten um den Bundeshaushalt 2027 wider. Insbesondere die AfD, vertreten durch Tino Chrupalla und Alice Weidel, übt scharfe Kritik an der Neuverschuldung und den Ausgaben der Regierung, bezeichnet den Haushalt als \"Schulden- und Verschwendungshaushalt\" und fordert drastische Kürzungen sowie eine Neubewertung der Ausgaben für die Ukraine. Bundeskanzler Friedrich Merz (CDU/CSU) verteidigt den Haushaltsentwurf als \"vertretbar unter den gegebenen Umständen\" und mahnt zur Sparsamkeit, während er die Notwendigkeit von Investitionen in Verteidigung und Infrastruktur betont. Die SPD, vertreten durch Dr. Matthias Miersch und Dr. Wiebke Esdar, hebt die Leistung bei der Schließung des Haushaltslochs hervor und betont die Notwendigkeit von Kompromissen sowie der Entlastung von Familien und einkommensschwachen Haushalten, wobei Miersch auch eine Debatte über höhere Steuern für Vermögen anstößt. Die Grünen, vertreten durch Britta Haßelmann und Dr. Anton Hofreiter, kritisieren den Haushalt als \"unseriös\" und beanstanden insbesondere Kürzungen im Klima- und Transformationsfonds, während sie gleichzeitig die Unterstützung der Ukraine verteidigen.",
+  "sources": [
+    {
+      "name": "Tino Chrupalla",
+      "party": "AfD",
+      "found": true,
+      "statement": "Chrupalla kritisiert die Rekordverschuldung und Ausgabensucht der Regierung scharf. Er bezeichnet den Haushalt als \"reine Schuldenorgie\" und fordert eine Normenkontrollklage, da er den Haushalt für nicht verfassungsgemäß hält.",
+      "source_title": "AfD-Co-Chef Chrupalla fordert Klage gegen Bundeshaushalt 2027",
+      "url": "https://www.onvista.de/news/2026/11-25-afd-co-chef-chrupalla-fordert-klage-gegen-bundeshaushalt-2027-0-20-26580390",
+      "platform": "Presse"
+    },
+    {
+      "name": "Friedrich Merz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Merz verteidigt den Haushaltsentwurf als \"vertretbar unter den gegebenen Umständen\" und mahnt die Bürger zu Sparsamkeit, da \"wir nicht mehr alles mit Steuergeld bezahlen können\". Er betont die Notwendigkeit von Investitionen in Verteidigung und Infrastruktur.",
+      "source_title": "Merz (CDU) defends 2027 budget, calls for citizen austerity as AfD criticizes spending squeeze - OSNA.FM",
+      "url": "https://osna.fm/72160,merz-cdu-defends-2027-budget-calls-for-citizen-austerity-as-afd-criticizes-spending-squeeze/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Britta Haßelmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Haßelmann bezeichnet den Haushalt als \"unseriös\" und kritisiert das \"Rumgehampel\" bei der Stromsteuer. Sie verteidigt die Unterstützung der Ukraine und nennt die Haltung der AfD dazu \"beschämend\".",
+      "source_title": "Grünen-Fraktionschefin: Haushalt so unseriös wie nie zuvor - ARIVA.DE",
+      "url": "https://www.ariva.de/news/gruenen-fraktionschefin-haushalt-so-unserioes-wie-nie-zuvor-12219918",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Matthias Miersch",
+      "party": "SPD",
+      "found": true,
+      "statement": "Miersch hebt die Schließung eines Haushaltslochs von 34 Milliarden Euro als \"Wahnsinnsleistung\" hervor und betont die Notwendigkeit von Kompromissen. Er fordert eine Debatte über die Einnahmesituation und höhere Steuern für große Vermögen.",
+      "source_title": "Matthias Miersch Slams Division & Backs 2027 Budget, Aid & Security In Bundestag Speech! | AC14 - YouTube",
+      "url": "https://www.youtube.com/watch?v=d97zbHPyw38&vl=en",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Alice Weidel",
+      "party": "AfD",
+      "found": false,
+      "statement": "Weidel bezeichnet den Haushalt als \"Horrorhaushalt\" und \"Dokument des Sozialismus\", kritisiert die Ausgabenpolitik und fordert die Beendigung der Militärhilfe für die Ukraine sowie strengere Migrationskontrollen.",
+      "source_title": "Weidel spricht von 'Horrorhaushalt'",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Wiebke Esdar",
+      "party": "SPD",
+      "found": true,
+      "statement": "Esdar verteidigt die im Haushaltsentwurf vorgesehene Neuverschuldung und betont, dass diese vor allem durch sinnvolle Investitionen in die Bundeswehr zustande kommt. Sie hebt hervor, dass Deutschland im Vergleich der G7-Staaten den geringsten Schuldenstand hat.",
+      "source_title": "Bundeshaushalt 2027 - SPD-Fraktionsvize Esdar verteidigt Schuldenaufnahme",
+      "url": "https://www.deutschlandfunk.de/spd-fraktionsvize-esdar-verteidigt-schuldenaufnahme-100.html",
+      "platform": "Presse"
+    },
+    {
+      "name": "Andreas Audretsch",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Sören Pellmann",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Anton Hofreiter",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Gregor Gysi",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Kerstin Radomski",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Jörn König",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Sonja Eichwede",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Leon Eckert",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Christian Görke",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

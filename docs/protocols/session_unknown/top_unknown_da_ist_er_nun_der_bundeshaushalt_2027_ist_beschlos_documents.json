@@ -1,0 +1,143 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/7300",
+      "title": "Entwurf eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027 - HG 2027)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7300&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/7302",
+      "title": "Unterrichtung der Bundesregierung über die Stellungnahme des Bundesrates und die Gegenäußerung der Bundesregierung zu dem Entwurf eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7302&rows=25",
+      "type": "Unterrichtung"
+    },
+    {
+      "number": "Drucksache 21/7650",
+      "title": "Entwurf eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027) - Drucksache 21/7300 - Anlage gemäß § 28 Absatz 3 der Bundeshaushaltsordnung",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7650&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9002",
+      "title": "N/A",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9002&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9032",
+      "title": "N/A",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9032&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9061",
+      "title": "N/A",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9061&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9062",
+      "title": "N/A",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9062&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9063",
+      "title": "Bericht des Haushaltsausschusses (8. Ausschuss) zu dem Gesetzentwurf der Bundesregierung",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9063&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/9301",
+      "title": "N/A",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9301&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9415",
+      "title": "Änderungsantrag der Fraktion Bündnis 90/Die Grünen zum Haushaltsbegleitgesetz 2027",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9415&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 21/7860",
+      "title": "Gesetzentwurf der Bundesregierung: Entwurf eines Gesetzes zur Änderung haushaltsrechtlicher Vorschriften und zur Erhöhung der Schuldenbremse",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7860&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/8534",
+      "title": "N/A",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F8534&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Schlanker Staat statt Kostenexplosion - Beamtenzahl und Pensionslasten senken",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 21/9392",
+      "title": "Entschließungsantrag der Abgeordneten Dr. Sebastian Schäfer, Jamila Schäfer, Lisa Paus u.a. und der Fraktion BÜNDNIS 90/DIE GRÜNEN",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9392&rows=25",
+      "type": "Antrag"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Gesetzentwurf zum Bundeshaushalt 2027 wurde in namentlicher Abstimmung angenommen. Ein Änderungsantrag der Fraktion Bündnis 90/Die Grünen zum Haushaltsbegleitgesetz 2027 wurde abgelehnt.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?id=706704",
+    "overall_result": {
+      "ja": 317,
+      "nein": 260,
+      "enthaltung": 0,
+      "nicht_abgegeben": 53
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 203,
+        "nein": 2,
+        "enthaltung": 0,
+        "nicht_abgegeben": 3
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 131,
+        "enthaltung": 0,
+        "nicht_abgegeben": 19
+      },
+      {
+        "faction": "SPD",
+        "ja": 112,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 77,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 49,
+        "enthaltung": 0,
+        "nicht_abgegeben": 15
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 1,
+        "nein": 1,
+        "enthaltung": 0,
+        "nicht_abgegeben": 1
+      }
+    ]
+  }
+}
