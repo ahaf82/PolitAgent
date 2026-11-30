@@ -1,0 +1,119 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Antrag: Schlanker Staat statt Kostenexplosion - Beamtenzahl und Pensionslasten senken",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 21/9415",
+      "title": "Änderungsantrag zum Haushaltsbegleitgesetz 2027",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9415&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/7860",
+      "title": "Gesetzentwurf über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7860&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/8534",
+      "title": "Beschlussempfehlung zum Haushaltsbegleitgesetz 2027",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F8534&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/9408",
+      "title": "Beschlussempfehlung zur Annahme des Haushaltsgesetzes 2027 in Ausschussfassung",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9408&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/9061",
+      "title": "Haushaltsgesetz 2027 - Einzelplan 04, Geschäftsbereich des Bundeskanzlers und des Bundeskanzleramts (Haushaltsausschussfassung)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9061&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9062",
+      "title": "Haushaltsgesetz 2027 - Einzelplan 04, Geschäftsbereich des Bundeskanzlers und des Bundeskanzleramts (Haushaltsausschussfassung)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9062&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/9063",
+      "title": "Haushaltsgesetz 2027 - Einzelplan 04, Geschäftsbereich des Bundeskanzlers und des Bundeskanzleramts (Haushaltsausschussfassung)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9063&rows=25",
+      "type": "Anderes"
+    },
+    {
+      "number": "Drucksache 21/7300",
+      "title": "Entwurf eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7300&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/7302",
+      "title": "Bundeshaushalt 2027",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7302&rows=25",
+      "type": "Unterrichtung"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Deutsche Bundestag hat den Bundeshaushalt für 2027 in namentlicher Abstimmung mit 317 Ja-Stimmen gegen 267 Nein-Stimmen beschlossen. Ein Änderungsantrag der Grünen zum Haushaltsbegleitgesetz wurde abgelehnt.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung",
+    "overall_result": {
+      "ja": 317,
+      "nein": 267,
+      "enthaltung": 0,
+      "nicht_abgegeben": 46
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 204,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 4
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 136,
+        "enthaltung": 0,
+        "nicht_abgegeben": 14
+      },
+      {
+        "faction": "SPD",
+        "ja": 112,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 78,
+        "enthaltung": 0,
+        "nicht_abgegeben": 7
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 51,
+        "enthaltung": 0,
+        "nicht_abgegeben": 13
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 1,
+        "nein": 2,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      }
+    ]
+  }
+}

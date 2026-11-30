@@ -13,6 +13,45 @@
     "processed_at": "2026-11-29T08:02:08.101580"
   },
   {
+    "id": "59VJj0aTtKY",
+    "title": "113. Sitzung vom 27.11.2026. TOP II, III: Haushaltsbegleitgesetz 2027, Haushaltsgesetz 2027 (3. Ber",
+    "session": 113,
+    "date": "2026-11-27",
+    "top": "II, III",
+    "topic": "Haushaltsbegleitgesetz 2027 und Haushaltsgesetz 2027 (3. Beratung)",
+    "summary_path": "protocols/session_113/ii_iii_haushaltsbegleitgesetz_2027_haushaltsgesetz_2027_3.md",
+    "documents_path": "protocols/session_113/ii_iii_haushaltsbegleitgesetz_2027_haushaltsgesetz_2027_3_documents.json",
+    "speakers_path": "protocols/session_113/ii_iii_haushaltsbegleitgesetz_2027_haushaltsgesetz_2027_3_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=59VJj0aTtKY",
+    "processed_at": "2026-11-30T08:03:35.365040"
+  },
+  {
+    "id": "nkXOfmb7s9o",
+    "title": "113. Sitzung vom 27.11.2026. TOP Epl 12: Verkehr",
+    "session": 113,
+    "date": "2026-11-27",
+    "top": "Epl 12",
+    "topic": "Verkehr",
+    "summary_path": "protocols/session_113/epl_12_verkehr.md",
+    "documents_path": "protocols/session_113/epl_12_verkehr_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=nkXOfmb7s9o",
+    "processed_at": "2026-11-30T08:01:30.199685"
+  },
+  {
+    "id": "jZekyvdnAao",
+    "title": "113. Sitzung vom 27.11.2026. TOP Epl 11: Arbeit und Soziales",
+    "session": 113,
+    "date": "2026-11-27",
+    "top": "Epl 11",
+    "topic": "Arbeit und Soziales",
+    "summary_path": "protocols/session_113/epl_11_arbeit_und_soziales.md",
+    "documents_path": "protocols/session_113/epl_11_arbeit_und_soziales_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=jZekyvdnAao",
+    "processed_at": "2026-11-30T08:00:51.415889"
+  },
+  {
     "id": "rRjmwiKazJs",
     "title": "111. Sitzung, EPL 04, 22: Bundes­kanzler und Bundes­kanzler­amt",
     "session": 111,
@@ -20,7 +59,7 @@
     "top": "N/A",
     "topic": "Debatte über den Bundeshaushalt: Bundeskanzler und Bundeskanzleramt",
     "summary_path": "protocols/session_111/top_unknown_111_sitzung_epl_04_22_bundes_kanzler_und_bundes_ka.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_111/top_unknown_111_sitzung_epl_04_22_bundes_kanzler_und_bundes_ka_documents.json",
     "speakers_path": "protocols/session_111/top_unknown_111_sitzung_epl_04_22_bundes_kanzler_und_bundes_ka_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=rRjmwiKazJs",
     "processed_at": "2026-11-28T08:05:59.520642"
@@ -72,7 +111,7 @@
     "top": "N/A",
     "topic": "112. Sitzung des Bundestages",
     "summary_path": "protocols/session_112/top_unknown_112_sitzung_des_bundestages_live.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_112/top_unknown_112_sitzung_des_bundestages_live_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=EvfLbashIcg",
     "processed_at": "2026-11-28T08:05:33.916086"
@@ -1906,7 +1945,7 @@
     "topic": "Einführung einer Frühstartrente",
     "summary_path": "protocols/session_97/34_einfuehrung_einer_fruehstartrente.md",
     "documents_path": "protocols/session_97/34_einfuehrung_einer_fruehstartrente_documents.json",
-    "speakers_path": "protocols/session_97/34_einfuehrung_einer_fruehstartrente_speakers.json",
+    "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=cgsiU72l1Yc",
     "processed_at": "2026-10-02T08:06:50.929437"
   },

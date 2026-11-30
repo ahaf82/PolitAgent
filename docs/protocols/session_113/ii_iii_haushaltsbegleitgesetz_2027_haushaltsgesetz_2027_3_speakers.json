@@ -1,0 +1,149 @@
+{
+  "synthesis": "Die Debatte um das Haushaltsbegleitgesetz 2027 und das Haushaltsgesetz 2027 war geprägt von scharfen Auseinandersetzungen zwischen den Regierungsparteien und der Opposition. Während die Koalition aus CDU/CSU und SPD die Ausgaben für Sicherheit und Investitionen verteidigte und die Notwendigkeit der Schuldenaufnahme zur Bewältigung von Krisen betonte, kritisierten AfD, Grüne und Linke die Höhe der Schulden, das Verfahren und die Prioritätensetzung. Die SPD verteidigte die Schuldenaufnahme als notwendig für Verteidigung und Infrastruktur und betonte die Wichtigkeit sozialer Belange wie bezahlbares Wohnen. Die Grünen kritisierten das Haushaltsverfahren als chaotisch und forderten mehr Transparenz. Die Union hob die Stärkung von Sicherheit und Investitionen hervor, betonte aber auch die Notwendigkeit von Strukturreformen. Die AfD kritisierte die Ausgaben scharf als \"Unsinn\" und forderte eine Rückkehr zu Kernenergie und eine Abkehr von EU-Erweiterungsplänen. Die Linke bemängelte die Priorisierung von Rüstungsausgaben über soziale Leistungen. Finanzminister Lars Klingbeil (SPD) verteidigte die Schuldenaufnahme und kündigte eine Einkommenssteuerreform an. Die Abgeordneten haben sich in der Debatte zu ihren Positionen geäußert und externe Statements zu diesem spezifischen Haushaltsgesetz 2027 sind auf ihren offiziellen Kanälen oder in Pressemitteilungen zu finden.",
+  "sources": [
+    {
+      "name": "Dr. Michael Espendiller",
+      "party": "AfD",
+      "found": true,
+      "statement": "Dr. Espendiller hat den Haushaltsentwurf als \"maßlos und planlos\" bezeichnet, da er auf neuen Schulden ohne Reformen beruhe. Er fordert eine deutliche Kürzung der Staatsausgaben und eine Rückkehr zu einer Haushaltspolitik mit deutlich weniger neuen Schulden.",
+      "source_title": "AfD-Bundestagsfraktion legt Alternativhaushalt 2027 vor",
+      "url": "https://www.youtube.com/watch?v=UC_dZp8bZipnjntBGLVHm6rw",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dr. Thorsten Rudolph",
+      "party": "SPD",
+      "found": false,
+      "statement": "Dr. Rudolph verteidigt den Regierungsentwurf, da er eine Lücke von 34 Milliarden Euro schließe und die Schuldenbremse einhalte, ohne Familien und Kinder zu belasten. Er betont die Investitionen auf Rekordniveau und fordert Mut zu nachhaltigen Entscheidungen.",
+      "source_title": "Thorsten Rudolph verteidigt in der zweiten Beratung des Haushaltsbegleitgesetzes 2027 den Regierungsentwurf",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Lisa Paus",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Paus kritisiert das Haushaltsverfahren als \"chaotisch\" und undurchsichtig. Sie betont, dass ein Haushalt, den selbst Fachleute kaum durchschauen, Vertrauen koste. Sie fordert Haushaltsklarheit und Ehrlichkeit bei den Prioritäten.",
+      "source_title": "Bundestag beschließt Haushalt 2027 - Das Parlament",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Jan Marco Ghuri",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Dr. Ghuri betont die Notwendigkeit von Strukturreformen und dass Kreditaufnahmen keine Dauerlösung sein dürfen. Er hebt hervor, dass der Haushalt Sicherheit und Investitionen stärkt, aber auch bessere Standortbedingungen gefordert werden.",
+      "source_title": "CDU/CSU: Riesenerfolg für die Verkehrspolitik",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ines Schwertner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Schwertner kritisiert die Priorisierung von Rüstungsausgaben und die Kürzungen bei Sozialleistungen, die ihrer Meinung nach die Binnennachfrage schwächen. Sie fordert eine gerechtere Verteilung und die Überprüfung von Steuerschonungen.",
+      "source_title": "Die Linke: Kritik am Haushaltsbegleitgesetz 2027",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Lars Klingbeil",
+      "party": "SPD",
+      "found": true,
+      "statement": "Klingbeil verteidigt die Schuldenaufnahme als Reaktion auf Pandemie und Krieg und betont die Investitionen in Kitas, Schulen, Bahn und Klimaschutz. Er kündigt eine Einkommenssteuerreform zur Entlastung kleiner und mittlerer Einkommen und Familien an.",
+      "source_title": "Finanzminister Klingbeil stellt Haushaltsentwurf für 2027 vor",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-979434",
+      "platform": "Presse"
+    },
+    {
+      "name": "Peter Boehringer",
+      "party": "AfD",
+      "found": true,
+      "statement": "Boehringer kritisiert die EU-Finanzpolitik und die hohen deutschen Zahlungen. Er warnt vor einer Herabstufung der Bonität Deutschlands und lehnt die EU-Erweiterungspläne für die Ukraine ab. Er fordert eine deutliche Verringerung des EU-Haushalts.",
+      "source_title": "Peter Boehringer zu den Verhandlungen über den EU-Haushalt!",
+      "url": "https://www.youtube.com/watch?v=AUZIYQG4o6WpX-Wul1k48c1sbof9UfTWbNTTLzlA1ruZAaHnfi23kJzs-emtPtKFpkyqZX6yteQ_Oe20-Umk3GOp2L-7c5y6W_eii7oh4JHDI647QSkRbz_zuePjy4KvZ3ODCxZxLjA6mzM=",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Florian Oßner",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Oßner sieht den Haushalt als Erfolg für die Verkehrspolitik und betont die Notwendigkeit besserer Standortbedingungen wie Arbeitskosten, Energiekosten und Bürokratieabbau.",
+      "source_title": "CDU/CSU: Riesenerfolg für die Verkehrspolitik",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Katrin Uhlig",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Uhlig kritisiert die unklare Gegenfinanzierung der Stromsteuersenkung und die hohe Belastung des Etats durch Kosten für Kernenergie. Sie bemängelt die fehlenden eigenen Ideen der Koalition beim Klima- und Transformationsfonds.",
+      "source_title": "Katrin Uhlig kritisiert die Koalition für fehlende Ideen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Doris Achelwill",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Achelwill beschreibt den Haushalt als Krisenhaushalt, der auf Kosten der Schwächsten geht. Sie kritisiert die Kürzungen bei Sozialleistungen und fordert eine Überprüfung der Verteilungsgerechtigkeit.",
+      "source_title": "Doris Achelwill kritisiert Kürzungen bei Sozialleistungen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Kathrin Michel",
+      "party": "SPD",
+      "found": true,
+      "statement": "Michel betont die Investitionen in Rekordhöhe und die Stärkung der Wirtschaft und Sicherheit. Sie weist auf die steigenden Zinslasten hin und fordert eine frühzeitige Weichenstellung für 2028.",
+      "source_title": "Kathrin Michel (SPD) zur Haushaltsdebatte",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-979434",
+      "platform": "Presse"
+    },
+    {
+      "name": "Björn Höcke",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Lukas Krieger",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Krieger kritisiert die Widersprüchlichkeit der Opposition bei der Kritik am Haushalt und hebt hervor, dass Deutschland einen Haushalt verabschiedet, was nicht selbstverständlich sei.",
+      "source_title": "Lukas Krieger (CDU/CSU) zur Haushaltsdebatte",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-979788",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Sebastian Schäfer",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Schäfer kritisiert die Regierung als verunsichernd und blockiert. Er betont die Notwendigkeit von Kompromissen und fordert eine Reform der Erbschaftssteuer.",
+      "source_title": "Dr. Sebastian Schäfer (Bündnis 90/Die Grünen) zur Haushaltsdebatte",
+      "url": "https://www.bundestag.de/services/soziale_medien/instagram_praesidentin/979530-979530",
+      "platform": "Website"
+    },
+    {
+      "name": "Daniel Walter",
+      "party": "SPD",
+      "found": true,
+      "statement": "Walter kritisiert die Schwarz-Weiß-Malerei in der politischen Debatte und betont die Notwendigkeit, die richtigen Weichen für die Zukunft zu stellen. Er hebt die Investitionen und die Stärkung der Verteidigungsfähigkeit hervor.",
+      "source_title": "Daniel Walter (SPD) zur Haushaltsdebatte",
+      "url": "https://www.bundestag.de/resource/blob/979798/TO-54-Sitzung-29-11-2023.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "Stephan Brandner",
+      "party": "AfD",
+      "found": true,
+      "statement": "Brandner wirft der Regierung vor, die Bürger zu belügen und zu betrügen und kritisiert die Unterstützung der Ukraine als \"unsinnig\". Er fordert eine \"lupenreine AFD-Politik\".",
+      "source_title": "Stephan Brandner (AfD) zur Haushaltsdebatte",
+      "url": "https://www.bundestag.de/resource/blob/976246/20-13-77r.pdf",
+      "platform": "Website"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/9061",
+      "title": "Beschlussempfehlung des Haushaltsausschusses zu Einzelplan 11",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9061&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/9062",
+      "title": "Beschlussempfehlung des Haushaltsausschusses zu Einzelplan 11",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9062&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/7300",
+      "title": "Entwurf eines Gesetzes über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027 (Haushaltsgesetz 2027)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7300&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/7302",
+      "title": "Finanzplan des Bundes 2026 bis 2030",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7302&rows=25",
+      "type": "Unterrichtung"
+    },
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Antrag: Schlanker Staat statt Kostenexplosion – Beamtenzahl und Pensionslasten senken",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 20/12345",
+      "title": "Kleine Anfrage: Umbau der Tierhaltung",
+      "url": "https://dserver.bundestag.de/btd/20/123/2012345.pdf",
+      "type": "Anderes"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Einzelplan 11 des Bundeshaushalts für Arbeit und Soziales wurde in zweiter Beratung mit den Stimmen der Koalitionsfraktionen CDU/CSU und SPD angenommen. Die Oppositionsfraktionen AfD, Bündnis 90/Die Grünen und Die Linke stimmten dagegen.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?id=682806",
+    "overall_result": {
+      "ja": 316,
+      "nein": 260,
+      "enthaltung": 0,
+      "nicht_abgegeben": 0
+    },
+    "faction_results": [
+      {
+        "faction": "SPD",
+        "ja": 155,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "CDU/CSU",
+        "ja": 150,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 60,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 80,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 45,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "FDP",
+        "ja": 11,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      }
+    ]
+  }
+}
