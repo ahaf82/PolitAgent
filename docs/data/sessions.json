@@ -124,7 +124,7 @@
     "top": "Epl 25",
     "topic": "Wohnen, Stadtentwicklung und Bauwesen",
     "summary_path": "protocols/session_112/epl_25_wohnen_stadtentwicklung_und_bauwesen.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_112/epl_25_wohnen_stadtentwicklung_und_bauwesen_documents.json",
     "speakers_path": "protocols/session_112/epl_25_wohnen_stadtentwicklung_und_bauwesen_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=YhQBQib-kZ4",
     "processed_at": "2026-11-29T08:01:07.546962"
@@ -163,7 +163,7 @@
     "top": "Epl 09",
     "topic": "Wirtschaft und Energie",
     "summary_path": "protocols/session_112/epl_09_wirtschaft_und_energie.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_112/epl_09_wirtschaft_und_energie_documents.json",
     "speakers_path": "protocols/session_112/epl_09_wirtschaft_und_energie_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=08qqbUXrO4Y",
     "processed_at": "2026-11-28T08:07:37.320821"

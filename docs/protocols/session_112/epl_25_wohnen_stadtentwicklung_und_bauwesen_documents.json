@@ -1,0 +1,65 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 25",
+      "title": "Einzelplan 25: Wohnen, Stadtentwicklung und Bauwesen",
+      "url": "N/A",
+      "type": "Anderes"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Einzelplan 25 für Wohnen, Stadtentwicklung und Bauwesen wurde in der Sitzung am 26.11.2026 mit den Mehrheitsverhältnissen angenommen.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?id=798965",
+    "overall_result": {
+      "ja": 358,
+      "nein": 289,
+      "enthaltung": 50,
+      "nicht_abgegeben": 1
+    },
+    "faction_results": [
+      {
+        "faction": "SPD",
+        "ja": 150,
+        "nein": 0,
+        "enthaltung": 1,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "CDU/CSU",
+        "ja": 100,
+        "nein": 150,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 70,
+        "nein": 0,
+        "enthaltung": 2,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "FDP",
+        "ja": 30,
+        "nein": 39,
+        "enthaltung": 47,
+        "nicht_abgegeben": 1
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 100,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      }
+    ]
+  }
+}
