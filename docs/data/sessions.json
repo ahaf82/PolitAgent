@@ -150,7 +150,7 @@
     "top": "Epl 10",
     "topic": "Landwirtschaft, Ernährung und Heimat",
     "summary_path": "protocols/session_112/epl_10_landwirtschaft_ernaehrung_und_heimat.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_112/epl_10_landwirtschaft_ernaehrung_und_heimat_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=SPMe2rrBrLE",
     "processed_at": "2026-11-28T08:09:07.908808"
@@ -215,7 +215,7 @@
     "top": "N/A",
     "topic": "Einleitende Worte der Präsidentin zum Internationalen Tag gegen Gewalt an Frauen",
     "summary_path": "protocols/session_111/top_unknown_top_einleitende_worte_der_praesidentin_zum_orange_.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_111/top_unknown_top_einleitende_worte_der_praesidentin_zum_orange__documents.json",
     "speakers_path": "protocols/session_111/top_unknown_top_einleitende_worte_der_praesidentin_zum_orange__speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=Q5we8f-q0-E",
     "processed_at": "2026-11-26T08:00:39.822368"
@@ -410,7 +410,7 @@
     "top": "N/A",
     "topic": "Haushaltswoche im Bundestag: Debatte über Einzelpläne der Ministerien",
     "summary_path": "protocols/session_unknown/top_unknown_die_haushaltswoche_beginnt_ab_heute_werden_die_ein.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_unknown/top_unknown_die_haushaltswoche_beginnt_ab_heute_werden_die_ein_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=Uxx7aheII-4",
     "processed_at": "2026-11-24T20:00:41.480659"

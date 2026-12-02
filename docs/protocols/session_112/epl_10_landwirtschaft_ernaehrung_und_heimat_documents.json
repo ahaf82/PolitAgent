@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 9061",
+      "title": "Beschlussempfehlung und Bericht des Haushaltsausschusses (8. Ausschuss) zu Nummer 10 des Haushaltsplans 2027 (Einzelplan 10) des Bundesministeriums für Ernährung und Landwirtschaft",
+      "url": "https://dserver.bundestag.de/btd/21/090/2109061.pdf",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 9062",
+      "title": "Beschlussempfehlung und Bericht des Haushaltsausschusses (8. Ausschuss) zu den Verpflichtungsermächtigungen für das Jahr 2027 im Einzelplan 10 des Bundesministeriums für Ernährung und Landwirtschaft",
+      "url": "https://dserver.bundestag.de/btd/21/090/2109062.pdf",
+      "type": "Beschlussempfehlung"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Die Debatte zum Einzelplan 10 für Landwirtschaft, Ernährung und Heimat fand ohne namentliche Abstimmung statt. Der vorgestellte Haushaltsplan wurde im Rahmen der Debatte von den Fraktionen diskutiert und kritisiert, wobei die endgültige Entscheidung über den Einzelplan 10 in einem späteren Verfahren getroffen wird.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": []
+  }
+}

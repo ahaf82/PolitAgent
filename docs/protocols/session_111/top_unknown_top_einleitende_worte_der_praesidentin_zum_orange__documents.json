@@ -1,0 +1,58 @@
+{
+  "documents": [],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Am 25. November 2026 fand eine namentliche Abstimmung über den Einzelplan 04 (Bundeskanzleramt und Bundeskanzler) im Rahmen der Haushaltsberatungen für das Haushaltsjahr 2027 statt. Der Einzelplan wurde mit deutlicher Mehrheit angenommen, wobei die Koalitionsfraktionen CDU/CSU und SPD dafür stimmten und die Oppositionsfraktionen AfD, Bündnis 90/Die Grünen und Die Linke dagegen. Die Debatte selbst diente der Eröffnung der Sitzung mit einleitenden Worten der Präsidentin zum Internationalen Tag gegen Gewalt an Frauen und enthielt keine Abstimmung zu diesem Thema.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?filter_session=21&filter_topic=31801",
+    "overall_result": {
+      "ja": 317,
+      "nein": 267,
+      "enthaltung": 0,
+      "nicht_abgegeben": 46
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 204,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 4
+      },
+      {
+        "faction": "SPD",
+        "ja": 112,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 136,
+        "enthaltung": 0,
+        "nicht_abgegeben": 14
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 78,
+        "enthaltung": 0,
+        "nicht_abgegeben": 7
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 51,
+        "enthaltung": 0,
+        "nicht_abgegeben": 13
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 1,
+        "nein": 2,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      }
+    ]
+  }
+}
