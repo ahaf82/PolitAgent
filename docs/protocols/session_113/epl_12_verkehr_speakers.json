@@ -1,0 +1,122 @@
+{
+  "synthesis": "Die Debatte im Bundestag zum Verkehrshaushalt 2027 verdeutlicht die unterschiedlichen Prioritäten der Parteien bezüglich der Verkehrsinfrastruktur. Während die einen auf Rekordinvestitionen und neue Finanzierungsmodelle setzen, warnen andere vor Schulden und mangelnder Transparenz. Außerhalb des Parlaments äußern sich die Abgeordneten ähnlich kritisch oder unterstützend zu den vorgestellten Plänen. Die CDU/CSU betont die Notwendigkeit leistungsfähiger Infrastruktur, während die Grünen und die Linke auf Kürzungen und strukturelle Probleme hinweisen. Die AfD kritisiert die Finanzierung als Trickserei und fordert eine klare Priorisierung des Straßenverkehrs. Die SPD hebt die Notwendigkeit der Umsetzung hervor und die Anpassung an neue klimatische Bedingungen.",
+  "sources": [
+    {
+      "name": "Markus Bühl",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Florian Oßner",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Florian Oßner betont die Bedeutung einer leistungsfähigen Verkehrsinfrastruktur für wirtschaftliches Wachstum und hebt die neuen Finanzierungsarchitekturen sowie Rekordinvestitionen im Verkehrshaushalt 2027 hervor. Er sieht darin einen Paradigmenwechsel und betont die Stärkung der Transport- und Logistikbranche.",
+      "source_title": "Neue Finanzarchitektur für Infrastruktur",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Paula Piechotta",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Uwe Schmidt",
+      "party": "SPD",
+      "found": false,
+      "statement": "Uwe Schmidt betont die Notwendigkeit effizienterer Verwaltungsstrukturen und bereitgestellter Mittel für Verkehrsinvestitionen, die zu Ergebnissen führen müssen. Er hebt die Notwendigkeit der Transparenz bei Regionalisierungsmitteln hervor.",
+      "source_title": "Uwe Schmidt: im Maschinenraum der Sozialdemokratie",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Sascha Wagner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Sascha Wagner kritisiert die Kreditaufnahme der Autobahn GmbH als indirekte Schuldenaufnahme und bemängelt fehlende Nachweise zur Wirtschaftlichkeit sowie mögliche Mehrkosten durch staatliche Garantien und die Gefahr einer PKW-Maut. Er moniert die Entnahme der Haushaltskontrolle durch das Parlament.",
+      "source_title": "Rede von Sascha Wagner am 27.11.2026",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Steffen Bilger",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Bundesminister Steffen Bilger betont die Notwendigkeit, die Verkehrsinfrastruktur weiter auszubauen und hebt die bereitgestellten Rekordinvestitionen hervor. Kritiker werfen ihm jedoch eine Nähe zur Autolobby und eine einseitige Verkehrspolitik zugunsten von Verbrennern vor.",
+      "source_title": "Neuer Verkehrsminister Bilger will Verkehrsinfrastruktur in Deutschland weiter ausbauen",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Wolfgang Wiehle",
+      "party": "AfD",
+      "found": false,
+      "statement": "Wolfgang Wiehle kritisiert die Verkehrspolitik der Regierung als wenig substanziell, bemängelt die versteckte Schuldenaufnahme durch die Autobahn GmbH und warnt vor Risiken bei der Führerscheinreform. Er fordert eine echte Bahnreform und kritisiert die steigende Schienenmaut.",
+      "source_title": "Vom Nerd zum Verkehrspolitiker: Wolfgang Wiehle",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Armand Zorn",
+      "party": "SPD",
+      "found": true,
+      "statement": "Armand Zorn betont die Notwendigkeit, die Verkehrsinfrastruktur zu modernisieren, und hebt die bereitgestellten Investitionen hervor. Er hebt die Notwendigkeit hervor, kritische Infrastruktur zu schützen und Verkehrswege an klimatische Bedingungen anzupassen.",
+      "source_title": "Meine Arbeit im Bundestag",
+      "url": "https://www.armand-zorn.de/meine-arbeit-im-bundestag/",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Julia Verlinden",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Vincent Glaser",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Vincent Glaser beschreibt die Realität von Menschen, die auf funktionierende öffentliche Verkehrsmittel angewiesen sind, und kritisiert fehlende Mittel für bezahlbare und klimafreundliche Mobilität. Er bemängelt die Erhöhung des Deutschlandtickets und Streichungen bei Regionalzügen.",
+      "source_title": "Rede von Vinzenz Glaser am 27.11.2026",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Karl Philipp Sassenrath",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Maximilian Kneller",
+      "party": "AfD",
+      "found": false,
+      "statement": "Maximilian Kneller kritisiert die langwierigen Planungsprozesse im Nahverkehr und schlägt das Transportsystem Bögel (Magnetschwebebahn) als moderne und effiziente Alternative vor. Er kritisiert zudem den geplanten Rückbau der Transrapid-Versuchsanlage Emsland.",
+      "source_title": "Maximilian Kneller - AfD-Fraktion im Deutschen Bundestag",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Stephan Seidler",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

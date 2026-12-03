@@ -34,7 +34,7 @@
     "topic": "Verkehr",
     "summary_path": "protocols/session_113/epl_12_verkehr.md",
     "documents_path": "protocols/session_113/epl_12_verkehr_documents.json",
-    "speakers_path": null,
+    "speakers_path": "protocols/session_113/epl_12_verkehr_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=nkXOfmb7s9o",
     "processed_at": "2026-11-30T08:01:30.199685"
   },
@@ -47,7 +47,7 @@
     "topic": "Arbeit und Soziales",
     "summary_path": "protocols/session_113/epl_11_arbeit_und_soziales.md",
     "documents_path": "protocols/session_113/epl_11_arbeit_und_soziales_documents.json",
-    "speakers_path": null,
+    "speakers_path": "protocols/session_113/epl_11_arbeit_und_soziales_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=jZekyvdnAao",
     "processed_at": "2026-11-30T08:00:51.415889"
   },

@@ -1,0 +1,149 @@
+{
+  "synthesis": "Die Debatte im Deutschen Bundestag zum Einzelplan 'Arbeit und Soziales' war von kontroversen Diskussionen über die Finanzierbarkeit des Sozialstaats, die Rentenreform und die Rolle der Bundesagentur für Arbeit geprägt. Abgeordnete verschiedener Fraktionen äußerten sich kritisch zu den Ausgaben und forderten Strukturreformen. Außerhalb des Plenums zeigten sich die Abgeordneten in ihren Online-Präsentationen und Pressemitteilungen weitgehend bestrebt, ihre Positionen zu bekräftigen und die öffentlichen Debatten aufzugreifen. Themen wie die Begrenzung von Sozialleistungen für Migranten, die Sicherung der Renten und die Effizienz der Arbeitsvermittlung standen dabei im Vordergrund.",
+  "sources": [
+    {
+      "name": "René Springer",
+      "party": "AfD",
+      "found": false,
+      "statement": "René Springer kritisiert die Finanzierbarkeit des Sozialstaats und fordert ein Ende der Zuwanderung in die Sozialsysteme. Er schlägt eine Reduzierung von Sozialleistungen für Migranten und eine Reform der Grundsicherung vor, die auch eine verpflichtende Bürgerarbeit beinhalten soll. Springer betont die Notwendigkeit von Leistungsgerechtigkeit und Eigenverantwortung.",
+      "source_title": "Sozialstaat ist am Limit - AfD-Fraktion im Deutschen Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Kathrin Michel",
+      "party": "SPD",
+      "found": true,
+      "statement": "Kathrin Michel betont die Notwendigkeit, die Bundesagentur für Arbeit zu überprüfen und spricht sich für eine wirkungsorientierte Mittelverwendung aus. Sie hinterfragt die aktuelle Debattenführung bezüglich der Arbeitsagentur und verweist auf die gemeinsame Verantwortung der Haushälter, auf die Effizienz der eingesetzten Mittel zu achten.",
+      "source_title": "113. Sitzung vom 27.11.2026, TOP Epl 11: Rede von Kathrin Michel",
+      "url": "https://www.youtube.com/watch?v=jZekyvdnAao&t=1h52m8s",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Leon Eckert",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Jannik Buri",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Tamara Matzi",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Tamara Matzi kritisiert die Politik der Regierung als 'Politik der Verelendung' und wirft ihr vor, Kürzungen bei Rente, Pflege und Grundsicherung vorzunehmen. Sie bezeichnet dies als ökonomisch unsinnig und als Erfolg der CDU, die den Diskurs nach rechts verschoben habe.",
+      "source_title": "Rede von Tamara Mazzi am 27.11.2026 - Fraktion Die Linke im Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Bundesminister Alexander Schweizer",
+      "party": "SPD",
+      "found": true,
+      "statement": "Bundesminister Alexander Schweizer betont die Bedeutung von Arbeit als Fundament der Gesellschaft und lobt den stabilen deutschen Sozialstaat. Er hebt hervor, dass Schutz und Chancen zusammengehören und spricht die Herausforderungen am Arbeits- und Ausbildungsmarkt an.",
+      "source_title": "Bundesminister Alexander Schweizer zur Rolle des Sozialstaats",
+      "url": "https://cvd.bundesregierung.de/cvd-de/login",
+      "platform": "Website"
+    },
+    {
+      "name": "Peter Brunnhof",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Johannes Winkel",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Johannes Winkel fordert eine faire Lastenverteilung bei den Kommunalfinanzen und spricht sich für Strukturreformen bei der Bundesagentur für Arbeit aus. Er betont die Wichtigkeit der Rentenreform und betont die Notwendigkeit einer tragfähigen Rentenversicherung und eines nachhaltigen Wirtschaftswachstums.",
+      "source_title": "CDU/CSU zu Kommunalfinanzen und Rentenreform",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ricarda Lang",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Ricarda Lang kritisiert die Wirtschafts- und Sozialpolitik der Regierung als Quelle von Unsicherheit und sozialer Kälte. Sie bemängelt Kürzungen bei Familienleistungen und Steuervermeidungsmodelle. Lang präzisiert ihre Kritik an Kürzungen bei Familienleistungen und verweist auf steuerliche Ausnahmen für Vermögende.",
+      "source_title": "Bündnis 90/Die Grünen zu Wirtschaftswachstum und sozialer Kälte",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Transin Göcktürk",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Annika Klose",
+      "party": "SPD",
+      "found": false,
+      "statement": "Annika Klose betont die Verteidigung zentraler sozialer Leistungen und die Verhinderung wichtiger Verschlechterungen. Sie bekräftigt das Ziel einer Rentenreform und nennt die 'Respektrente' der Union einen Vorschlag, der zu Abschlägen bei 90 Prozent der Anspruchsberechtigten führen würde.",
+      "source_title": "SPD zur Verteidigung sozialer Leistungen und Rentenreform",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Jan Feser",
+      "party": "AfD",
+      "found": false,
+      "statement": "Jan Feser kritisiert die Kosten der Grundsicherung und den hohen Anteil von Ausländern unter den Leistungsempfängern, was er als Anreiz für Massenmigration wertet. Er fordert eine Reform der Arbeitslosenversicherung, um das Versicherungsprinzip zu stärken und versicherungsfremde Leistungen aus Steuermitteln zu finanzieren.",
+      "source_title": "AfD zur Grundsicherung und Migrationspolitik",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Peter Aumer",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Peter Aumer thematisiert die Sorgen der Menschen um Arbeitsplatzverlust und steigende Kosten. Er warnt vor steigenden Sozialversicherungsbeiträgen und fordert Reformen zur Sicherung der Tragfähigkeit des Sozialstaats. Aumer betont die Notwendigkeit, die sozialen Sicherungssysteme weiterzuentwickeln und zukunftsfest zu machen.",
+      "source_title": "CDU/CSU zu Arbeitsmarktchancen und Sozialversicherungsbeiträgen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Thomas Stefan",
+      "party": "AfD",
+      "found": false,
+      "statement": "Thomas Stefan bezeichnet den Haushalt als 'Offenbarungseid' und betont die finanzielle Belastung durch Zuwanderung und Sozialleistungen. Er fordert eine Bekämpfung des Sozialleistungsmissbrauchs und eine Stärkung der deutschen Interessen. Stephan kritisiert die Bundesregierung für ihren 'Renten-Blindflug'.",
+      "source_title": "AfD zu Sozialstaat, Migrations- und Rentenpolitik",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Pascal Reddig",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Pascal Reddig spricht von 'Schuldenpolitik' und fordert Strukturreformen zur Finanzierbarkeit des Sozialstaats. Er betont die Notwendigkeit von Ehrlichkeit und Kompromissbereitschaft bei der Rentenreform. Reddig war stellvertretender Vorsitzender der von der Bundesregierung eingesetzten Rentenkommission.",
+      "source_title": "CDU/CSU zu Ausgabenpolitik und Strukturreformen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ren Springer",
+      "party": "AfD",
+      "found": false,
+      "statement": "Ren Springer warnt vor Verelendung und nennt hohe Zahlen an Wohnungslosen und Stromsperren. Er kritisiert die angebliche legale Einwanderung in Sozialsysteme und fordert eine konsequente Bekämpfung von Missbrauch. Springer kritisiert zudem die Haushaltsführung und die Migrationspolitik der Regierung.",
+      "source_title": "AfD kritisiert Verelendung und illegale Einwanderung",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}
