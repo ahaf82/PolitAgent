@@ -1,0 +1,59 @@
+{
+  "synthesis": "Die Verabschiedung des Bundeshaushalts 2027 im Bundestag am 27. November 2026 wurde von verschiedenen politischen Akteuren unterschiedlich aufgenommen und kommentiert. Finanzminister Lars Klingbeil (SPD) verteidigte die hohen Ausgaben und die geplante Nettokreditaufnahme von rund 123 Milliarden Euro, die er als Investition in die Zukunft begründete. Er betonte, dass der Haushalt Sicherheit, Beschäftigung und Wohlstand langfristig sichern solle. Oppositionsführerin Ines Schwerdtner (Die Linke) kritisierte, dass die Regierung die Sorgen von Millionen Menschen, deren Geld monatlich knapp werde, ignoriere. CDU-Abgeordnete Saskia Ludwig kündigte an, dem Haushalt nicht zuzustimmen, da sie eine weitere Belastung der Bürger ohne erkennbare Perspektive ablehne. Einzelne Abgeordnete wie Thorsten Rudolph (SPD) forderten im Hinblick auf den Haushalt 2028 den Abbau von Subventionen und Steuervergünstigungen. Die Debatte zeigte unterschiedliche Prioritäten und Sorgen hinsichtlich der Finanzpolitik und der Priorisierung von Ausgaben.",
+  "sources": [
+    {
+      "name": "Lars Klingbeil",
+      "party": "SPD",
+      "found": false,
+      "statement": "Verteidigte die hohen Ausgaben und die geplante Nettokreditaufnahme von rund 123 Milliarden Euro als Investition in die Zukunft, um Sicherheit, Beschäftigung und Wohlstand langfristig zu sichern. Er wies auf einen herausfordernden Haushalt für 2028 hin.",
+      "source_title": "Bundeshaushalt 2027: Bundestag beschließt Rekordhaushalt",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Saskia Ludwig",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Kündigte an, dem Bundeshaushalt 2027 nicht zuzustimmen, da eine weitere Mehrbelastung der Bürger ohne erkennbare Perspektive nicht mitgetragen werden könne.",
+      "source_title": "Haushalt 2027: CDU-Abgeordnete Saskia Ludwig will Etat nicht zustimmen - DER SPIEGEL",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ines Schwerdtner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Kritisierte, dass die Regierung ständig von Ernstfall und Krieg rede, während für Millionen Menschen der Ernstfall monatlich eintrete, wenn das Geld knapp werde. Diese \"Ernstfälle\" interessierten die Regierung jedoch nicht.",
+      "source_title": "Nach langem Ringen: Bundestag beschließt Haushalt für 2027 – mit offenen Fragen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Thorsten Rudolph",
+      "party": "SPD",
+      "found": false,
+      "statement": "Forderte im Hinblick auf den Haushalt 2028 den Abbau von Subventionen und Steuervergünstigungen im Umfang von zehn Milliarden Euro, wobei klimaschädliche Vergünstigungen ganz oben auf der Liste stünden.",
+      "source_title": "Bundeshaushalt 2027: Bundestag verabschiedet Rekordhaushalt",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Friedrich Merz",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Forderte in der Generaldebatte zum Haushalt 2027 dazu auf, die Zukunft des Landes in die Hand zu nehmen und sie besser zu gestalten. Er betonte die Bedeutung von Reformen für den Zusammenhalt und Fortschritt des Landes.",
+      "source_title": "Bundeskanzler Merz in Generaldebatte zum Haushalt 2027 - Bundesregierung",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Alexander Schweitzer",
+      "party": "SPD",
+      "found": true,
+      "statement": "Gab an, dass für die Rentenreform gute Vorschläge auf dem Tisch lägen und er sicher sei, dass die Gemeinsamkeiten innerhalb der Koalition größer seien als die Differenzen.",
+      "source_title": "Budget von mehr als 500 Milliarden - Bundestag stimmt über den Haushalt 2027 ab",
+      "url": "https://www.deutschlandfunk.de/bundestag-stimmt-ueber-den-haushalt-2027-ab-100.html",
+      "platform": "Presse"
+    }
+  ]
+}
