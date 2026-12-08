@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 20/XXXXX",
+      "title": "Gesetzentwurf der Bundesregierung zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen.",
+      "url": "N/A",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/XXXXX",
+      "title": "Änderungsantrag zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen.",
+      "url": "N/A",
+      "type": "Anderes"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Das Protokoll beschreibt eine Anhörung im Finanzausschuss zu einem Gesetzentwurf der Bundesregierung zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung. Es wurden die Meinungen von Sachverständigen und Fraktionen zu den geplanten Regelungen wie der Registrierkassenpflicht und der Abschaffung der Bonpflicht diskutiert.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "synthesis": "Die Debatte im Verkehrsausschuss des Deutschen Bundestags zur Neubaustrecke Frankfurt-Mannheim verdeutlicht die vielfältigen Positionen der beteiligten Akteure. Während die Notwendigkeit der Strecke zur Kapazitätserweiterung und Entlastung bestehender Linien breit anerkannt wird, entzünden sich Diskussionen an Details wie Lärmschutz, Umweltschutz, der genauen Trassenführung und der Einbindung in den Deutschlandtakt. Einige Abgeordnete und Vertreter von Interessengruppen fordern eine stärkere Berücksichtigung regionaler Anliegen und eine gemeinsame Planung von Streckenabschnitten und Bahnknoten, um neue Engpässe zu vermeiden. Externe Verlautbarungen spiegeln diese Positionen wider, wobei der Fokus auf der Balance zwischen überregionalem Nutzen und lokalen Belastungen liegt. Die Notwendigkeit einer durchdachten Integration in das Gesamtsystem des Schienenverkehrs wird durchgängig betont.",
+  "sources": [
+    {
+      "name": "Hanno Benz",
+      "party": "SPD",
+      "found": true,
+      "statement": "Als Oberbürgermeister von Darmstadt unterstützt Benz die Neubaustrecke und fordert maximalen Lärm- und Umweltschutz für die Anwohner. Er betont die Notwendigkeit einer Verlängerung des Tunnels bis westlich der A5 und sieht die Anbindung Darmstadts als wichtig für die Wissenschaftsstadt und die Metropolregion. Benz rechnet mit 32 Zügen pro Tag auf der Südanbindung und verteidigt deren Notwendigkeit.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Christian Engelhardt",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Als Landrat des Kreises Bergstraße betont Engelhardt die konstruktive Begleitung des Vorhabens und hebt den 'Bergsträßer Konsens' hervor. Er fordert, dass der Schutz der Menschen vor Lärmemissionen und des Naturraums oberste Priorität hat und dass die Neubaustrecke dazu führt, dass tagsüber mehr Güterverkehre auf der Bestandsstrecke rollen.",
+      "source_title": "Schriftliche Stellungnahme Christian Engelhardt, Landrat Kreis Bergstraße",
+      "url": "https://www.bundestag.de/resource/blob/1222708/Stellungnahme-Engelhardt-HP.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Gert Friggin",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Friggin kritisiert die aktuelle Vorzugsvariante, da diese in Mannheim endet und das Nadelöhr nicht löst. Er lehnt einen Tunnel unter Mannheim aufgrund von Kosten, Risiken und Bauzeit ab und schlägt stattdessen die Reaktivierung einer 'Bypass-Variante' vor, die er als vorteilhaft für die Anbindung des Mannheimer Hauptbahnhofs und Güterbahnhofs sieht.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Alexander Karst Elias",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Der VCD begrüßt die Neubaustrecke als Kapazitätserhöhung und Entlastung bestehender Strecken und fordert die Integration in den Deutschlandtakt mit Fertigstellung bis 2035. Elias sieht Tunnel kritisch aufgrund des Kosten-Nutzen-Verhältnisses und bevorzugt eine Trog-Lösung für Mannheim und Lorsch.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Mario Klein",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Klein betont die Bedeutung der Neubaustrecke für die wirtschaftsstarke Region Rhein-Neckar und die nationalen/internationalen Lieferketten. Er verweist auf Kapazitätsengpässe und die mangelnde Planbarkeit, die Investitionsentscheidungen erschweren, und betont die Notwendigkeit, die Neubaustrecke mit der Ausbaustrecke Mannheim-Karlsruhe und dem Knoten Mannheim gemeinsam zu planen.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Jörg Ritzert",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Ritzert erläutert, dass die Neubaustrecke eine Lücke schließt und Kapazität schafft, und dass die Vorzugsvariante insgesamt am besten abschneidet. Er betont die Notwendigkeit des Ausbaus des Knotens Mannheim im Zuge der Fortschreibung des Deutschlandtaktes und erwähnt die geplante Blockverdichtung südlich von Mannheim-Waldhof.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Philipp Schröder",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Schröder bezeichnet die Neubaustrecke als 'fundamentales Element' für den Deutschlandtakt, das die Riedbahn und Main-Neckar-Bahn entlaste und Kapazitäten für alle Verkehrsarten schaffe. Er betont die Notwendigkeit der Integration mit anderen Ausbauten für den Deutschlandtakt und sieht neue Engpässe im Knoten Mannheim und Frankfurt, die fahrplanbasiert gelöst werden müssen.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Michael Winnes",
+      "party": "SPD",
+      "found": true,
+      "statement": "Winnes bekräftigt die Unterstützung der Region für das Projekt und kritisiert das Fehlen des letzten Planfeststellungsabschnitts zwischen Mannheim Waldhof und Hauptbahnhof, der für die Wirksamkeit des Deutschlandtakts unerlässlich sei. Er plädiert für die Beschlussfassung zur Verlängerung der Neubaustrecke bis Mannheim Hbf und warnt vor einer Verschlechterung des S-Bahn-Taktes.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Michael Donth",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Abgeordneter Donth fragte nach der Verbesserung der Betriebsqualität durch die Neubaustrecke, Abhängigkeiten mit anderen Projekten wie dem Knoten Mannheim und dem Fernbahntunnel Frankfurt, sowie nach den wirtschaftlichen Effekten für Unternehmen. Er erkundigte sich auch nach der langfristigen Dimensionierung der Infrastruktur und möglichen neuen Engpässen.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Heise",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Kademar Tori",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Gastel",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Abgeordneter Gastel fragte nach der Bewertung von Tunneln und Kosten/Umweltaspekten sowie nach den Betriebskosten langer Tunnel. Er fragte auch nach zukünftigen Tunnelplanungen und Ritzert nach Überholgleisen und der Zugzahlprognose 2040.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Glaser",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Abgeordneter Glaser fragte Dr. Friggin nach der Bypass-Variante und ihren Vorteilen sowie nach Umweltbedenken. Er erkundigte sich auch nach dem Nutzen für Darmstadt und der Anzahl der Fernzüge, die Darmstadt ansteuern würden.",
+      "source_title": "Öffentliche Anhörung zur Neubaustrecke Frankfurt – Mannheim im Verkehrsausschuss des Deutschen Bundestages",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Bochmann",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

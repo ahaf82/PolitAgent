@@ -1,0 +1,23 @@
+{
+  "synthesis": "Die Debatte im \"Forum W\" im Bundestag am 08.12.2026 thematisierte die Herausforderungen des Klimaschutzes nach dem Beschluss des Bundesverfassungsgerichts von 2021. Die externen Äußerungen von Professor Kalis und Professor Beatsch spiegeln ihre im Plenum vorgestellten Positionen wider. Professor Kalis' Forschung konzentriert sich auf die rechtlichen Rahmenbedingungen des Klimaschutzes und die Rolle des Gesetzgebers, während Professor Beatsch die psychologischen Aspekte und die Kommunikation der gesellschaftlichen Akzeptanz von Klimaschutzmaßnahmen untersucht. Beide Wissenschaftler sind in ihren jeweiligen Fachbereichen (Öffentliches Recht und Gesundheitskommunikation) aktiv und publizieren zu diesen Themen. Es wurden keine expliziten externen Stellungnahmen von Abgeordneten zu diesem spezifischen \"Forum W\"-Ereignis gefunden, sondern lediglich Ankündigungen und Berichte über die Veranstaltung selbst.",
+  "sources": [
+    {
+      "name": "Professor Kalis",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "Professor Kalis forscht zu den Grundsatzfragen des Klima- und Energiewenderechts, einschließlich Klimagerechtigkeit, der Rolle des Rechts im Anthropozän und der Bedeutung des Klimaschutzes in der Verfassung. Seine Arbeit umfasst auch die Untersuchung des rechtlichen und rechtspolitischen Rahmens für Wasserstoff in der Energiewende. Seine Dissertation befasste sich mit justiziablem Klimaschutz in Deutschland und nationalen Klimaklagen.",
+      "source_title": "Dr. Michael Kalis - IKEM",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Professor Beatsch",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Professor Beatsch forscht im Bereich Gesundheitskommunikation mit einem Fokus auf die Akzeptanz von Klimaschutzmaßnahmen. Sie untersucht, wie Politik und Kommunikation gestaltet werden können, um die Akzeptanz zu fördern, und stellt fest, dass die Bürgerinnen und Bürger mehr Klimaschutz wünschen, als derzeit umgesetzt wird.",
+      "source_title": "Zwei Vorträge zum Klimaschutz zwischen Wunsch und Wirklichkeit - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/976268/WD-5-084-23-pdf.pdf",
+      "platform": "Presse"
+    }
+  ]
+}
