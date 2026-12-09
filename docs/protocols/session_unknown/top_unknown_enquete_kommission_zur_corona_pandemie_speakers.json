@@ -1,0 +1,95 @@
+{
+  "synthesis": "Die externe Kommunikation der identifizierten Abgeordneten und Experten zu Desinformation, Radikalisierung und Polarisierung im Kontext der Corona-Pandemie spiegelt die im Plenum geäußerten Positionen wider. Es herrscht breiter Konsens über die Ernsthaftigkeit von Desinformation und Verschwörungstheorien als Katalysatoren für Radikalisierung und gesellschaftliche Spaltung. Einige Experten betonen die Notwendigkeit, zwischen legitimer Kritik und tatsächlicher Desinformation zu unterscheiden und warnen vor einer pauschalen Verurteilung kritischer Stimmen. Andere heben die Rolle von staatlicher Politik und sozialen Medien bei der Verbreitung von Informationen hervor und kritisieren Einschränkungen der Meinungsfreiheit. Die Notwendigkeit von Medienkompetenz und die Stärkung vertrauenswürdiger Institutionen werden wiederholt als Lösungsansätze genannt.",
+  "sources": [
+    {
+      "name": "Dr. Michael Blume",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Dr. Blume betont die Wichtigkeit, die Lauten und Extremen nicht durch Beachtung zu überhören und hebt die Notwendigkeit hervor, Verschwörungsmythen und Antisemitismus entschieden entgegenzutreten, um das Vertrauen in den Bundestag zu stärken. Er kritisiert Hassmails und politische Gewalt im Zusammenhang mit der Pandemie.",
+      "source_title": "Politische Polarisierung während der Pandemie - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243656",
+      "platform": "Presse"
+    },
+    {
+      "name": "Professor Dr. Dietrich Murswiek",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Professor Murswiek kritisiert, dass die staatliche Coronapolitik auf Propaganda und psychologische Beeinflussung setzte und die WHO Desinformation als jede Meinungsäußerung definierte, die den eigenen Auffassungen widersprach. Er bemängelt, dass Online-Plattformen zur Löschung von Inhalten gedrängt wurden, was seiner Ansicht nach gegen die Meinungsfreiheit verstößt und die öffentliche Debatte schädigt.",
+      "source_title": "Politische Polarisierung während der Pandemie - Tagesspiegel Background",
+      "url": "https://background.tagesspiegel.de/gesundheit-und-e-health/monitoring/politische-polarisierung-waehrend-der-pandemie",
+      "platform": "Presse"
+    },
+    {
+      "name": "Professor Dr. Marcel Lewandowski",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Professor Lewandowski analysiert die Polarisierung in inhaltliche und affektive Dimensionen, wobei die Coronapandemie politisiert wurde und der Impfstatus identitätsstiftend wirkte. Er stellt fest, dass geringe formale Bildung, niedrigeres Einkommen und eine rechte politische Orientierung mit einer Verweigerungshaltung gegenüber Maßnahmen verbunden sind.",
+      "source_title": "Politische Polarisierung während der Pandemie - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243656",
+      "platform": "Presse"
+    },
+    {
+      "name": "Heike Klefner",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Heike Kleffner hebt die Zunahme von Verschwörungsideologien mit antisemitischen und rechtsextremen Hintergründen sowie den Anstieg politisch rechtsmotivierter Gewalttaten während der Pandemie hervor. Sie nennt QAnon als zentrales Element für eine neue Generation von Tätern und betont, dass Zustimmung zu Verschwörungsideologien als Einstiegsdroge für ein antimodernes Weltbild dienen kann.",
+      "source_title": "Politische Polarisierung während der Pandemie - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243656",
+      "platform": "Presse"
+    },
+    {
+      "name": "Professor Dr. Lena Frischlich",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Professor Frischlich definiert Fehlinformation und Desinformation und betont, dass die Verbreitung von Fehlinformation von vielen komplexen Faktoren abhängt, einschließlich individueller Eigenschaften und sozialer Kontexte. Sie weist darauf hin, dass auch reichweitenstarke Akteure wie Politiker zur Verbreitung beitragen und dass Gegenmaßnahmen das komplexe System von Fehlinformationen berücksichtigen müssen.",
+      "source_title": "Pandemic and Infodemic - Guest: Dr. Lena Frischlich - CAIS",
+      "url": "https://cais-research.de/en/news/pandemic-and-infodemic-guest-dr-lena-frischlich/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Professor Dr. Michael Butter",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Professor Butter betont, dass Verschwörungstheorien als Katalysatoren für Radikalisierung und Gewalt ernst zu nehmen sind, aber er differenziert auch und weist darauf hin, dass nicht jede als Verschwörungstheorie bezeichnete Aussage wissenschaftlich eine ist. Er stellt fest, dass nicht alle Verschwörungstheorien gleichermaßen gefährlich sind und dass die Pandemie eher ein Katalysator für bestehende Tendenzen war.",
+      "source_title": "Stellungnahme zur öffentlichen Anhörung zum Thema „Desinformation, Radikalisierung und gesellschaftliche Polarisierung“ der Enquete-Kommission",
+      "url": "https://www.bundestag.de/resource/blob/1243116/21-27-66-Stellungnahme-des-Sachverstaendigen-Prof-Dr-Michael-Butter.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "AfD Fraktion (Herr Lausen)",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "SPD Fraktion (Frau Dr. Seitzüen)",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Bündnis 90/Die Grünen Fraktion (Frau Dr. Pichotter)",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Die Linke Fraktion (Herr Göran)",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}
