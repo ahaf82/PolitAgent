@@ -1,0 +1,129 @@
+# Befragung der Bundesregierung (Bundeskanzler)
+
+## Sitzungs-Metadaten
+- **Sitzung:** 114. Sitzung
+- **Datum:** 2026-12-09
+- **Tagesordnungspunkt (TOP):** 1
+- **Originaltitel:** 114. Sitzung vom 09.12.2026. TOP 1: Befragung der Bundesregierung (Bundeskanzler)
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=UL6FjkruSmg)
+
+## Kurzzusammenfassung
+In der 114. Sitzung des Deutschen Bundestages fand die Befragung des Bundeskanzlers Friedrich Merz statt. Die Debatte wurde von anfänglichen Störungen und Ordnungsrufen geprägt. Der Bundeskanzler betonte die Stärke der deutschen Demokratie und die Notwendigkeit, die freiheitliche Ordnung zu schützen. Im Anschluss an seine einleitenden Worte fand eine Fragerunde statt, in der die Fraktionen verschiedene Themen ansprachen, darunter die Wahlergebnisse in Sachsen-Anhalt, die Migrationspolitik, die Bekämpfung des Terrorismus, die Energiepolitik, die Rentenreform und die Unterstützung der Ukraine.
+
+## Kernaussagen und Positionen der Fraktionen
+- **Bundesregierung (Friedrich Merz):**
+  - Die deutsche Demokratie ist stabil und wehrhaft.
+  - Demokratie und Rechtsstaat sind nicht abwählbar.
+  - Die Bürger sind wachsam und die Freiheit sowie die Rechte aller werden geschützt.
+  - Die Bundesregierung strebt eine Politik in der politischen Mitte an.
+  - Die Stabilität der Demokratie muss gepflegt werden, auch durch die Regierung und das Parlament.
+  - Die Bundesregierung arbeitet täglich an notwendigen Veränderungen für eine gute, gerechte und friedliche Zukunft.
+  - Bei der Bekämpfung von Extremismus und Terrorismus werden sowohl islamistische als auch rechtsextremistische Gefahren gleichermaßen bekämpft.
+  - Die Bundesregierung hat Maßnahmen ergriffen, um die Aktivitäten der russischen Schattenflotte einzuschränken und plant weitere Kontrollen im Ostseeraum.
+  - Die Bundesregierung setzt auf eine Kraftwerkstrategie mit Gaskraftwerken zur Sicherung der Energieversorgung und strebt die Bezahlbarkeit von Energie an.
+  - Es werden alle Mittel des Bundes eingesetzt, um Standards bei Inklusion und Teilhaberechten zu sichern, insbesondere in Bezug auf Sachsen-Anhalt.
+  - Die Bundesregierung hat Maßnahmen ergriffen, um die Belastung durch Spritpreise zu senken und plant einen "Spritpreisdeckel", wobei Versorgungssicherheit im Vordergrund steht.
+  - Die Unterstützung der Ukraine ist notwendig, um die politische Ordnung und den Frieden auf dem europäischen Kontinent zu erhalten.
+  - Die Abgeordneten werden in die Rentenversicherung einbezogen, die genaue Ausgestaltung ist jedoch eine Aufgabe des Bundestages selbst.
+- **AfD-Fraktion:**
+  - Grundlegende Änderung der Politik angesichts der Wählerwanderung ist notwendig.
+  - Kritik an der aktuellen Migrationspolitik und Forderung nach einer Politik, die den Wahlversprechen entspricht und nicht mit der SPD zusammenhängt.
+  - Kritik an der Sicherheitspolitik und der Annahme, dass die größte Sicherheitsgefahr vom islamistischen Terror ausgeht, was eine Korrektur des sicherheitspolitischen Fokus erfordere.
+  - Kritik an der Kernkraftpolitik und Forderung nach einem Stopp des Rückbaus und der Prüfung einer Wiederinbetriebnahme von Kernkraftwerken.
+  - Kritik am "Spritpreisdeckel" und Forderung nach Steuersenkungen (Abschaffung der CO2-Steuer, Senkung der Mehrwert- und Energiesteuer) sowie Einsparungen bei Waffenlieferungen und Einwanderung.
+- **SPD-Fraktion:**
+  - Betonung der guten Zusammenarbeit innerhalb der Koalition bei der Finanzpolitik und der Einkommensentlastung.
+  - Nachfrage nach den fachlichen Gründen für eine Verzögerung des Beschlusses zur Einkommensentlastung.
+  - Nachfrage nach den konkreten Maßnahmen zur Einschränkung der russischen Schattenflotte und deren Wirksamkeit.
+  - Betonung der Sorge um den Abbau von Inklusions- und Teilhaberechten durch rechtsextreme Forderungen und die Verbesserung der Beschäftigungschancen für Menschen mit Behinderung.
+- **CDU/CSU-Fraktion:**
+  - Betonung der Notwendigkeit, die Arbeitsplätze zu erhalten und neue Partner und Märkte für die EU zu erschließen.
+  - Frage nach den Ergebnissen der Friedensgespräche in Berlin und der weiteren Hilfe für die Ukraine.
+  - Frage nach den Beiträgen der intensivierten Grenzkontrollen zur inneren Sicherheit und deren Weiterentwicklung.
+- **Bündnis 90/Die Grünen:**
+  - Kritik an der fehlenden klaren Haltung des Bundeskanzlers angesichts der Wahl in Sachsen-Anhalt und Forderung nach einem Plan zum Schutz der Bürger.
+  - Kritik an der Bundesregierung bezüglich der Handhabung des Erneuerbare-Energien-Gesetzes und Forderung nach Planungssicherheit für die Branche.
+  - Feststellung, dass der Bundeskanzler die Verantwortung der CDU leugnet und offenbar keinen Plan hat, wie die CDU mit der aktuellen Situation umgeht.
+- **Die Linke:**
+  - Kritik an der Leugnung von Stimmen aus der eigenen Partei für den AfD-Ministerpräsidenten und Kritik an der Übergangsagenda des Bundestages.
+  - Frage nach der Priorität des Bundeskanzlers: Eltern von schwerbehinderten Kindern oder Vonovia-Aktionäre und Blackrock.
+  - Kritik an der Politik als Fehler, der den Nazis den Weg bereitet habe, und Forderung nach einem Kurswechsel zur Bezahlbarkeit des Lebens und Rücknahme von Renten- und Pflegereformen.
+  - Kritik an der Rentenreform und dem Verdienstunterschied zwischen Abgeordneten und Arbeitern, Forderung nach Leistungsgerechtigkeit und Beendigung dieser Ungerechtigkeit.
+
+## Chronologischer Debattenverlauf
+- **[00:00:20](https://www.youtube.com/watch?v=UL6FjkruSmg&t=20s)** - **Sitzungsbeginn / Einleitung**: Die Sitzung wird durch die Präsidentin eröffnet. Nach einer interfraktionellen Vereinbarung zur Erweiterung der Tagesordnung und dem Absetzen einzelner Punkte wird die Zusatzpunkteliste als Grundlage des weiteren Ablaufs beschlossen.
+- **[00:01:16](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1m16s)** - **Aufruf TOP 1**: Der Bundeskanzler Friedrich Merz wird zur Befragung aufgerufen.
+- **[00:01:30](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1m30s)** - **Eröffnende Ausführungen des Bundeskanzlers**: Bundeskanzler Merz beginnt seine einleitenden Ausführungen mit Bezug auf die Ereignisse des Vortages.
+- **[00:01:59](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1m59s)** - **Zwischenrufe und Ordnungsrufe**: Die Präsidentin verhängt wiederholt Ordnungsrufe aufgrund von Zwischenrufen und Inszenierungen im Plenum, um die Würde des Parlaments zu wahren.
+- **[00:04:06](https://www.youtube.com/watch?v=UL6FjkruSmg&t=4m6s)** - **Fortsetzung der Ausführungen**: Der Bundeskanzler setzt seine einleitenden Worte fort und betont die Stärke der deutschen Demokratie und Rechtsstaatlichkeit.
+- **[00:06:54](https://www.youtube.com/watch?v=UL6FjkruSmg&t=6m54s)** - **Weitere Ordnungsrufe**: Die Präsidentin greift erneut gegen Störungen ein und erteilt weitere Ordnungsrufe.
+- **[00:08:42](https://www.youtube.com/watch?v=UL6FjkruSmg&t=8m42s)** - **Schluss der einleitenden Worte**: Der Bundeskanzler beendet seine einleitenden Ausführungen mit der Hoffnung auf eine gute politische Kultur.
+- **[00:09:27](https://www.youtube.com/watch?v=UL6FjkruSmg&t=9m27s)** - **Formelle Eröffnung der Befragung**: Die Präsidentin eröffnet die eigentliche Befragung und erläutert die Zeitvorgaben.
+- **[00:10:27](https://www.youtube.com/watch?v=UL6FjkruSmg&t=10m27s)** - **Erste Frage (AfD)**: Dr. Baumann (AfD) fragt den Bundeskanzler nach einer grundlegenden Änderung seiner Politik angesichts der Wahlergebnisse.
+- **[00:11:31](https://www.youtube.com/watch?v=UL6FjkruSmg&t=11m31s)** - **Antwort Bundeskanzler (AfD-Frage)**: Der Bundeskanzler lehnt den vorgeschlagenen Weg der AfD ab und betont die Stärke der Regierungskoalition.
+- **[00:13:04](https://www.youtube.com/watch?v=UL6FjkruSmg&t=13m4s)** - **Nachfrage (AfD)**: Dr. Baumann fragt nach der Übereinstimmung mit der dänischen Ministerpräsidentin bezüglich der nationalen Identität.
+- **[00:13:34](https://www.youtube.com/watch?v=UL6FjkruSmg&t=13m34s)** - **Antwort Bundeskanzler (AfD-Nachfrage)**: Der Bundeskanzler lehnt die Rhetorik ab und betont die Notwendigkeit der Aufnahme und Integration von Menschen aus vielen Ländern.
+- **[00:14:20](https://www.youtube.com/watch?v=UL6FjkruSmg&t=14m20s)** - **Zweite Frage (SPD)**: Frauke Heiligenstadt (SPD) fragt nach den fachlichen Gründen gegen einen schnellen Beschluss zur Einkommensentlastung.
+- **[00:15:13](https://www.youtube.com/watch?v=UL6FjkruSmg&t=15m13s)** - **Antwort Bundeskanzler (SPD-Frage)**: Der Bundeskanzler erklärt, dass das Angebot zur Entkopplung der Einkommensteuerreform besteht.
+- **[00:16:25](https://www.youtube.com/watch?v=UL6FjkruSmg&t=16m25s)** - **Nachfrage (SPD)**: Frauke Heiligenstadt fragt nach der Nachvollziehbarkeit für Bürger, wenn Politikbereiche verknüpft werden.
+- **[00:17:01](https://www.youtube.com/watch?v=UL6FjkruSmg&t=17m1s)** - **Antwort Bundeskanzler (SPD-Nachfrage)**: Der Bundeskanzler bejaht die Entkopplung und nimmt das Angebot zur Verabschiedung der Einkommensteuerreform an.
+- **[00:17:21](https://www.youtube.com/watch?v=UL6FjkruSmg&t=17m21s)** - **Dritte Frage (Bündnis 90/Die Grünen)**: Katharina Dröge (Bündnis 90/Die Grünen) kritisiert die fehlende klare Haltung des Bundeskanzlers und fragt nach seinem Plan.
+- **[00:18:48](https://www.youtube.com/watch?v=UL6FjkruSmg&t=18m48s)** - **Antwort Bundeskanzler (Grüne-Frage)**: Der Bundeskanzler weist die Verdächtigung zurück und erklärt, dass CDU-Abgeordnete die Wahl nicht mitgetragen haben.
+- **[00:19:15](https://www.youtube.com/watch?v=UL6FjkruSmg&t=19m15s)** - **Disruption und Ordnungsruf**: Die Präsidentin greift bei störenden Zwischenrufen ein und erteilt einen Ordnungsruf.
+- **[00:20:04](https://www.youtube.com/watch?v=UL6FjkruSmg&t=20m4s)** - **Fortsetzung der Antwort (Grüne-Frage)**: Der Bundeskanzler wiederholt, dass es keinen Beleg für die Mitwahl des Ministerpräsidenten durch CDU-Abgeordnete gibt und erläutert die Stimmenverteilung.
+- **[00:21:36](https://www.youtube.com/watch?v=UL6FjkruSmg&t=21m36s)** - **Nachfrage (Grüne)**: Katharina Dröge fragt, ob der Abgeordnete Friedrich Merz zustimmen wird, wenn der Bundestag einen AfD-Verbotsantrag einbringt.
+- **[00:22:15](https://www.youtube.com/watch?v=UL6FjkruSmg&t=22m15s)** - **Antwort Bundeskanzler (Grüne-Nachfrage)**: Der Bundeskanzler erklärt, dass die Bundesregierung keine weiteren Entscheidungen bezüglich eines AfD-Verbotsverfahrens treffen wird, bevor die Entscheidung des Verwaltungsgerichts Köln vorliegt.
+- **[00:23:14](https://www.youtube.com/watch?v=UL6FjkruSmg&t=23m14s)** - **Unterbrechung und Ankündigung**: Die Präsidentin kündigt weitere Ordnungsrufe aufgrund der unwürdigen Atmosphäre an.
+- **[00:23:41](https://www.youtube.com/watch?v=UL6FjkruSmg&t=23m41s)** - **Vierte Frage (CDU/CSU)**: Thiemo Chrupalla (CDU/CSU) fragt nach der Handelsagenda der EU und der Sicherung von Arbeitsplätzen.
+- **[00:24:18](https://www.youtube.com/watch?v=UL6FjkruSmg&t=24m18s)** - **Antwort Bundeskanzler (CDU/CSU-Frage)**: Der Bundeskanzler berichtet über Fortschritte bei Handelsabkommen mit Indien und dem Mercosur-Abkommen.
+- **[00:26:00](https://www.youtube.com/watch?v=UL6FjkruSmg&t=26m0s)** - **Nachfrage (CDU/CSU)**: Thiemo Chrupalla fragt nach Maßnahmen gegen unlauteren Wettbewerb und Überkapazitäten.
+- **[00:26:34](https://www.youtube.com/watch?v=UL6FjkruSmg&t=26m34s)** - **Antwort Bundeskanzler (CDU/CSU-Nachfrage)**: Der Bundeskanzler erklärt, dass die EU ihr handelspolitisches Instrumentarium schärft, um auf Dumping und Subventionen reagieren zu können.
+- **[00:27:22](https://www.youtube.com/watch?v=UL6FjkruSmg&t=27m22s)** - **Fünfte Frage (Die Linke)**: Ines Schwerdtner (Die Linke) kritisiert die Leugnung der Stimmen und fragt nach der Priorität des Bundeskanzlers (Eltern von schwerbehinderten Kindern vs. Aktionäre).
+- **[00:28:30](https://www.youtube.com/watch?v=UL6FjkruSmg&t=28m30s)** - **Antwort Bundeskanzler (Linke-Frage)**: Der Bundeskanzler weist die Behauptung zurück und erklärt, dass er sich für den Schutz von Kindern mit Behinderung einsetzt und Hilfe angeboten hat.
+- **[00:30:30](https://www.youtube.com/watch?v=UL6FjkruSmg&t=30m30s)** - **Nachfrage (Die Linke)**: Ines Schwerdtner wiederholt ihre Frage nach der Priorität und fragt, ob der Bundeskanzler Maßnahmen für die Schwächsten ergreift.
+- **[00:30:51](https://www.youtube.com/watch?v=UL6FjkruSmg&t=30m51s)** - **Antwort Bundeskanzler (Linke-Nachfrage)**: Der Bundeskanzler betont, dass viel für Menschen mit Behinderung getan wird und kritisiert die parteipolitische Instrumentalisierung des Themas.
+- **[00:31:26](https://www.youtube.com/watch?v=UL6FjkruSmg&t=31m26s)** - **Sechste Frage (AfD)**: Martin Hess (AfD) fragt nach den Maßnahmen zur Verbesserung der Sicherheit und wann die Bürger wieder unbeschwert Weihnachtsmärkte besuchen können.
+- **[00:32:56](https://www.youtube.com/watch?v=UL6FjkruSmg&t=32m56s)** - **Antwort Bundeskanzler (AfD-Frage)**: Der Bundeskanzler weist den Zusammenhang zwischen Migration und Terrorgefahr zurück und betont die schrittweise Lösung des Problems, sowie die gesunkene Zahl der Einwanderer.
+- **[00:34:13](https://www.youtube.com/watch?v=UL6FjkruSmg&t=34m13s)** - **Nachfrage (AfD)**: Martin Hess fragt, ob die Sicherheitsbehörden versagt haben und ob der Fokus auf Rechtsextremismus statt islamistischem Terror liege.
+- **[00:34:56](https://www.youtube.com/watch?v=UL6FjkruSmg&t=34m56s)** - **Antwort Bundeskanzler (AfD-Nachfrage)**: Der Bundeskanzler erklärt, dass sowohl islamistische als auch rechtsextremistische Gefahren anerkannt und bekämpft werden.
+- **[00:35:32](https://www.youtube.com/watch?v=UL6FjkruSmg&t=35m32s)** - **Siebte Frage (SPD)**: Simtje Möller (SPD) fragt nach den Maßnahmen zur Einschränkung der russischen Schattenflotte und deren Wirksamkeit.
+- **[00:36:38](https://www.youtube.com/watch?v=UL6FjkruSmg&t=36m38s)** - **Antwort Bundeskanzler (SPD-Frage)**: Der Bundeskanzler berichtet über Kontrollen und Zurückweisungen von Schiffen im Ostseeraum und kündigt weitere Maßnahmen an.
+- **[00:38:44](https://www.youtube.com/watch?v=UL6FjkruSmg&t=38m44s)** - **Achte Frage (Bündnis 90/Die Grünen)**: Britta Hasselmann (Bündnis 90/Die Grünen) kritisiert die Leugnung der Verantwortung der CDU und fragt nach dem Plan der CDU im Umgang mit der Situation.
+- **[00:40:12](https://www.youtube.com/watch?v=UL6FjkruSmg&t=40m12s)** - **Antwort Bundeskanzler (Grüne-Frage)**: Der Bundeskanzler kündigt den Ausschluss von Personen an, die sich mit der neuen Regierung in Sachsen-Anhalt begeben und betont die Respektierung des Wahlgeheimnisses.
+- **[00:41:44](https://www.youtube.com/watch?v=UL6FjkruSmg&t=41m44s)** - **Nachfrage (Bündnis 90/Die Grünen)**: Britta Hasselmann fragt, was den Bundeskanzler zu Äußerungen von Gelassenheit veranlasst habe.
+- **[00:43:49](https://www.youtube.com/watch?v=UL6FjkruSmg&t=43m49s)** - **Antwort Bundeskanzler (Grüne-Nachfrage)**: Der Bundeskanzler stellt klar, dass von Normalität nicht die Rede war und betont die Stabilität der Demokratie.
+- **[00:44:23](https://www.youtube.com/watch?v=UL6FjkruSmg&t=44m23s)** - **Neunte Frage (CDU/CSU)**: Florian Oßner (CDU/CSU) fragt nach den Beiträgen der intensivierten Grenzkontrollen und deren Weiterentwicklung.
+- **[00:44:51](https://www.youtube.com/watch?v=UL6FjkruSmg&t=44m51s)** - **Antwort Bundeskanzler (CDU/CSU-Frage)**: Der Bundeskanzler erläutert die Effektivität der Grenzkontrollen bei der Bekämpfung illegaler Migration, Schlepperei und der Vollstreckung von Haftbefehlen.
+- **[00:46:06](https://www.youtube.com/watch?v=UL6FjkruSmg&t=46m6s)** - **Nachfrage (CDU/CSU)**: Florian Oßner fragt nach der Stärkung der Bundespolizei.
+- **[00:46:19](https://www.youtube.com/watch?v=UL6FjkruSmg&t=46m19s)** - **Antwort Bundeskanzler (CDU/CSU-Nachfrage)**: Der Bundeskanzler informiert, dass die Bundespolizei wächst und dankt den Beamten für ihre Arbeit.
+- **[00:47:03](https://www.youtube.com/watch?v=UL6FjkruSmg&t=47m3s)** - **Zehnte Frage (Die Linke)**: Pantisano (Die Linke) kritisiert die Politik gegenüber Migranten und fragt nach einem Kurswechsel oder Rücktritt des Bundeskanzlers.
+- **[00:48:38](https://www.youtube.com/watch?v=UL6FjkruSmg&t=48m38s)** - **Antwort Bundeskanzler (Linke-Frage)**: Der Bundeskanzler bekräftigt die Bedeutung von Menschen mit Migrationshintergrund und weist die Unterstellungen zurück.
+- **[00:49:21](https://www.youtube.com/watch?v=UL6FjkruSmg&t=49m21s)** - **Nachfrage (Die Linke)**: Pantisano vergleicht die aktuelle Politik mit der Weimarer Republik und fragt nach einem Kurswechsel und der Rücknahme von Renten- und Pflegereformen.
+- **[00:49:58](https://www.youtube.com/watch?v=UL6FjkruSmg&t=49m58s)** - **Eingreifen der Präsidentin und Ordnungsruf**: Die Präsidentin greift bei Nazivergleichen und der Missachtung von Vereinbarungen ein und erteilt einen weiteren Ordnungsruf.
+- **[00:50:35](https://www.youtube.com/watch?v=UL6FjkruSmg&t=50m35s)** - **Antwort Bundeskanzler (Linke-Nachfrage)**: Der Bundeskanzler bezeichnet die Vergleiche als historisch fragwürdig und betont die Relevanz für die Lebenswirklichkeit heute.
+- **[00:51:37](https://www.youtube.com/watch?v=UL6FjkruSmg&t=51m37s)** - **Elfte Frage (AfD)**: Dr. Paul Schmidt (AfD) fragt nach dem Stopp des Kernkraft-Rückbaus und der Wiederinbetriebnahme von Kernkraftwerken.
+- **[00:52:56](https://www.youtube.com/watch?v=UL6FjkruSmg&t=52m56s)** - **Antwort Bundeskanzler (AfD-Frage)**: Der Bundeskanzler bezeichnet die Entscheidung zur Stilllegung als Fehler, erklärt jedoch, dass die Wiederinbetriebnahme Jahre dauern würde und die Energiewende mit Einschränkungen bei Subventionen vorangetrieben wird.
+- **[00:54:06](https://www.youtube.com/watch?v=UL6FjkruSmg&t=54m6s)** - **Nachfrage (AfD)**: Dr. Paul Schmidt fragt, ob der Fehler rückgängig gemacht werden könne.
+- **[00:54:49](https://www.youtube.com/watch?v=UL6FjkruSmg&t=54m49s)** - **Antwort Bundeskanzler (AfD-Nachfrage)**: Der Bundeskanzler erläutert die Kraftwerkstrategie mit Gaskraftwerken und die Genehmigung durch Brüssel.
+- **[00:55:23](https://www.youtube.com/watch?v=UL6FjkruSmg&t=55m23s)** - **Zwölfte Frage (SPD)**: Heike Holberch (SPD) fragt nach konkreten Maßnahmen zur Sicherung der Inklusion, Verhinderung des Abbaus von Unterstützungsangeboten und Verbesserung der Beschäftigungschancen für Menschen mit Behinderung.
+- **[00:56:28](https://www.youtube.com/watch?v=UL6FjkruSmg&t=56m28s)** - **Antwort Bundeskanzler (SPD-Frage)**: Der Bundeskanzler betont, dass Deutschland viel für Menschen mit Behinderung tut, räumt aber Schwierigkeiten auf dem Arbeitsmarkt ein und versichert, dass der Bund mit allen Mitteln Standards sichern wird.
+- **[00:57:47](https://www.youtube.com/watch?v=UL6FjkruSmg&t=57m47s)** - **Nachfrage (SPD)**: Heike Holberch fragt nach der Rolle des Behindertengleichstellungsgesetzes und der Barrierefreiheit in der Privatwirtschaft.
+- **[00:58:10](https://www.youtube.com/watch?v=UL6FjkruSmg&t=58m10s)** - **Antwort Bundeskanzler (SPD-Nachfrage)**: Der Bundeskanzler erklärt, dass das Gesetz in der Beratung ist und eine Abwägung bezüglich Belastungen für die Wirtschaft stattfindet, aber die Betroffenen im Blick sind.
+- **[00:58:55](https://www.youtube.com/watch?v=UL6FjkruSmg&t=58m55s)** - **Dreizehnte Frage (Bündnis 90/Die Grünen)**: Julia Verlinden (Bündnis 90/Die Grünen) fragt nach Planungssicherheit für die Erneuerbaren-Branche und der EU-rechtlichen Genehmigung des Erneuerbaren-Energien-Gesetzes.
+- **[01:00:09](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h0m9s)** - **Antwort Bundeskanzler (Grüne-Frage)**: Der Bundeskanzler kann keine Aussage zur EU-Kommission treffen, betont aber, dass die Bundesregierung den Kompromiss mitträgt und Kosten senken will.
+- **[01:01:35](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h1m35s)** - **Nachfrage (Bündnis 90/Die Grünen)**: Julia Verlinden fragt nach konkreten Maßnahmen zur Sicherstellung der Rechtssicherheit zum 1. Januar.
+- **[01:02:12](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h2m12s)** - **Antwort Bundeskanzler (Grüne-Nachfrage)**: Der Bundeskanzler versichert, dass die Bundeswirtschaftsministerin schnell die Genehmigung in Brüssel erwirken wird.
+- **[01:02:46](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h2m46s)** - **Protokollvermerk und Übergabe**: Die Präsidentin macht einen Protokollvermerk zu erteilten Ordnungsrufen und kündigt einen Stimmungswechsel im Vorsitz an.
+- **[01:03:05](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h3m5s)** - **Vierzehnte Frage (CDU/CSU)**: Jan-Wilhelm Pohlmann (CDU/CSU) fragt nach den Ergebnissen der Friedensgespräche in Berlin und der weiteren Hilfe für die Ukraine.
+- **[01:03:37](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h3m37s)** - **Antwort Bundeskanzler (CDU/CSU-Frage)**: Der Bundeskanzler berichtet über Verabredungen zur weiteren Hilfe der Ukraine und die Anerkennung der Rolle Europas bei Friedensgesprächen.
+- **[01:05:00](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h5m0s)** - **Nachfrage (CDU/CSU)**: Jan-Wilhelm Pohlmann fragt nach dem konkreten Mehrwert der Unterstützung der Ukraine für Deutschland.
+- **[01:05:14](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h5m14s)** - **Antwort Bundeskanzler (CDU/CSU-Nachfrage)**: Der Bundeskanzler betont, dass die Hilfe für die Ukraine notwendig ist, um die politische Ordnung und den Frieden in Europa zu erhalten.
+- **[01:06:06](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h6m6s)** - **Fünfzehnte Frage (Die Linke)**: Janine Wissler (Die Linke) fragt zur Rentenreform und der Einbeziehung von Bundestagsabgeordneten in die gesetzliche Rente.
+- **[01:07:25](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h7m25s)** - **Antwort Bundeskanzler (Linke-Frage)**: Der Bundeskanzler erklärt, dass die Einbeziehung der Abgeordneten eine Aufgabe des Bundestages selbst sei und die Bundesregierung die übrige Reform konzipieren werde.
+- **[01:08:31](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h8m31s)** - **Nachfrage (Die Linke)**: Janine Wissler fragt nach der Haltung des Bundeskanzlers zu Vorbehalten innerhalb der CDU/CSU bezüglich der Rentenversicherung für Abgeordnete.
+- **[01:09:11](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h9m11s)** - **Antwort Bundeskanzler (Linke-Nachfrage)**: Der Bundeskanzler erklärt, dass er aufgrund einer Reise nicht an der Debatte teilnehmen kann und betont, dass die Entscheidung zur Altersversorgung der Abgeordneten eine des Bundestages sei.
+- **[01:09:54](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h9m54s)** - **Sechzehnte Frage (AfD)**: Stefan Kotré (AfD) kritisiert den geplanten "Spritpreisdeckel" und fordert Steuersenkungen.
+- **[01:11:16](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h11m16s)** - **Antwort Bundeskanzler (AfD-Frage)**: Der Bundeskanzler erläutert die Entscheidung für den "Spritpreisdeckel" unter Berücksichtigung der Versorgungssicherheit und der Notwendigkeit angemessener Energiepreise.
+- **[01:12:20](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h12m20s)** - **Nachfrage (AfD)**: Stefan Kotré äußert Bedenken bezüglich der Versorgungssicherheit beim "Spritpreisdeckel" und fordert erneut Steuersenkungen.
+- **[01:13:05](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h13m5s)** - **Antwort Bundeskanzler (AfD-Nachfrage)**: Der Bundeskanzler betont die fortgesetzte Unterstützung für die Ukraine und die Abwägung der Gründe für den "Spritpreisdeckel", dessen Wirksamkeit evaluiert werde.
+- **[01:13:38](https://www.youtube.com/watch?v=UL6FjkruSmg&t=1h13m38s)** - **Schluss der Befragung**: Die Befragung des Bundeskanzlers ist beendet und der nächste Tagesordnungspunkt wird aufgerufen.

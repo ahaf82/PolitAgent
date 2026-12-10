@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die Debatte im Deutschen Bundestag zur Befragung des Bundeskanzlers Friedrich Merz fokussierte sich auf die Auswirkungen der jüngsten Wahl in Sachsen-Anhalt, die internationale Sicherheitspolitik, Energie- und Migrationsfragen sowie wirtschaftliche Entlastungen. Außerhalb des Plenums äußerten sich die Abgeordneten unterschiedlich zu diesen Themen. Während die Regierungsparteien auf die Stärke der Demokratie und die Notwendigkeit der Integration pochten, kritisierte die AfD die Politik der Bundesregierung scharf und forderte nationale Interessen über internationale Verpflichtungen zu stellen. Die Grünen drängten auf ein schnelles AfD-Verbotsverfahren und kritisierten die CDU für ihre Haltung zu den Wahlergebnissen. Die CDU/CSU-Fraktion betonte die Notwendigkeit einer Neuausrichtung der Migrationspolitik und die Stärkung der heimischen Wirtschaft. Die SPD hob die erfolgreiche Zusammenarbeit innerhalb der Koalition hervor und stellte Fragen zur zügigen Umsetzung von Entlastungsmaßnahmen.",
+  "sources": [
+    {
+      "name": "Friedrich Merz",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Bundeskanzler Friedrich Merz betonte nach der Wahl in Sachsen-Anhalt, dass die deutsche Demokratie wehrhaft sei und dass es keinen Grund zur Befürchtung gebe, sie aus den Angeln zu heben, räumte aber die Notwendigkeit ein, die Stabilität zu pflegen. Er sprach sich zudem für eine langsameren Ausbau erneuerbarer Energien aus, zugunsten flexiblerer und steuerbarer Stromerzeugung durch Gaskraftwerke, und betonte die Notwendigkeit der Integration von Zuwanderern für den Arbeitsmarkt.",
+      "source_title": "Siegmund-Wahl in Sachsen-Anhalt: Kanzler Merz äußert sich",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Baumann",
+      "party": "AfD",
+      "found": false,
+      "statement": "Dr. Baumann zeigte sich nach der Wahl in Sachsen-Anhalt fassungslos über die Kandidatenaufstellung und kritisierte die Bundesregierung für ihre zögerliche Haltung. Er äußerte sich optimistisch bezüglich der AfD-Position, die nach seiner Einschätzung bei 48% lag, und sah die Wahl als Zwischenschritt für weitere Erfolge.",
+      "source_title": "AfD-Politiker Baumann: Wahl in Magdeburg nur Zwischenschritt",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Frauke Heiligenstadt",
+      "party": "SPD",
+      "found": false,
+      "statement": "Frauke Heiligenstadt betont die Handlungsfähigkeit der Bundesregierung und befürwortet die steuerliche Entlastung kleiner und mittlerer Einkommen sowie die Prüfung von Übergewinnsteuern für Mineralölkonzerne. Sie kritisiert die Union für Forderungen nach Steuersenkungen ohne Gegenfinanzierung und betont die Notwendigkeit, die Steuergerechtigkeit nicht aus den Augen zu verlieren.",
+      "source_title": "Klare Linie der Koalition: Entlastung, faire Regeln, mehr Gerechtigkeit - Frauke Heiligenstadt",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Katharina Dröge",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Katharina Dröge kritisiert die CDU und Bundeskanzler Merz für ihre Reaktion auf die Wahlergebnisse in Sachsen-Anhalt und fordert eine klare Haltung zum Schutz der Bürger vor Rechtsextremismus. Sie drängt auf ein schnelles AfD-Verbotsverfahren und hält die Union für unklar in dieser Frage.",
+      "source_title": "Dröge lobt Unterstützung für CDU-Kandidatin in Sachsen-Anhalt",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Thiemo Chrupalla",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Ines Schwerdtner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Martin Hess",
+      "party": "AfD",
+      "found": true,
+      "statement": "Martin Hess fordert weitreichende Konsequenzen nach mutmaßlich islamistischen Anschlägen, kritisiert die Sicherheits- und Migrationspolitik der Bundesregierung und spricht sich für eine gut ausgerüstete Bundespolizei aus.",
+      "source_title": "ATTACK ON CSD: \"This is deadly naivety!\" AfD-Politiker Hess demands measures against Islamism",
+      "url": "https://www.youtube.com/watch?v=AUZIYQELKSZ6BJiKC6sUdVYiu3b9m0HtVsysjgaVoXQUaKSmzPmS9kmsQQL4cA934vdkLr7-L9lfAPFXStuZkK090ZTTrp-u8mLOnVJj-5WDlcI1D4p3LvgfFT9tB1_YpNPA845JQOfO_ag=",
+      "platform": "Social Media"
+    }
+  ]
+}

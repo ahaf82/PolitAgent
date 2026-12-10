@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die Abgeordneten, die sich zum Thema ganztägige Bildung äußerten, zeigten unterschiedliche Schwerpunkte. Mareike Wulf (CDU/CSU) hob die Bedeutung des Rechtsanspruchs und die finanzielle Unterstützung des Bundes hervor, während Christian Zaum (AfD) die offene Ganztagsschule kritisierte. Jasmin Arbabian-Vogel (SPD) thematisierte die Rolle von Unternehmen und die Bedeutung von Diversität, während Dr. Konrad Körner (CSU) sich für Bürokratieabbau im Bereich Fördermittel aussprach. Maren Kaminski (Die Linke) konzentrierte sich auf Bildungsgerechtigkeit und die Stärkung von Fachkräften. Extern zeigten sich die Abgeordneten in ihren jeweiligen Rollen und Parteizugehörigkeiten engagiert, um ihre Positionen zu diesem Thema zu vertreten.",
+  "sources": [
+    {
+      "name": "Mareike Wulf",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Mareike Wulf begrüßt die Verlängerung der Fristen für Bundesmittel zum Ausbau der Ganztagsbetreuung und betont, dass der Bund die Länder und Kommunen dabei nicht allein lässt. Sie hebt die Bedeutung von Planungssicherheit für Kommunen und Familien hervor und sieht den Ganztagsausbau als wichtigen Baustein für Bildung und Vereinbarkeit von Familie und Beruf.",
+      "source_title": "Ganztagsausbau: Mareike Wulf begrüßt verlängerte Fristen für Bundesmittel - Holzminden News",
+      "url": "https://archiv.holzminden-news.de/panorama/16563-ganztagsausbau-mareike-wulf-begruesst-verlaengerte-fristen-fuer-bundesmittel",
+      "platform": "Presse"
+    },
+    {
+      "name": "Konrad Körner",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Konrad Körner betont die Wichtigkeit des Bürokratieabbaus, insbesondere im Bereich der Fördermittelvergabe, und berichtet von eigenen Erfahrungen, die die Komplexität von Antragsverfahren verdeutlichen.",
+      "source_title": "Der Senkrechtstarter - Bayerische Staatszeitung",
+      "url": "https://www.bayerische-staatszeitung.de/staatszeitung/politik/detailansicht-politik/artikel/der-senkrechtstarter.html",
+      "platform": "Presse"
+    },
+    {
+      "name": "Christian Zaum",
+      "party": "AfD",
+      "found": true,
+      "statement": "Christian Zaum äußert Kritik an der offenen Ganztagsschule und bemängelt, dass diese unter den bereits bestehenden Problemen von Lehrermangel und Unterrichtsausfall leidet.",
+      "source_title": "Christian Zaum — Bundestag, 2025-06-26 — Redebeitrag im Deutschen Bundestag — wahl.de",
+      "url": "https://www.wahl.de/rede/bund/21-14-ID211414300-p_5mxpqvm4pesec6fc",
+      "platform": "Presse"
+    },
+    {
+      "name": "Jasmin Arbabian-Vogel",
+      "party": "SPD",
+      "found": true,
+      "statement": "Jasmin Arbabian-Vogel spricht über ihre Erfahrungen als Unternehmerin und betont die Bedeutung von Diversität sowie die Rolle von Unternehmen in der Gesellschaft. Sie hebt hervor, dass sie und andere Unternehmerinnen eine \"weibliche\" Seite in die Wirtschaft bringen, die von Nachhaltigkeit und Behutsamkeit geprägt ist.",
+      "source_title": "Frau Jasmin Arbabian-Vogel | BMWE - bundeswirtschaftsministerium.de",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/frauen-unternehmen/Personen/DE/Vorbildunternehmerinnen/Jasmin-Arbabian-Vogel.html",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Aija Reinhalter",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Mareike Witkowski",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Maren Kaminski",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Maren Kaminski setzt sich für soziale Gerechtigkeit, gute Arbeitsbedingungen und ein gerechtes Bildungssystem ein. Als ehemalige Gewerkschaftssekretärin der GEW betont sie die Notwendigkeit von Bildungsgerechtigkeit und kritisiert eine Kürzung der Bundesmittel für Kita-Qualität.",
+      "source_title": "Über Mich - Maren Kaminski",
+      "url": "https://www.maren-kaminski.de/info/ueber-mich/",
+      "platform": "Website"
+    }
+  ]
+}
