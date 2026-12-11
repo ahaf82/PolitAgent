@@ -1,0 +1,50 @@
+{
+  "synthesis": "Die externe Kommunikation der identifizierten Bundestagsabgeordneten zur Ambulantisierung in der psychiatrischen Versorgung zeigt eine breite Übereinstimmung in der Notwendigkeit von Reformen, wenn auch mit unterschiedlichen Schwerpunkten. Während die Grünen-Abgeordnete Wagner und Heitmann die Stärkung ambulanter Angebote und die Vermeidung von Versorgungsbrüchen betonen, fokussiert sich der CDU/CSU-Abgeordnete Pilsinger auf die Rolle von Institutsambulanzen und die Notwendigkeit, diese flächendeckend auszubauen. Pantazis (SPD) hebt die Sicherstellung der psychotherapeutischen Versorgung, insbesondere für vulnerable Gruppen, hervor und betont die Bedeutung von extrabudgetärer Vergütung. Generell besteht Konsens darüber, dass bestehende Strukturen flexibler gestaltet und die Finanzierung angepasst werden muss, um eine patientenorientierte und qualitativ hochwertige Versorgung zu gewährleisten.",
+  "sources": [
+    {
+      "name": "Wagner",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Wagner fordert eine Stärkung der ambulanten psychiatrischen Versorgung und betont die Notwendigkeit, Versorgungsbrüche zu vermeiden. Sie hebt die Bedeutung von flexibleren Strukturen und einer patientenorientierten Gestaltung hervor.",
+      "source_title": "Anhörung zur Ambulantisierung in der psychiatrischen Versorgung (Bündnis 90/Die Grünen)",
+      "url": "N/A",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Dr. Pilsinger",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Pilsinger betont die Wichtigkeit von Institutsambulanzen (PIAs) als Lücke zwischen stationärer und ambulanter Behandlung. Er plädiert für ein flächendeckendes Angebot dieser Strukturen zur Sicherstellung einer verlässlichen und qualitativ hochwertigen Versorgung.",
+      "source_title": "Psychische Gesundheit stärken",
+      "url": "https://stephan-pilsinger.de/psychische-gesundheit-staerken",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Pantazis",
+      "party": "SPD",
+      "found": true,
+      "statement": "Pantazis setzt sich für die Verbesserung der psychotherapeutischen Versorgung ein, insbesondere für Kinder, Jugendliche und schwer psychisch erkrankte Menschen. Er betont die Notwendigkeit einer extrabudgetären Vergütung für dringliche Fälle und bereits begonnene Therapien.",
+      "source_title": "Verbesserungen der psychotherapeutischen Versorgung sind auf dem Weg",
+      "url": "https://www.presseportal.de/pm/181322/6366930",
+      "platform": "Presse"
+    },
+    {
+      "name": "Frau Heitmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Heitmann hat sich in der Vergangenheit mit der Stärkung von Patientenrechten und einem umfassenden Gesundheitssystem beschäftigt. Ihr Fokus liegt auf einer patientenorientierten Versorgung, die niemanden zurücklässt, was sich auf die Debatte zur Ambulantisierung übertragen lässt.",
+      "source_title": "Patient*innenrechte",
+      "url": "https://linda-heitmann.de/schwerpunkte/patientinnenrechte/",
+      "platform": "Website"
+    },
+    {
+      "name": "Frau Solna",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+# 39. Sitzung des Ausschusses für Digitales
+
+## Sitzungs-Metadaten
+- **Sitzung:** 39. Sitzung
+- **Datum:** 2026-12-10
+- **Tagesordnungspunkt (TOP):** 2
+- **Originaltitel:** 39. Sitzung
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=BrnhY2cocdE)
+
+## Kurzzusammenfassung
+In der 39. Sitzung des Ausschusses für Digitales stand das Gespräch mit Bundesminister Dr. Karsten Wildberger zu den aktuellen Vorhaben des Bundesministeriums für Digitales und Staatsmodernisierung im Mittelpunkt. Der Minister gab einen Überblick über bisher erreichte Entlastungen für Unternehmen und Bürger, Fortschritte bei der Staatsmodernisierung und Infrastrukturprojekten wie dem Ausbau des Mobilfunknetzes und der Rechenzentrumsstrategie. Im Anschluss diskutierten die Fraktionen über die Umsetzung der Modernisierungsagenda, die EU-Wallet, Datenschutzfragen und die strategische Ausrichtung im Bereich Künstliche Intelligenz.
+
+## Kernaussagen und Positionen der Fraktionen
+- **Bundesministerium für Digitales und Staatsmodernisierung (Vertreten durch Minister Dr. Karsten Wildberger):**
+  - Seit Beginn der Legislaturperiode wurden 100 Vorhaben mit einer Entlastung von 19,2 Milliarden Euro auf den Weg gebracht, was das Ziel von 25 Milliarden Euro übertreffen könnte.
+  - Konkrete Maßnahmen umfassen das "Gebäudetyp E" zur Vereinfachung des Bauens, das Berichtsentlastungsgesetz zur Reduzierung von Berichtspflichten bis 2028 und eine zentralisierte Umsetzung des Datenschutzes nach EU-Recht.
+  - Das Verwaltungsverfahrensgesetz wird umgesetzt, inklusive der Genehmigungsfiktion, die bei Nichtreaktion nach drei Monaten zur Genehmigung führt.
+  - Im Bereich Infrastruktur wird das Telekommunikationsgesetz finalisiert; rund 100 geförderte Mobilfunkmasten sind in Betrieb oder kurz vor der Inbetriebnahme, was zu einer 5G-Abdeckung von über 96% führt.
+  - Die Rechenzentrumsstrategie zielt auf eine Vervierfachung der KI-Kapazität bis 2030 ab, mit Fokus auf Nachhaltigkeit und Energieeffizienz.
+  - Bei der Verwaltungsdigitalisierung sind zwölf Bundesländer im Programm; 2000 Leistungen wurden in Kommunen angeschlossen. Die EU-Wallet wird im Januar live geschaltet.
+  - Eine zentrale KI-Plattform für die Verwaltung wird etabliert, mit der Möglichkeit zur Nachnutzung von Lösungen durch Bundesländer wie Hessen.
+  - Die Sicherheit von IT-Systemen und der Austausch über die Rekrutierung für Cyberabwehr haben Priorität.
+- **CDU/CSU (Vertreten durch Franziska Hoppermann, Stefan Glaser):**
+  - Anerkennung der erreichten Entlastungen und der neuen Arbeitsweise des Ministeriums.
+  - Betonung der Wichtigkeit von Wirkungsorientierung zur Effizienzsteigerung.
+  - Frage nach Hemmnissen bei der Modernisierungsagenda und parlamentarischer Unterstützung zur Beschleunigung.
+  - Lob für das Entlastungskabinett und das Berichtsentlastungsgesetz als potenziellen "Bürokratie-Befreiungsschlag".
+  - Nachfragen bezüglich harter Deadlines für die Auflistung von Berichtspflichten und der Kriterien für deren Beibehaltung.
+  - Bedenken bezüglich des Gebäudetyps E, der zu zusätzlicher Bürokratie für Bauunternehmen führen könnte, und Frage nach der Lösung dieses Zielkonflikts.
+- **AfD (Vertreten durch Maack, Jünger):**
+  - Anerkennung von Erfolgen, aber Kritik, dass die tatsächliche Umsetzung hinter den Ankündigungen zurückbleibt.
+  - Frage nach der Entwicklung der Planstellen im Ministerium von 2026 auf 2027 und mangelnde Kenntnis der Zahlen beim Minister.
+  - Frage nach der Veränderung der Anzahl der Bundesgesetze seit Beginn der Legislaturperiode.
+  - Kritik an neuen Bürokratieaufwänden durch Maßnahmen wie die Zuckersteuer und den Spritpreisdeckel.
+  - Dringende Fragen zur Sicherheit von Verschlüsselungstechniken angesichts veränderter Bedrohungslagen, zum Zeitplan der Umstellung auf quantensichere Verfahren und zur Finanzierung von Sicherheitsmaßnahmen.
+- **SPD (Vertreten durch Parsa Marvi, Dr. Carolin Wagner):**
+  - Begrüßung der erreichten Entlastungen und des Berichtsentlastungsgesetzes.
+  - Fragen zu Formvorgaben, der Definition "relevanter Standards" (Menschenrechte etc.) und dem Risiko von Ausnahmeregelungen per Rechtsverordnung im Berichtsentlastungsgesetz.
+  - Nachfrage zu den abschließenden Sicherheitstests der EU-Wallet und der Planung zukünftiger Features.
+  - Frage nach dem Einbau der Eltern-Kind-Beziehung in die EU-Wallet und dem Zeitplan dafür.
+  - Frage nach dem Sachstand beim Aufbau des KI-Sicherheitsinstituts, insbesondere im Bereich "Safety".
+- **Bündnis 90/Die Grünen (Vertreten durch Rebecca Lenhard, Dr. Anna Lührmann):**
+  - Bedenken hinsichtlich der Sicherheit und des Datenschutzes bei der EU-Wallet und Frage nach der Zusicherung der Sicherheit zum Start.
+  - Frage zur Quantensicherheit der EU-Wallet bei Einführung im Januar und zur generellen IT-Sicherheitsstrategie des Bundes.
+  - Frage nach konkreten Maßnahmen zur Stärkung offener sozialer Netze (Mastodon & Co.) und zur Rolle des Ministeriums.
+  - Frage zur Vereinbarkeit des Energieeffizienzgesetzes mit dem Nachhaltigkeitsanspruch bei Rechenzentren.
+- **Die Linke (Vertreten durch Frau Lemke):**
+  - Zweifel an der Aussage zur Nichtverschlechterung von Datenschutzstandards bei der Neustrukturierung der Datenschutzbehörden.
+  - Kritik am "Digitalen Omnibus" auf EU-Ebene, der Einschränkungen des Datenschutzes vorsehe (insb. KI-Training) und die Nachweisbarkeit von Datenmissbrauch am Arbeitsplatz erschwere.
+  - Frage, wie sich die Bundesregierung für die Rechte von Beschäftigten in diesem Kontext einsetzt.
+  - Kritische Nachfrage zum KI-Projekt SPARK für Genehmigungsverfahren: Gütekriterien, Überprüfung der Korrektheit und Gefahr von rechtswidrigen Genehmigungen durch die Genehmigungsfiktion.
+
+## Chronologischer Debattenverlauf
+- **[00:00:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=0s)** - **Sitzungsbeginn / Einleitung**: Der Ausschussvorsitzende eröffnet die Sitzung und weist auf die Regeln für Ton- und Bildaufnahmen hin.
+- **[00:31:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=31s)** - **Gespräch mit Bundesminister Dr. Karsten Wildberger**: Der Minister wird herzlich begrüßt und über die vereinbarte Struktur (Eingangsstatement, Debattenrunden) informiert.
+- **[01:11:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=1m11s)** - **Eingangsstatement von Bundesminister Dr. Karsten Wildberger**: Der Minister dankt für die Zusammenarbeit und gibt einen Überblick über die Arbeit des Ministeriums.
+- **[01:52:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=1m52s)** - **Staatsmodernisierung**: Bericht über Fortschritte bei der Modernisierungsagenda, Entlastungen durch das Entlastungskabinett (19,2 Mrd. Euro), das Berichtsentlastungsgesetz und die Zentralisierung des Datenschutzes.
+- **[02:50:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=2m50s)** - **Konkrete Maßnahmen und Gesetze**: Erwähnung des Gebäudetyps E (7 Mrd. Euro Entlastung), Eckpunkte für das Berichtsentlastungsgesetz (Ziel: 1. Jan 2028) und das Eckpunktepapier zur deutschen Umsetzung des Datenschutzes.
+- **[05:02:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=5m2s)** - **Verwaltungsverfahrensgesetz und Infrastruktur**: Erläuterung des Verwaltungsverfahrensgesetzes mit Genehmigungsfiktion, Fortschritte bei der Rechenzentrumsstrategie und dem Telekommunikationsgesetz.
+- **[06:32:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=6m32s)** - **Mobilfunkabdeckung und Rechenzentren**: Aktuelle Zahlen zur Mobilfunkmastenförderung (96% 5G-Abdeckung) und zur Vervierfachung der KI-Kapazität bis 2030, mit Fokus auf Nachhaltigkeit.
+- **[07:16:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=7m16s)** - **Verwaltungsdigitalisierung**: Informationen über Programme zur Beschleunigung von Leistungen in der Fläche, die EU-Wallet (Start im Januar) und den digitalen Studentenausweis.
+- **[09:23:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=9m23s)** - **Deutschlandapp und KI-Plattform**: Hinweis auf die Deutschlandapp und das Digital Center Deutschland, sowie die KI-Plattform für die Verwaltung.
+- **[10:40:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=10m40s)** - **IT-Sicherheit**: Erwähnung der Herausforderungen im Bereich Sicherheit, Verschlüsselung und IT-Systemschutz.
+- **[11:17:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=11m17s)** - **Beginn der ersten Debattenrunde**: Franziska Hoppermann (CDU/CSU) spricht über die Arbeitsweise des Ministeriums und fragt nach Hemmnissen bei der Modernisierungsagenda.
+- **[13:01:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=13m1s)** - **Antworten zu Hemmnissen und Unterstützung**: Der Minister betont die Notwendigkeit parlamentarischer Ambitionen und Fragen der Bündelung.
+- **[14:28:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=14m28s)** - **Zusammenarbeit mit den Ländern**: Der Minister beschreibt die Zusammenarbeit mit den Ländern als positiv und wünscht sich mehr Schnelligkeit und Mut bei der Vereinheitlichung von Diensten.
+- **[16:22:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=16m22s)** - **Frage zu Planstellen (AfD)**: Herr Maack (AfD) fragt nach der Entwicklung der Planstellen im Ministerium.
+- **[17:04:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=17m4s)** - **Antwort zu Planstellen**: Der Minister versichert, dass die 8% Stellenabbauziel erreicht werden und eine detailliertere Übersicht nachgereicht wird.
+- **[18:14:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=18m14s)** - **Frage zur Anzahl der Bundesgesetze (AfD)**: Herr Maack fragt nach der Anzahl der Bundesgesetze seit Beginn der Legislaturperiode.
+- **[19:23:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=19m23s)** - **Kritik an neuen Bürokratieaufwänden (AfD)**: Herr Maack kritisiert Zuckersteuer und Spritpreisdeckel.
+- **[19:50:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=19m50s)** - **Antwort zu Bürokratieaufwänden**: Der Minister erklärt, dass bei beschlossenen Vorhaben auf bürokratiearme Ausgestaltung geachtet wird; der Spritpreisdeckel diene der Lösung eines akuten Problems.
+- **[21:24:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=21m24s)** - **Fragen zum Berichtsentlastungsgesetz (SPD)**: Parsa Marvi (SPD) fragt zu Formvorgaben, relevanten Standards und Ausnahmeregelungen.
+- **[22:56:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=22m56s)** - **Antworten zu Berichtsentlastung**: Der Minister und Frau Staatssekretärin Connemann beantworten die Fragen; detaillierte Formvorgaben sind noch in Klärung, aber Rechtsverordnungen sind mit parlamentarischer Beteiligung möglich.
+- **[24:53:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=24m53s)** - **Frage zur EU-Wallet (SPD)**: Parsa Marvi fragt zu Sicherheitstests und zukünftigen Features der EU-Wallet.
+- **[25:23:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=25m23s)** - **Antwort zur EU-Wallet**: Der Minister betont die Sicherheit als Vorrang; finale Tests laufen, Nachzertifizierung wird bei neuen Features erfolgen.
+- **[26:29:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=26m29s)** - **Sicherheitsbedenken zur EU-Wallet (Grüne)**: Rebecca Lenhard fragt nach der Zusicherung, dass Sicherheitsbedenken ausgeräumt sind.
+- **[27:02:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=27m2s)** - **Antwort zur EU-Wallet-Sicherheit**: Der Minister versichert, dass signierte Daten alle Sicherheitsstandards erfüllen und die Gelder in Bug Bounties investiert wurden. Die Wallet sei sicher.
+- **[28:45:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=28m45s)** - **Frage zur Quantensicherheit der EU-Wallet (Grüne)**: Die Frage wird gestellt, ob die EU-Wallet quantensicher ist.
+- **[29:16:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=29m16s)** - **Antwort zur Quantensicherheit**: Quantenverschlüsselung ist bei Einführung nicht vorgesehen; das Thema wird seit einem Jahr aktiv bearbeitet.
+- **[31:01:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=31m1s)** - **Überblick über IT-Systeme des Bundes (Grüne)**: Frage nach dem Überblick über kryptografische Verfahren im Bund.
+- **[31:08:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=31m8s)** - **Antwort IT-Systeme**: Das BSI ist Ansprechpartner und gibt Berichte ab.
+- **[31:39:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=31m39s)** - **Datenschutz und Digitaler Omnibus (Linke)**: Frau Lemke äußert Zweifel an der Aussage zur Nichtverschlechterung von Datenschutzstandards und kritisiert den Digitalen Omnibus.
+- **[32:53:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=32m53s)** - **Antwort zu Datenschutz und Digitalem Omnibus**: Der Minister erklärt die Notwendigkeit zur Förderung eigener Unternehmen und zur Vermeidung von Abhängigkeiten.
+- **[34:24:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=34m24s)** - **Nachfrage zu Datenmissbrauch am Arbeitsplatz (Linke)**: Frau Lemke fragt nach dem Einsatz für die Rechte von Beschäftigten im Kontext des Digitalen Omnibusses.
+- **[35:57:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=35m57s)** - **Antwort zu Arbeitsplatzrechten**: Der Minister betont die Bedeutung des deutschen Arbeitsrechts und die Notwendigkeit zur Ermächtigung eigener Unternehmen.
+- **[37:07:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=37m7s)** - **Zweite Runde - Entlastungskabinett und Berichtsentlastungsgesetz (CDU/CSU)**: Stefan Glaser lobt die erreichten Entlastungen und fragt nach Deadlines und Kriterien für Berichtspflichten.
+- **[38:50:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=38m50s)** - **Frage zu Dokumentationspflichten**: Frage, ob Dokumentationspflichten wieder "Muss"-Regelungen werden können.
+- **[40:19:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=40m19s)** - **Antworten zu Berichtsentlastungsgesetz**: Der Minister erläutert die Gratwanderung bei Fristen, die Bedeutung von Dialog und die Erleichterungen durch geringere Erhebungshäufigkeiten.
+- **[42:27:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=42m27s)** - **Frage zum Gebäudetyp E (CDU/CSU)**: Stefan Glaser fragt nach der Lösung des Zielkonflikts zwischen Vereinfachung und Dokumentationspflicht für Bauunternehmen.
+- **[43:08:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=43m8s)** - **Antwort zum Gebäudetyp E**: Der Minister argumentiert, dass Dokumentation Teil eines Vertrags sei und dies keine Mehrbürokratie bedeute.
+- **[44:06:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=44m6s)** - **Fragen zur Quantensicherheit (AfD)**: Herr Jünger intensiviert die Fragen zur Quantensicherheit, dem Zeitplan und der Finanzierung.
+- **[45:54:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=45m54s)** - **Antwort zu Quantensicherheit und Kosten**: Der Minister erklärt, dass Pläne im Sicherheitsbereich nicht offengelegt werden können; Kosten müssen aus bestehenden IT-Budgets kommen, ggf. mit zusätzlichen Mitteln.
+- **[48:12:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=48m12s)** - **Frage zur EU-Wallet und Eltern-Kind-Beziehung (SPD)**: Dr. Carolin Wagner fragt nach dem Einbau der Eltern-Kind-Beziehung.
+- **[48:35:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=48m35s)** - **Antwort zur EU-Wallet**: Der Minister kann keinen Termin nennen; die technische Umsetzung und der Austausch mit anderen Ländern laufen. Ein Plan soll in der ersten Jahreshälfte 2027 vorgelegt werden.
+- **[49:47:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=49m47s)** - **KI-Sicherheitsinstitut (SPD)**: Dr. Carolin Wagner fragt nach dem Sachstand beim Aufbau des Instituts und der Ausrichtung von "Safety".
+- **[50:18:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=50m18s)** - **Antwort zum KI-Sicherheitsinstitut**: Der Minister berichtet über die Schaffung der Struktur unter dem Dach des BSI und die Marktsondierung.
+- **[52:21:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=52m21s)** - **Stärkung offener sozialer Netze (Grüne)**: Dr. Anna Lührmann fragt nach konkreten Maßnahmen zur Stärkung von Mastodon & Co.
+- **[53:04:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=53m4s)** - **Antwort zur Stärkung sozialer Netze**: Gespräche mit Anbietern laufen; das Ministerium prüft Vorschläge und plant Beiträge, die eine selbsterhaltende Lösung ermöglichen.
+- **[54:03:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=54m3s)** - **Nachhaltigkeit bei Rechenzentren und Energieeffizienzgesetz (Grüne)**: Dr. Anna Lührmann fragt zur Vereinbarkeit mit dem Energieeffizienzgesetz.
+- **[54:25:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=54m25s)** - **Antwort zur Nachhaltigkeit bei Rechenzentren**: Der Minister bekräftigt den Fokus auf Grünstrom und den PUE-Faktor; Nachhaltigkeit sei inhärent und kein Widerspruch.
+- **[55:24:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=55m24s)** - **KI-Projekt SPARK und Genehmigungsfiktion (Linke)**: Frau Lemke kritisiert SPARK als reines LLM und fragt nach Gütekriterien sowie dem Risiko rechtswidriger Genehmigungen durch die Genehmigungsfiktion.
+- **[56:47:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=56m47s)** - **Antwort zu SPARK**: Der Minister korrigiert die Darstellung von SPARK, erläutert die acht Teilschritte mit menschlicher Überprüfung und einer Beschleunigung von 85%, betont die menschliche Einbindung bei der Entscheidung.
+- **[58:32:00](https://www.youtube.com/watch?v=BrnhY2cocdE&t=58m32s)** - **Abschluss der Debatten und Dank**: Der Ausschussvorsitzende schließt die Debattenrunden, bedankt sich beim Minister und wünscht allen eine gute Adventszeit.
