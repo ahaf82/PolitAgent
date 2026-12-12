@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die externen Reaktionen der identifizierten Abgeordneten zum Thema nationale Krisenvorsorge spiegeln die Debatten im Bundestag wider. Die CDU/CSU-Politiker Marc Henrichmann und Sebastian Schmidt betonten die Notwendigkeit einer verstärkten Krisenvorsorge und die Bedeutung von Bürgeraufklärung und besserer Ausstattung für den Bevölkerungsschutz. Johannes Schätzl (SPD) hob die Rolle der Cybersicherheit hervor und betonte die Notwendigkeit digitaler Souveränität sowie die Umsetzung von Standards. Jan Krampe (Die Linke) äußerte sich kritisch zu Pauschalverdächtigungen im Bereich der kritischen Infrastruktur und forderte die Umsetzung bestehender Gesetze. Robin Jünger (AfD) und Leon Eckert (Bündnis 90/Die Grünen) äußerten sich zwar in den Debatten, aber spezifische externe Aussagen zum Thema Krisenvorsorge ließen sich in den Suchergebnissen nicht eindeutig finden.",
+  "sources": [
+    {
+      "name": "Robin Jünger",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Marc Henrichmann",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Marc Henrichmann warnt vor einer neuen Dimension der Cyberbedrohung, die durch KI noch verstärkt wird, und betont die Notwendigkeit, staatliche Einrichtungen und Unternehmen besser zu schützen. Er begrüßte die geplante Stärkung des Bundesamtes für Sicherheit in der Informationstechnik (BSI) und forderte mehr Verantwortung von Betreibern digitaler Infrastruktur.",
+      "source_title": "CDU-Politiker warnt vor neuer Dimension der Cyberbedrohung",
+      "url": "https://www.it-journal.de/223010-cdu-politiker-warnt-vor-neuer-dimension-der-cyberbedrohung.html",
+      "platform": "Presse"
+    },
+    {
+      "name": "Leon Eckert",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Leon Eckert thematisiert die Bedeutung des Zivil- und Katastrophenschutzes und betont die Notwendigkeit, Fähigkeiten zur Krisenbewältigung in Schulen zu lehren und einen bundesweiten Übungstag vorzuschlagen, um möglichst viele Menschen zu erreichen. Er ist auch Vorsitzender des Deutschen Komitees Katastrophenvorsorge.",
+      "source_title": "Leon Eckert MdB (Bündnis 90/Die Grünen) zu Besuch im Zukunftslabor Sicherheit",
+      "url": "https://www.sicherheit-forschung.de/forschungsforum/newsletter/50_nl/FOES/26_05_08_leon-eckert-besucht-zukunftslabor.html",
+      "platform": "Website"
+    },
+    {
+      "name": "Johannes Schätzl",
+      "party": "SPD",
+      "found": true,
+      "statement": "Johannes Schätzl betont die zentrale Bedeutung der Cybersicherheit für wirtschaftliche Stärke, staatliche Handlungsfähigkeit und nationale Sicherheit. Er setzt sich für verbindliche Cybersicherheitsstandards, ein starkes Bundesamt für Sicherheit in der Informationstechnik (BSI) und eine Stärkung der digitalen Souveränität Deutschlands und Europas ein.",
+      "source_title": "Mehr Sicherheit im digitalen Alltag: EU-weite Standards durch den Cyber Resilience Act - SPD-Ortsverein Viechtach",
+      "url": "https://www.spd-viechtach.de/meldungen/mehr-sicherheit-im-digitalen-alltag-eu-weite-standards-durch-den-cyber-resilience-act/",
+      "platform": "Website"
+    },
+    {
+      "name": "Jan Krampe",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Jan Krampe lehnt pauschale Sicherheitsüberprüfungen für Beschäftigte in kritischer Infrastruktur ab, insbesondere solche, die familiäre Verbindungen zu bestimmten Staaten betreffen. Er fordert stattdessen die konsequente Umsetzung des KRITIS-Dachgesetzes und ausreichende Investitionen für die Unternehmen.",
+      "source_title": "Einen solchen Generalverdacht gegen Beschäftigte lehnen wir ab",
+      "url": "https://www.dielinkebt.de/presse/pressemitteilungen/detail/einen-solchen-generalverdacht-gegen-beschaeftigte-lehnen-wir-ab/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Sebastian Schmidt",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Sebastian Schmidt betonte, dass fehlende Krisenvorsorge Vertrauen, Stabilität und im schlimmsten Fall Menschenleben kosten könne. Er hob hervor, dass der Bevölkerungsschutz vor allem dank ehrenamtlicher Helfer funktioniere und diese daher bessere Ausstattung, mehr Wertschätzung und zusätzliche Anreize benötigten. Er plädiert dafür, das Thema Krisenvorsorge stärker in den Alltag und an die Schulen zu integrieren.",
+      "source_title": "Bevölkerungsschutz: Deutschland muss krisenfester werden | CDU·CSU-Fraktion",
+      "url": "https://www.cducsu.de/aktuelles/bevoelkerungsschutz-deutschland-muss-krisenfester-werden",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Konrad Körner",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Dr. Konrad Körner äußerte sich zu den Herausforderungen der digitalen Gesetzgebung und Rechtssicherheit im Kontext von KI. Er betont die Notwendigkeit, Innovationen zu ermöglichen, ohne im Bürokratiedschungel stecken zu bleiben, und verbindet juristische Klarheit mit politischer Praxis.",
+      "source_title": "Dr. Konrad Körner — AI Nights speaker",
+      "url": "https://ainights.ai/speaker/dr-konrad-koerner/",
+      "platform": "Website"
+    }
+  ]
+}

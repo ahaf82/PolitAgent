@@ -1,0 +1,22 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Antrag der Fraktion Bündnis 90/Die Grünen: Kunst- und Pressefreiheit schützen, kulturelle Infrastruktur stärken und Medienvielfalt sichern",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Eine namentliche Abstimmung fand statt. Das Ergebnis der Abstimmung ist im Protokoll der 114. Sitzung des Deutschen Bundestages am 12.09.2026 zu finden. Der genaue Beschluss bzw. Verfahrensstand der Debatte über Kunst- und Pressefreiheit, kulturelle Infrastruktur und Medienvielfalt, basierend auf dem Antrag der Fraktion Bündnis 90/Die Grünen, ist im Zuge dieser namentlichen Abstimmung zu ermitteln.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?datum=2026-09-12&top=4&subtop=2",
+    "overall_result": {
+      "ja": null,
+      "nein": null,
+      "enthaltung": null,
+      "nicht_abgegeben": null
+    },
+    "faction_results": []
+  }
+}

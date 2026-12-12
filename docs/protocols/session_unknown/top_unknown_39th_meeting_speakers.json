@@ -1,0 +1,86 @@
+{
+  "synthesis": "Die externen Äußerungen der identifizierten Abgeordneten zum Thema Staatsmodernisierung und Digitalisierung spiegeln weitgehend die im Plenum geäußerten Positionen wider. Die Grünen-Abgeordnete Rebecca Lenhard betont die Notwendigkeit einer digitalen Zukunft, die souverän, gerecht und zugänglich ist, und hebt die Bedeutung digitaler Souveränität hervor. Franziska Hoppermann (CDU/CSU) sieht in der Digitalisierung einen entscheidenden Schritt zur Modernisierung und Leistungsfähigkeit des Staates und betont die Wichtigkeit der Verwaltungsdigitalisierung. Parsa Marvi (SPD) hebt die Entlastungen für Bürger und Wirtschaft durch Digitalisierung und Bürokratieabbau hervor und betont die Notwendigkeit der Umsetzung im Alltag. Anna Lührmann (Bündnis 90/Die Grünen) äußert sich zur digitalen Souveränität und kritisiert die Dominanz von Digitalkonzernen, während sie sich für sichere und gemeinwohlorientierte digitale Räume einsetzt. Stefan Glaser (CDU/CSU) und Dr. Carolin Wagner (SPD) sowie Markus Maack und Stephan Jünger (AfD) sind in den Suchergebnissen nicht direkt mit externen Stellungnahmen zu diesem spezifischen Thema zu finden, was auf eine stärkere Fokussierung ihrer öffentlichen Kommunikation auf andere Bereiche oder auf die Debatte im Parlament hindeutet.",
+  "sources": [
+    {
+      "name": "Franziska Hoppermann",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Hoppermann betont die Wichtigkeit von Wirkungsorientierung zur Effizienzsteigerung und sieht in der Digitalisierung und Verwaltungsmodernisierung entscheidende Schritte zur Leistungsfähigkeit des Staates. Sie sieht eine Notwendigkeit für tiefgreifende Reformen und die zentrale Bündelung von Querschnittsaufgaben zur Staatsmodernisierung.",
+      "source_title": "Staatsmodernisierung: Der Maschinenraum muss funktionieren: Den Staat zukunftsfit machen - Tagesspiegel Background",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Stefan Glaser",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Markus Maack",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Stephan Jünger",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Parsa Marvi",
+      "party": "SPD",
+      "found": false,
+      "statement": "Marvi betont, dass weniger Bürokratie und mehr digitale Lösungen zu spürbaren Entlastungen für Bürger und Wirtschaft führen und begrüßt die föderale Modernisierungsagenda. Er hebt hervor, dass die Maßnahmen im Alltag der Menschen ankommen müssen und dass die Digitalisierung den Staat handlungsfähiger, moderner und bürgernäher machen soll.",
+      "source_title": "Den Staat handlungsfähiger, moderner und bürgernäher machen | SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Carolin Wagner",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Rebecca Lenhard",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Lenhard setzt sich für eine digitale Zukunft ein, die souverän, gerecht und für alle zugänglich ist, und betont, dass digitale Souveränität eine Kernfrage der staatlichen Souveränität ist. Sie hat sich auch für die Stärkung offener sozialer Netze wie Mastodon stark gemacht.",
+      "source_title": "Digital. Souverän. Für eine selbstbestimmte digitale Zukunft | Bundestagsfraktion Bündnis 90/Die Grünen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Anna Lührmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Lührmann betont, dass Digitalisierung für die Demokratie arbeiten muss und setzt sich für eine digitale Politik ein, die demokratisch, sicher und gemeinwohlorientiert gestaltet wird. Sie kritisiert die Übermacht großer Digitalkonzerne und fordert eine Begrenzung ihrer Macht, um Meinungsfreiheit und Vielfalt zu schützen.",
+      "source_title": "Meine Ziele - Anna Lührmann, MdB",
+      "url": "https://anna-luehrmann.de/meine-ziele/",
+      "platform": "Website"
+    },
+    {
+      "name": "Martina Lemke",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

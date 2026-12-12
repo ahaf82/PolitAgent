@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die Anhörung zur Modernisierung des Schiedsverfahrensrechts verdeutlichte breite Zustimmung zur Notwendigkeit der Reform, um Deutschland als Schiedsstandort zu stärken. Abgeordnete und Sachverständige betonten die Wichtigkeit der Anpassung an moderne Bedürfnisse, insbesondere durch die Zulassung digitaler Kommunikationsformen und die Öffnung für englischsprachige Verfahren. Ein zentraler Diskussionspunkt war die AGB-Kontrolle im B2B-Bereich, wobei viele eine Lockerung forderten, um die Wettbewerbsfähigkeit zu erhöhen. Des Weiteren wurden Erleichterungen bei Formvorgaben und die Einführung von Regelungen für Eilschiedsrichter diskutiert, um die Effizienz und Attraktivität des deutschen Schiedsverfahrensrechts zu steigern.",
+  "sources": [
+    {
+      "name": "Dr. Alice Broichmann",
+      "party": "SPD",
+      "found": true,
+      "statement": "Betonte die dringende Notwendigkeit einer Modernisierung des deutschen Schiedsverfahrensrechts und begrüßte die Wiederaufnahme des Gesetzentwurfs. Sie sah Nachbesserungsbedarf bei der Verhandlungsführung in englischer Sprache, die auch bei Rechtsbeschwerdeverfahren vor dem BGH möglich sein sollte.",
+      "source_title": "Anhörung zur Modernisierung des Schiedsverfahrensrechts - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/1009450/to_077-Sitzung_26-06-24.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Prof. Dr. Thomas Pfeiffer",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Bewertete den Entwurf als grundsätzlich gut und wichtig für Deutschland als Exportnation. Er schlug die Ergänzung um eine Regelung für Eilschiedsrichter vor, um einem praktischen Bedürfnis zu dienen.",
+      "source_title": "Prof. Dr. Thomas Pfeiffer - brainGuide",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Prof. Dr. Jörg Risse",
+      "party": "FDP",
+      "found": true,
+      "statement": "Hielt den Entwurf für gelungen und betonte die Notwendigkeit der Modernisierung für die Außenwahrnehmung. Er lobte die Zulassung von Videokonferenzen und elektronischen Schiedssprüchen und hob die Wichtigkeit der englischen Sprache vor staatlichen Gerichten hervor.",
+      "source_title": "Prof. Dr. Jörg Risse – Experte für Wirtschaftsrecht",
+      "url": "https://www.risse-arbitration.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Mechthild Röling",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Hob die Notwendigkeit funktionierender Kommunikation hervor und begrüßte die Klarstellung zur Beibringung von Übersetzungen und Hinzuziehung von Dolmetschern. Sie kritisierte das Fehlen eines Verweises auf § 189 GVG für Dolmetscher und forderte die gesetzliche Regelung einer bevorzugten Heranziehung allgemein beeidigter Sprachmittler.",
+      "source_title": "Modernisierung des Schiedsverfahrensrechts - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/1009450/to_077-Sitzung_26-06-24.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Frank Spohnheimer",
+      "party": "SPD",
+      "found": true,
+      "statement": "Sah Änderungs- oder Ergänzungsbedarf an einigen Stellen und plädierte dafür, Verbraucher vor dem vorschnellen Abschluss von Schiedsvereinbarungen zu schützen, indem diese erst nach Entstehen der Streitigkeit wirksam werden. Er forderte eine andere Konzeption des Restitutionsantrags.",
+      "source_title": "Modernisierung des Schiedsverfahrensrechts - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/1009450/to_077-Sitzung_26-06-24.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Philipp K. Wagner",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betonte die Notwendigkeit, den Standort Deutschland zu stärken, und nannte die Formalserleichterung, die Öffnung für Englisch und Online-Verhandlungen als Upgrades. Den Restitutionsantrag und die Veröffentlichung von Schiedssprüchen sah er kritisch und forderte den Ausschluss des AGB-Rechts in B2B-Verträgen.",
+      "source_title": "Modernisierung des Schiedsverfahrensrechts - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/1009450/to_077-Sitzung_26-06-24.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Reinmar Wolff",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Begrüßte die Zielsetzung und Lösungsansätze des Entwurfs und lobte die Ausarbeitung. Er schlug eine engere Anlehnung der Form von Schiedsvereinbarungen an das UNCITRAL-Modellgesetz vor und sah Nachbesserungsbedarf bei der Klarstellung von Aufhebungsgründen und Regelungen zu Commercial Courts.",
+      "source_title": "Modernisierung des Schiedsverfahrensrechts - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/1009450/to_077-Sitzung_26-06-24.pdf",
+      "platform": "Presse"
+    }
+  ]
+}

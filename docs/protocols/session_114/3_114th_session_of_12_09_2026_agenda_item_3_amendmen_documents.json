@@ -1,0 +1,83 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/7570",
+      "title": "Entwurf eines Vierten Gesetzes zur Änderung des Transplantationsgesetzes – Einführung einer Widerspruchsregelung",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F7570&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/2738",
+      "title": "Gesetz zur Änderung des Transplantationsgesetzes und Einführung der Widerspruchslösung",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F2738&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/8050",
+      "title": "Antrag: Freiwilligkeit der Organspende sichern, Aufklärungs- und Registrierungspotenziale heben",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F8050&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 21/8925",
+      "title": "Antrag: Sicherstellung der gesetzeskonformen Aufklärung zur Organspende einschließlich einer kritischen Hinterfragung des Hirntod-Konzepts als Voraussetzung für Organentnahme",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F8925&rows=25",
+      "type": "Antrag"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Deutsche Bundestag hat am 9. Dezember 2026 in dritter Beratung mit Mehrheit für die Einführung der Widerspruchslösung bei der Organspende gestimmt. Das Gesetz soll ab dem 1. Januar 2030 in Kraft treten und die Zahl der Organspenden erhöhen.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?id=586898",
+    "overall_result": {
+      "ja": 354,
+      "nein": 212,
+      "enthaltung": 14,
+      "nicht_abgegeben": 50
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 151,
+        "nein": 49,
+        "enthaltung": 0,
+        "nicht_abgegeben": 8
+      },
+      {
+        "faction": "AfD",
+        "ja": 4,
+        "nein": 124,
+        "enthaltung": 2,
+        "nicht_abgegeben": 20
+      },
+      {
+        "faction": "SPD",
+        "ja": 99,
+        "nein": 11,
+        "enthaltung": 1,
+        "nicht_abgegeben": 9
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 56,
+        "nein": 22,
+        "enthaltung": 1,
+        "nicht_abgegeben": 6
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 42,
+        "nein": 6,
+        "enthaltung": 10,
+        "nicht_abgegeben": 6
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 2,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 1
+      }
+    ]
+  }
+}
