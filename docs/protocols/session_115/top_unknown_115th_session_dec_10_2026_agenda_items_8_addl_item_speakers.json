@@ -1,0 +1,140 @@
+{
+  "synthesis": "Die Debatte im Bundestag zur Bekämpfung des Rechtsextremismus offenbarte deutliche Unterschiede in den strategischen Ansätzen der Parteien. Während die Grünen und die Linke auf ein Verbotsverfahren gegen die AfD und ein \"Demokratie-Notfallprogramm\" drängen, betont die Union die Resilienz des Rechtsstaates und fordert eine Ursachenanalyse für die Wahl rechtsextremer Parteien. Die SPD strebt ebenfalls ein Prüfungsverfahren gegen die AfD an und betont die Notwendigkeit, die Zivilgesellschaft zu stärken. Externe Aussagen der Abgeordneten spiegeln diese Positionen wider. So fordert Janine Wissler (Die Linke) ein gezielteres Vorgehen gegen rechte Strukturen, während Marlene Schönberger (Bündnis 90/Die Grünen) die Bekämpfung des Rechtsextremismus als höchste Gefahr für die Demokratie bezeichnet und ein Verbotsverfahren der AfD befürwortet. Sebastian Fiedler (SPD) sieht in der Einstufung der AfD als gesichert rechtsextremistisch einen Schritt in Richtung eines Verbotsverfahrens. Auf der anderen Seite kritisiert Stephan Brandner (AfD) die Fokussierung auf Rechtsextremismus als Ablenkung und betont die Notwendigkeit, auch linksextreme Gefahren zu thematisieren.",
+  "sources": [
+    {
+      "name": "Britta Haßelmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Britta Haßelmann fordert die Stärkung von Förderprogrammen für Demokratie und betont die Notwendigkeit, die Freiheit und Demokratie in Sachsen-Anhalt zu verteidigen. Sie tritt für die Einleitung eines AfD-Verbotsverfahrens ein.",
+      "source_title": "Menschen schützen, Freiheit und Demokratie verteidigen / Rechtsextremismus bekämpfen, Freiheit verteidigen b) … — Debatte, 115. Sitzung Bundestag",
+      "url": "https://www.gruene-bundestag.de/unsere-politik/fachtexte/menschen-schuetzen-freiheit-und-demokratie-verteidigen/",
+      "platform": "Website"
+    },
+    {
+      "name": "Tijen Ataseven",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Anne Raue",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Sebastian Fiedler",
+      "party": "SPD",
+      "found": true,
+      "statement": "Sebastian Fiedler kritisiert die Regierungsübernahme in Sachsen-Anhalt als Gefahr für die Demokratie, nennt Beteiligte Gegner der Verfassung und fordert ein entschlossenes Vorgehen sowie die Vorbereitung eines Verbotsverfahrens gegen die AfD.",
+      "source_title": "Angriffe auf unsere Demokratie nehmen zu – Wir modernisieren unsere Sicherheitsarchitektur | SPD-Bundestagsfraktion",
+      "url": "https://www.spdfraktion.de/presse/pressemitteilungen/angriffe-demokratie-nehmen-wir-modernisieren-sicherheitsarchitektur",
+      "platform": "Website"
+    },
+    {
+      "name": "Janine Wissler",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Janine Wissler fordert ein gezielteres Vorgehen gegen Rechtsextremismus und Rassismus und kritisiert die Verharmlosung rechter Gewalt. Sie sieht die AfD als Hauptgegner und tritt für den Kampf gegen Rechtsextremismus und Rassismus ein.",
+      "source_title": "Linken-Chefin fordert gezieltere Bekämpfung rechter Strukturen - TRT Deutsch",
+      "url": "https://www.trtdeutsch.com/article/8288881",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. David Reiesand",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Missbah Khan",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Missbah Khan verteidigt den parteiübergreifenden Antrag für ein AfD-Verbotsverfahren und betont, dass rechtsextreme Parteien kein Recht hätten, auf dem Stimmzettel zu stehen. Sie setzt sich für den Kampf gegen Rechtsextremismus ein.",
+      "source_title": "POLITIK BACKSTAGE mit Misbah Khan (B'90/Die Grünen) - YouTube",
+      "url": "https://www.youtube.com/watch?v=n7h_C4jZCC8",
+      "platform": "Website"
+    },
+    {
+      "name": "Clara Bünger",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Clara Bünger betont, dass die größte Gefahr von Rechtsextremismus ausgehe und fordert mehr Schutzkonzepte. Sie kritisiert die Gleichsetzung linker und rechter Gewalt und tritt für die Bekämpfung von Islamismus und Rechtsextremismus ein.",
+      "source_title": "Clara Bünger (Linke): „Wer Linksextremismus zum Hauptfeind aufbläst, lenkt von den wahren Problemen ab“ - Video - WELT",
+      "url": "https://www.welt.de/politik/video6a27f840405f5b69b799b7b1/clara-buenger-linke-wer-linksextremismus-zum-hauptfeind-aufblaest-lenkt-von-den-wahren-problemen-ab.html",
+      "platform": "Presse"
+    },
+    {
+      "name": "Florian Östers",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Schönberger",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Marlene Schönberger betont, dass Rechtsextremismus die größte Gefahr für die Demokratie darstellt und fordert ein Demokratiefördergesetz sowie die Einleitung eines AfD-Verbotsverfahrens. Sie setzt sich für die Bekämpfung rechter Gewalt und die Unterstützung von Betroffenen ein.",
+      "source_title": "Rechtsextremismus | Marlene Schönberger",
+      "url": "https://www.marlene-schoenberger.de/thema/rechtsextremismus/",
+      "platform": "Website"
+    },
+    {
+      "name": "Stefan Brandner",
+      "party": "AfD",
+      "found": true,
+      "statement": "Stefan Brandner kritisiert die Fokussierung auf Rechtsextremismus als Ablenkung von der Politik der Regierung und betont die Notwendigkeit, auch linksextreme Gefahren zu thematisieren.",
+      "source_title": "Stephan Brandner (AfD) zu Rechtsterrorismus und Hasskriminalität am 12.03.20 - YouTube",
+      "url": "https://www.youtube.com/watch?v=LoZQ8bUhTRM",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Caren Marks",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Ferat Kocak",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Ferat Kocak berichtet von rassistischen Vorfällen und ruft zu Solidarität und antifaschistischem Widerstand auf. Er geriet jedoch auch in die Kritik wegen Kontakten zu kriminellen Clans.",
+      "source_title": "NSU-Debatte im Bundestag: CDU-Politiker verweigert Ferat Koçak nach 24 Jahren erstmals eine Zwischenfrage - fokus afrika",
+      "url": "https://fokus-afrika.de/nsu-debatte-im-bundestag-cdu-politiker-verweigert-ferat-kocak-nach-24-jahren-erstmals-eine-zwischenfrage/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Siegfried Wald",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Fabian Jacobi",
+      "party": "AfD",
+      "found": true,
+      "statement": "Fabian Jacobi bezeichnet die Anträge der Grünen und Linken als \"Club der großen Worte\" und kritisiert deren Verständnis von Demokratie. Er argumentiert, dass die Wahl in Sachsen-Anhalt ein guter Tag für die Demokratie sei.",
+      "source_title": "Fabian Jacobi - Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Fabian_Jacobi",
+      "platform": "Website"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+# Energiepolitik: Weiterentwicklung des Erneuerbare-Energien-Gesetzes und des Netzausbaus
+
+## Sitzungs-Metadaten
+- **Sitzung:** 115. Sitzung
+- **Datum:** N/A
+- **Tagesordnungspunkt (TOP):** ZP 5 - 11, ZP 31, 32
+- **Originaltitel:** 115th Session from 12/10/2026. Agenda Items ZP 5 - 11, ZP 31, 32: Energy Policy
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=smf5c2VMKLo)
+
+## Kurzzusammenfassung
+In der Sitzung wurde ein umfassendes Gesetzespaket zur Weiterentwicklung der Energiepolitik und des Ausbaus erneuerbarer Energien diskutiert. Kernpunkte der Debatte waren die Novellierung des Erneuerbare-Energien-Gesetzes (EEG) und Maßnahmen zur Verbesserung des Netzausbaus und der Netzstabilität. Die Koalitionsfraktionen betonten die Notwendigkeit, die Energiewende bezahlbarer, kosteneffizienter und netzdienlicher zu gestalten, während die Opposition die Gesetzesvorhaben kritisierte und vor negativen wirtschaftlichen Folgen warnte.
+
+## Kernaussagen und Positionen der Fraktionen
+- **CDU/CSU**:
+  - Betont die Handlungsfähigkeit der Koalition und die drei Kernpunkte des Gesetzespakets: Senkung der Kosten im System, Stärkung der Heimatenergie und Stärkung der Kommunen.
+  - Hervorhebung der Einführung einer Südquote, regionalisierten Wirkleistungsbegrenzung, Erhaltung flexibler Biogasanlagen und Vorrang für Freileitungsbau zur Kostensenkung.
+  - Ziel von 80% erneuerbaren Energien im Strombereich bis 2030, Freigabe für grüne Moleküle und die Implementierung von Bürgerenergiegesellschaften.
+  - Stärkung der Kommunen durch Entschädigungszahlungen für Freileitungskilometer und Mitbestimmung bei der Stilllegung von Gasspeichern.
+  - Entlastung der Kommunen durch kommunale Wärmeplanung und Reduzierung unnötiger Bürokratie.
+- **AfD**:
+  - Kritisiert die Energiepolitik als "dümmste Energiepolitik der Welt" laut Wall Street Journal und sieht eine Bedrohung für die chemische Industrie und Unternehmen.
+  - Beanstandet steigende Strompreise, die zum Überleben der Unternehmen gefährden, und die Reduzierung der Braunkohlestromerzeugung bei gleichzeitiger "Dunkelflaute" durch Wind- und Solarenergie.
+  - Führt Beispiele für Produktionsausfälle durch hohe Strompreise an und bezeichnet die Energiewende als "Energiewende-Killer".
+  - Bezweifelt die Wirksamkeit des maroden und kosteneffizienten Netzausbaus und verweist auf Milliardeninvestitionen.
+  - Fordert eine komplette Rückabwicklung der Energiewende, freie Marktwirtschaft und Technologieoffenheit.
+- **SPD**:
+  - Verweist auf die lange Tradition des EEG seit dem Jahr 2000 und dessen Erfolgsgeschichte weltweit.
+  - Stellt fest, dass der Ausbau erneuerbarer Energien Fahrt aufgenommen hat und das Ziel von 80% erneuerbarem Strom bis 2030 bekräftigt wird.
+  - Möchte die Erneuerbaren schrittweise in den Markt integrieren, ohne einen radikalen Umbruch zu vollziehen.
+  - Drei Ziele des Energiepakets: Stärkung der Energiesicherheit durch Ausbau der Erneuerbaren, bezahlbare Energiewende durch Senkung der Systemkosten und intelligente Energiewende durch Digitalisierung.
+  - Befürwortet die Fortführung der Einspeisevergütung für Aufdach-PV als Brücke zur Direktvermarktung und betont die Bedeutung von Sicherheit für Familien und Handwerksbetriebe.
+- **Bündnis 90/Die Grünen**:
+  - Bedauert den "furchtbaren Prozess" der Gesetzgebung aufgrund von Verzögerungen und anfänglichem Widerstand des Ministeriums.
+  - Lobt die Abgeordneten, die sich für die parlamentarische Eigenständigkeit eingesetzt haben und das Gesetz mit Verbesserungen vorgelegt haben.
+  - Kritisiert die Einführung eines "Maisdeckels" und dessen negative Folgen für die Umwelt.
+  - Sieht die Ministerin als "Geisterfahrerin" mit einem "fanatischen antiankerikanischen Kurs", für den sie keine Mehrheit in der Koalition habe.
+- **Die Linke**:
+  - Beschuldigt die Ministerin, die erneuerbaren Energien anzugreifen und zentrale Instrumente in Frage zu stellen.
+  - Kritisiert die Hinhaltetaktik der Ministerin, die eine Förderlücke und Investitionseinbrüche riskiert habe.
+  - Behauptet, die Ministerin wolle die Erneuerbaren ausbremsen und die Abhängigkeit von Gas zementieren.
+  - Stellt die Frage, welche Interessen die Ministerin auf der Regierungsbank vertrete.
+- **CDU/CSU (erneuter Beitrag)**:
+  - Betont, dass das Paket reformiert hin zu mehr Bezahlbarkeit und Marktorientierung geht, bei Wahrung der Versorgungssicherheit.
+  - Verweist auf bereits umgesetzte Entlastungen wie die Senkung der Stromsteuer und Industriestrompreise.
+  - Kritisiert den "blinden Zubau" der Grünen und betont die Notwendigkeit, die Netze in den Blick zu nehmen.
+  - Fordert die Priorisierung von Netzanschlüssen für die Industrie zur Erhaltung des Industriestandorts.
+  - Führt die Einführung einer Direktvermarktungspflicht für PV-Anlagen über 50 kW und eine Südquote für den Windkraftausbau an.
+  - Nennt eine prognostizierte Einsparung von 1,8 Milliarden Euro beim Netzausbau.
+- **SPD (erneuter Beitrag)**:
+  - Greift die AfD direkt an und warnt vor den Gefahren von CO2-Pipelines.
+  - Erklärt, dass die CO2-Emissionen im Land zurückgehen und der schnellste Weg zur CO2-Reduzierung der Ausbau erneuerbarer Energien ist.
+  - Bestätigt, dass das Gesetz nicht alles löst, aber besser ist als der ursprüngliche Regierungsentwurf.
+  - Verweist auf die Kosten der Atomenergie und die Frage der Endlagerung als Argument gegen Kernkraft.
+- **Die Linke (erneuter Beitrag)**:
+  - Bezeichnet das gesamte Gesetzgebungsverfahren als "Katastrophe", eingeleitet durch "miserable Gesetzentwürfe" der Ministerin Lemke.
+  - Kritisiert die Drohung der Ministerin mit Rücktritt und das daraus resultierende Chaos.
+  - Verweist auf das politische Versagen bei der Notifizierung durch die EU-Kommission und die Gefährdung von zehntausenden Arbeitsplätzen in der Branche.
+  - Betont, dass Deutschland zu wenig und nicht zu viel erneuerbare Energie hat und der Ausbau beschleunigt werden muss.
+- **CDU/CSU (erneuter Beitrag)**:
+  - Hebt die Bedeutung des Kompromisses in der Demokratie hervor und betont, dass die Gesetze Fortschritte darstellen.
+  - Unterstreicht die Notwendigkeit von mehr Marktorientierung und einer besseren Verzahnung von Erzeugung und Netzausbau.
+  - Verweist auf die Kosteneinsparungen durch den Vorrang von Freileitungen und die effizientere Nutzung von Netzen durch die Abregelung am Netzverknüpfungspunkt.
+  - Betont die Priorisierung von Netzanschlüssen für Industrie, Erneuerbare, Speicher und Rechenzentren.
+- **AfD (erneuter Beitrag)**:
+  - Kritisiert die Versprechen von Jürgen Trittin im Jahr 2004 bezüglich der Kosten für erneuerbare Energien und verweist auf Milliardeninvestitionen und Subventionen.
+  - Stellt die DIHK-Studie über 5,4 Billionen Euro Kosten bis 2049 als Beleg für "Irrsinn" dar.
+  - Nennt Beispiele für negative Strompreise und extrem hohe Bezugspreise während Dunkelflauten als Beleg für die gescheiterte Energiepolitik.
+  - Fordert ein Moratorium beim Ausbau der erneuerbaren Energien, die Rückabwicklung des "Wind-an-Land-Gesetzes" und die Wiederinbetriebnahme von Nord Stream.
+  - Spricht sich für den Wiedereinstieg in die Nukleartechnologie aus und fordert die CDU/CSU auf, sich den Anträgen der AfD anzuschließen.
+- **CDU/CSU (erneuter Beitrag)**:
+  - Betont, dass das Gesetzespaket die heimische erneuerbare Energieproduktion stärkt und die Grundlage für den Ausbau schafft.
+  - Stellt die Einführung einer "systemdienlichen Anschlussleistung" zur Senkung der Netzausbaukosten und die Fortschreibung des EEG zur Sicherung des Ausbaus heraus.
+  - Sieht die Einführung marktwirtschaftlicher Signale in der Energiepolitik als positiv an.
+  - Sieht die Bioenergie und Wasserkraft als "Sockelenergie" an, auf denen Solar- und Windenergie aufbauen.
+- **Bündnis 90/Die Grünen (erneuter Beitrag)**:
+  - Kritisiert die Ministerin Reiche dafür, der Gaslobby Geschenke machen zu wollen und die Erneuerbaren auszubremsen.
+  - Nennt die Opfer ihrer Politik: Arbeitsplätze in der erneuerbaren Branche und Menschen, die auf Solardächer gesetzt haben.
+  - Kritisiert die Einmischung der Ministerin in parlamentarische Prozesse und das daraus resultierende Chaos.
+  - Nennt das Netzanschlusspaket und das Bundesbedarfsplangesetz als problematisch.
+- **CDU/CSU (abschließender Beitrag)**:
+  - Betont, dass Deutschland mit der Zukunft Schritt halten muss und jede Kilowattstunde benötigt wird.
+  - Nennt das EEG, das Netzpaket und weitere Energiegesetze als Grundlage für den Ausbau der erneuerbaren Energien.
+  - Beschreibt das Gesetz als "Gamechanger" mit Fokus auf Netzanschluss, Stärkung von Bioenergie und Wasserkraft, sowie eine Südquote für Windenergie zur Vermeidung von Netzengpässen.
+  - Erläutert die schrittweise Ablösung der Einspeisevergütung durch marktorientierte Finanzierung für Photovoltaik.
+  - Betont die Notwendigkeit, in Zeiten negativer Strompreise Strom zu speichern oder anderweitig zu nutzen und sieht in den Gesetzen einen Fortschritt für niedrigere Systemkosten und eine dezentrale, resilientere Stromversorgung.
+
+## Chronologischer Debattenverlauf
+- **[00:00:00](https://www.youtube.com/watch?v=smf5c2VMKLo&t=0s)** - **Sitzungsbeginn / Einleitung**: Der Präsident eröffnet die Debatte über mehrere Vorlagen zu erneuerbaren Energien im Stromsektor und zum Netzausbau. Es wird auf eine spätere namentliche Abstimmung über den Gesetzentwurf der Bundesregierung hingewiesen.
+- **[00:00:30](https://www.youtube.com/watch?v=smf5c2VMKLo&t=30s)** - **Sepp Müller (CDU/CSU)**: Beschreibt das Gesetzespaket als treffend und betont die Handlungsfähigkeit der Koalition. Er nennt die drei Stichpunkte: Senkung der Kosten im System, Stärkung der Heimatenergie und Stärkung der Kommunen.
+- **[00:30](https://www.youtube.com/watch?v=smf5c2VMKLo&t=30s)** - **Sepp Müller (CDU/CSU)**: Erläutert die Kostensenkung durch den Ausbau von Windenergie im Süden, die Einführung einer Südquote und eine regionalisierte Wirkleistungsbegrenzung. Er spricht sich für flexible Biogasanlagen und den Vorrang des Freileitungsbaus aus.
+- **[01:43](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1m43s)** - **Sepp Müller (CDU/CSU)**: Betont das Ziel, 80% des Stroms bis 2030 aus erneuerbaren Quellen zu beziehen und das "Gas- und Wasserstoff-Windmarktpaket" für grüne Moleküle.
+- **[03:04](https://www.youtube.com/watch?v=smf5c2VMKLo&t=3m4s)** - **Sepp Müller (CDU/CSU)**: Spricht die Stärkung der Kommunen an, mit Entschädigungszahlungen für Freileitungskilometer und Mitbestimmungsrechten bei der Stilllegung von Gasspeichern.
+- **[04:20](https://www.youtube.com/watch?v=smf5c2VMKLo&t=4m20s)** - **Sepp Müller (CDU/CSU)**: Erklärt die Entlastung der Kommunen durch die kommunale Wärmeplanung und bedankt sich bei der SPD.
+- **[04:55](https://www.youtube.com/watch?v=smf5c2VMKLo&t=4m55s)** - **Sepp Müller (CDU/CSU)**: Richtet persönliche Worte an Minister Habeck und betont die erfolgreiche Kooperation der Koalitionsfraktionen.
+- **[05:54](https://www.youtube.com/watch?v=smf5c2VMKLo&t=5m54s)** - **Matthias Waiser (AfD)**: Kritisiert die deutsche Energiepolitik scharf und zitiert das Wall Street Journal, das sie als die "dümmste Energiepolitik der Welt" bezeichnet. Er sieht die Existenz des mitteldeutschen Chemiedreiecks bedroht.
+- **[06:18](https://www.youtube.com/watch?v=smf5c2VMKLo&t=6m18s)** - **Matthias Waiser (AfD)**: Stellt die Energiewende als "wirtschaftsfeindliche Politik" dar und kritisiert die Vorstellung eines marktorientierten, digitalen Netzausbaus. Er verweist auf Billionen von Euro an notwendigen Investitionen in Netze und Speicher.
+- **[07:09](https://www.youtube.com/watch?v=smf5c2VMKLo&t=7m9s)** - **Matthias Waiser (AfD)**: Warnt, dass die Strompreise in Deutschland mit der aktuellen Politik nicht wettbewerbsfähig sein werden und kritisiert, dass die Energiewende den Schaden in Deutschland darstellt.
+- **[10:40](https://www.youtube.com/watch?v=smf5c2VMKLo&t=10m40s)** - **Matthias Waiser (AfD)**: Erklärt den komplett anderen Kurs der AfD: Rückabwicklung der Energiewende, freie Marktwirtschaft und Technologieoffenheit.
+- **[11:02](https://www.youtube.com/watch?v=smf5c2VMKLo&t=11m2s)** - **Aiman Mazyek (SPD)**: Verweist auf das erste EEG im Jahr 2000 und die Tradition der Rolle des Parlaments bei Energiegesetzen. Er stellt fest, dass der Ausbau erneuerbarer Energien seit 2022 Fahrt aufgenommen hat und das Ziel von 80% erneuerbaren Energien bis 2030 bekräftigt wird.
+- **[12:27](https://www.youtube.com/watch?v=smf5c2VMKLo&t=12m27s)** - **Aiman Mazyek (SPD)**: Vergleicht die Erneuerbaren mit einem Jugendlichen, dem mehr Eigenständigkeit zugemutet, aber kein radikaler Umbruch über Nacht erfolgen sollte.
+- **[13:05](https://www.youtube.com/watch?v=smf5c2VMKLo&t=13m5s)** - **Aiman Mazyek (SPD)**: Nennt die drei Ziele des Energiepakets: Stärkung der Energiesicherheit, bezahlbarer machen der Energiewende und intelligenter machen des Stromsystems.
+- **[14:11](https://www.youtube.com/watch?v=smf5c2VMKLo&t=14m11s)** - **Aiman Mazyek (SPD)**: Erläutert die Bezahnbarkeit der Energiewende, die Notwendigkeit der Systemkostenreduzierung und den Vorrang von Gleichstromtrassen.
+- **[15:02](https://www.youtube.com/watch?v=smf5c2VMKLo&t=15m2s)** - **Aiman Mazyek (SPD)**: Spricht über die Digitalisierung des Stromsystems und die Effizienzsteigerung. Er erwähnt die Streichung des Redispatch-Vorbehalts.
+- **[15:59](https://www.youtube.com/watch?v=smf5c2VMKLo&t=15m59s)** - **Aiman Mazyek (SPD)**: Bedankt sich bei der Opposition und betont die Notwendigkeit schneller Entscheidungen.
+- **[16:33](https://www.youtube.com/watch?v=smf5c2VMKLo&t=16m33s)** - **Michael Kellner (Bündnis 90/Die Grünen)**: Bezeichnet den Gesetzgebungsprozess als "furchtbar", kritisiert die späte Vorlage des Gesetzes und die Weigerung des Ministeriums, parlamentarische Ergebnisse umzusetzen.
+- **[17:34](https://www.youtube.com/watch?v=smf5c2VMKLo&t=17m34s)** - **Michael Kellner (Bündnis 90/Die Grünen)**: Bedankt sich bei den Abgeordneten Nina Scheer, Andreas Lenz, Baumann und Cem Özdemir für die Hochhaltung der Fahne des Parlamentes.
+- **[17:59](https://www.youtube.com/watch?v=smf5c2VMKLo&t=17m59s)** - **Michael Kellner (Bündnis 90/Die Grünen)**: Erkennt Verbesserungen im Gesetz an, bedauert jedoch die Einführung des "Maisdeckels". Er kritisiert die Ministerin als "Geisterfahrerin".
+- **[18:44](https://www.youtube.com/watch?v=smf5c2VMKLo&t=18m44s)** - **Janine Wissler (Die Linke)**: Beschuldigt die Ministerin Reiche eines Angriffs auf die erneuerbaren Energien und kritisiert deren Verhalten als Torpedieren von Kompromissen und Zeitspiel.
+- **[19:38](https://www.youtube.com/watch?v=smf5c2VMKLo&t=19m38s)** - **Janine Wissler (Die Linke)**: Behauptet, dass die Ministerin die Erneuerbaren ausbremsen und die Abhängigkeit von Gas zementieren wolle. Sie fragt, welche Interessen die Ministerin vertrete.
+- **[20:00](https://www.youtube.com/watch?v=smf5c2VMKLo&t=20m0s)** - **Janine Wissler (Die Linke)**: Beschreibt die Bemühungen von Union und SPD, die schlimmsten Auswirkungen der Gesetzentwürfe abzuwenden, und die Reaktion der Ministerin.
+- **[20:46](https://www.youtube.com/watch?v=smf5c2VMKLo&t=20m46s)** - **Janine Wissler (Die Linke)**: Zitiert die Ministerin Lambrecht bezüglich Tempo, Orientierung und Teamgeist und kritisiert deren mangelnden Teamgeist und falsche Orientierung.
+- **[21:13](https://www.youtube.com/watch?v=smf5c2VMKLo&t=21m13s)** - **Janine Wissler (Die Linke)**: Betont die Notwendigkeit einer Beschleunigung der Energiewende und des schnellen Umstiegs für den Klimaschutz und die Unabhängigkeit von Energieimporten.
+- **[22:13](https://www.youtube.com/watch?v=smf5c2VMKLo&t=22m13s)** - **Dr. Andreas Lenz (CDU/CSU)**: Erkennt die intensiven Verhandlungen an und betont die Handlungsfähigkeit der Koalitionsfraktionen. Er hebt die Reformen zu mehr Bezahlbarkeit und Marktorientierung hervor.
+- **[22:54](https://www.youtube.com/watch?v=smf5c2VMKLo&t=22m54s)** - **Dr. Andreas Lenz (CDU/CSU)**: Verweist auf umgesetzte Entlastungen wie die Senkung der Stromsteuer und die Abschaffung des Heizungsgesetzes.
+- **[23:35](https://www.youtube.com/watch?v=smf5c2VMKLo&t=23m35s)** - **Dr. Andreas Lenz (CDU/CSU)**: Erklärt die Notwendigkeit von mehr Systemeffizienz und Kosteneffizienz und die grundlegende Änderung des Vergütungssystems bei den Erneuerbaren.
+- **[23:55](https://www.youtube.com/watch?v=smf5c2VMKLo&t=23m55s)** - **Dr. Andreas Lenz (CDU/CSU)**: Kündigt das Ende des "blinden Zubaus" der Erneuerbaren an und betont die Notwendigkeit der Priorisierung von Netzanschlüssen für die Industrie.
+- **[24:35](https://www.youtube.com/watch?v=smf5c2VMKLo&t=24m35s)** - **Dr. Andreas Lenz (CDU/CSU)**: Erläutert die Einführung einer Direktvermarktungspflicht für PV-Anlagen über 50 kW und die Südquote für Windkraft zur Senkung der Redispatchkosten.
+- **[25:20](https://www.youtube.com/watch?v=smf5c2VMKLo&t=25m20s)** - **Dr. Andreas Lenz (CDU/CSU)**: Spricht die Bedeutung der Bioenergie als "Sockelenergie" an und die Möglichkeit, Mais als Energiepflanze einzusetzen.
+- **[26:19](https://www.youtube.com/watch?v=smf5c2VMKLo&t=26m19s)** - **Dr. Andreas Lenz (CDU/CSU)**: Betont, dass das Paket ein Kompromiss ist und die Koalition die Kraft zum Kompromiss zeige.
+- **[27:40](https://www.youtube.com/watch?v=smf5c2VMKLo&t=27m40s)** - **Adam Balten (AfD)**: Erzählt die Geschichte Deutschlands als krankheitsanfällig durch die Energiewendepolitik und den CO2-Ausstoß.
+- **[28:45](https://www.youtube.com/watch?v=smf5c2VMKLo&t=28m45s)** - **Adam Balten (AfD)**: Kritisiert die sklavisch verordnete CO2-Reduzierung und Energieverknappung, nennt steigende Unternehmensinsolvenzen, den Rückzug der chemischen Industrie und die höchsten Strompreise der G20-Staaten.
+- **[29:30](https://www.youtube.com/watch?v=smf5c2VMKLo&t=29m30s)** - **Adam Balten (AfD)**: Nennt die durch die Behandlung selbst verursachte Erkrankung "iatrogen" und die aktuelle Politik als "Verantwortungslosigkeit".
+- **[30:04](https://www.youtube.com/watch?v=smf5c2VMKLo&t=30m4s)** - **Adam Balten (AfD)**: Spricht von "Notfallmaßnahmen" zur Fortführung und Ausweitung der Klimatherapie und zitiert die DIHK-Schätzung von 5,4 Billionen Euro Energiesystemkosten bis 2049.
+- **[30:54](https://www.youtube.com/watch?v=smf5c2VMKLo&t=30m54s)** - **Adam Balten (AfD)**: Betont den Energiebedarf durch KI, Robotik und Rechenzentren und nennt Kernenergie, Erdgas und Kohle als ermöglichende Energieversorgungsquellen.
+- **[31:25](https://www.youtube.com/watch?v=smf5c2VMKLo&t=31m25s)** - **Adam Balten (AfD)**: Nennt die Kosten von einem Euro pro Kilowattstunde Strom während der Dunkelflaute und fordert einen sofortigen Abbruch der "unnötigen Klimatherapie".
+- **[32:33](https://www.youtube.com/watch?v=smf5c2VMKLo&t=32m33s)** - **Adam Balten (AfD)**: Zitiert Paracelsus mit "die Dosis macht das Gift" und bezeichnet die Klimaideologie als "reinstes Gift" für Deutschland.
+- **[33:03](https://www.youtube.com/watch?v=smf5c2VMKLo&t=33m3s)** - **Dr. Nina Scheer (SPD)**: Geht kurz auf die AfD ein und warnt vor den Gefahren von CO2-Pipelines.
+- **[33:42](https://www.youtube.com/watch?v=smf5c2VMKLo&t=33m42s)** - **Dr. Nina Scheer (SPD)**: Erklärt die Notwendigkeit der Novellierung des EEG und des Netzanschlusspakets, um einen geltenden Förderrahmen zu gewährleisten.
+- **[34:13](https://www.youtube.com/watch?v=smf5c2VMKLo&t=34m13s)** - **Dr. Nina Scheer (SPD)**: Stellt fest, dass die erneuerbaren Energien weltweit im größten Maßstab gebaut werden und dies ein nicht mehr umkehrbarer Entwicklungspfad sei.
+- **[34:47](https://www.youtube.com/watch?v=smf5c2VMKLo&t=34m47s)** - **Dr. Nina Scheer (SPD)**: Erklärt, dass das EEG eine Garantiefunktion hat, die Kredite günstig macht und Risikoaufschläge vermeidet.
+- **[36:13](https://www.youtube.com/watch?v=smf5c2VMKLo&t=36m13s)** - **Dr. Nina Scheer (SPD)**: Stellt klar, dass keine Kostensteigerungen vorgenommen werden und die Förderkosten abnehmend seien.
+- **[36:54](https://www.youtube.com/watch?v=smf5c2VMKLo&t=36m54s)** - **Dr. Nina Scheer (SPD)**: Beschreibt die Änderungen im parlamentarischen Verfahren des Netzanschlusspakets, die Bremsen herausgenommen haben und die Erreichbarkeit der Ziele für 2030 ermöglichen.
+- **[37:48](https://www.youtube.com/watch?v=smf5c2VMKLo&t=37m48s)** - **Dr. Nina Scheer (SPD)**: Hebt die Umwidmung von Engpassgebieten in Anreizgebiete für Systemdienlichkeit hervor.
+- **[38:03](https://www.youtube.com/watch?v=smf5c2VMKLo&t=38m3s)** - **Dr. Nina Scheer (SPD)**: Erklärt die Änderung der Abregelungsoption vom Anlagen- zum Netzverknüpfungspunkt als "Gamechanger".
+- **[38:39](https://www.youtube.com/watch?v=smf5c2VMKLo&t=38m39s)** - **Dr. Nina Scheer (SPD)**: Erwähnt die Verlängerung der Einspeisevergütung für Anlagen bis 20 kW bis 2031.
+- **[39:24](https://www.youtube.com/watch?v=smf5c2VMKLo&t=39m24s)** - **Sitzungsleitung**: Gibt einen Warnhinweis bezüglich CO2-Aufnahme und zitiert Google zur Lebensgefährlichkeit hoher CO2-Konzentrationen.
+- **[39:58](https://www.youtube.com/watch?v=smf5c2VMKLo&t=39m58s)** - **Katrin Göring-Eckardt (Bündnis 90/Die Grünen)**: Stellt die Rolle des Deutschen Bundestages als Gesetzgeber dar und kritisiert das Chaos im Gesetzgebungsverfahren.
+- **[40:17](https://www.youtube.com/watch?v=smf5c2VMKLo&t=40m17s)** - **Katrin Göring-Eckardt (Bündnis 90/Die Grünen)**: Bedankt sich bei den Berichterstattern und stellvertretenden Fraktionsvorsitzenden, die das Gesetz verbessert und das Schlimmste verhindert haben.
+- **[41:17](https://www.youtube.com/watch?v=smf5c2VMKLo&t=41m17s)** - **Katrin Göring-Eckardt (Bündnis 90/Die Grünen)**: Betont, dass die Abgeordneten die Gesetze machen und Kompromisse finden.
+- **[42:18](https://www.youtube.com/watch?v=smf5c2VMKLo&t=42m18s)** - **Katrin Göring-Eckardt (Bündnis 90/Die Grünen)**: Fordert Gespräche mit der Europäischen Kommission zur beihilferechtlichen Genehmigung und kritisiert die fossile Lobby und die aktuellen Energiepreise.
+- **[43:23](https://www.youtube.com/watch?v=smf5c2VMKLo&t=43m23s)** - **Maximilian Krah (AfD)**: Fragt, wie die Grünen den Mehrausstoß von 15-26 Millionen Tonnen CO2 durch den Atomausstieg rechtfertigen.
+- **[45:10](https://www.youtube.com/watch?v=smf5c2VMKLo&t=45m10s)** - **Dr. Nina Scheer (SPD)**: Beantwortet die Frage von Herrn Krah und betont, dass die CO2-Emissionen im Land zurückgehen und der schnellste Weg zur CO2-Reduzierung der Ausbau der erneuerbaren Energien ist.
+- **[46:46](https://www.youtube.com/watch?v=smf5c2VMKLo&t=46m46s)** - **Jörg Cezanne (Die Linke)**: Bezeichnet das Gesetzgebungsverfahren als "Katastrophe", eingeleitet durch "miserable Gesetzentwürfe" von Ministerin Lemke.
+- **[47:07](https://www.youtube.com/watch?v=smf5c2VMKLo&t=47m7s)** - **Jörg Cezanne (Die Linke)**: Kritisiert die ministerielle Verantwortung für das Versagen bei der Notifizierung durch die EU-Kommission und die Gefährdung von Arbeitsplätzen.
+- **[48:07](https://www.youtube.com/watch?v=smf5c2VMKLo&t=48m7s)** - **Jörg Cezanne (Die Linke)**: Verweist auf den Widerstand der Branche gegen den "Netzhammer" der Ministerin Reiche.
+- **[48:41](https://www.youtube.com/watch?v=smf5c2VMKLo&t=48m41s)** - **Jörg Cezanne (Die Linke)**: Betont, dass der Ausbau der Erneuerbaren beschleunigt werden muss und diese der Schlüssel zur Senkung des Strompreises sind.
+- **[49:59](https://www.youtube.com/watch?v=smf5c2VMKLo&t=49m59s)** - **Fabian Gramling (CDU/CSU)**: Betont die Bedeutung von Kompromiss und das Ringen um die besten Lösungen in der Demokratie.
+- **[51:08](https://www.youtube.com/watch?v=smf5c2VMKLo&t=51m8s)** - **Fabian Gramling (CDU/CSU)**: Stellt fest, dass die Gesetze nicht perfekt, aber ein Fortschritt sind und der Branche Planungssicherheit geben.
+- **[51:51](https://www.youtube.com/watch?v=smf5c2VMKLo&t=51m51s)** - **Fabian Gramling (CDU/CSU)**: Hebt die mehr Marktorientierung in der Energiewende hervor und betont die Notwendigkeit, dass der Netzausbau mit den Ausbauzielen Schritt hält.
+- **[52:28](https://www.youtube.com/watch?v=smf5c2VMKLo&t=52m28s)** - **Fabian Gramling (CDU/CSU)**: Spricht die Notwendigkeit an, den Netzausbau schneller und kostengünstiger zu gestalten und verweist auf die Kosteneinsparungen durch den Freileitungsvorrang.
+- **[53:06](https://www.youtube.com/watch?v=smf5c2VMKLo&t=53m6s)** - **Fabian Gramling (CDU/CSU)**: Erklärt die effizientere Nutzung der Netze durch Abregelung am Netzverknüpfungspunkt.
+- **[53:37](https://www.youtube.com/watch?v=smf5c2VMKLo&t=53m37s)** - **Fabian Gramling (CDU/CSU)**: Betont die Notwendigkeit, Netzanschlüsse zu priorisieren und kritisiert das "First come, first serve"-Prinzip.
+- **[54:11](https://www.youtube.com/watch?v=smf5c2VMKLo&t=54m11s)** - **Fabian Gramling (CDU/CSU)**: Ruft dazu auf, Energiepolitik vom Gesamtsystem her zu denken und lobt die gefundene tragfähige Lösung.
+- **[54:32](https://www.youtube.com/watch?v=smf5c2VMKLo&t=54m32s)** - **Sitzungsleitung**: Gibt einen Hinweis zur Einhaltung der Redezeiten aufgrund des Zeitverzugs.
+- **[54:52](https://www.youtube.com/watch?v=smf5c2VMKLo&t=54m52s)** - **Dr. Malte Kaufmann (AfD)**: Kritisiert die Versprechen von Jürgen Trittin bezüglich der Kosten für erneuerbare Energien und nennt die DIHK-Studie über 5,4 Billionen Euro als "Irrsinn".
+- **[56:04](https://www.youtube.com/watch?v=smf5c2VMKLo&t=56m4s)** - **Dr. Malte Kaufmann (AfD)**: Nennt Beispiele für negative Strompreise und hohe Bezugspreise während Dunkelflauten und bezeichnet die deutsche Energiepolitik als die "weltdümmste".
+- **[57:14](https://www.youtube.com/watch?v=smf5c2VMKLo&t=57m14s)** - **Dr. Malte Kaufmann (AfD)**: Fordert ein Moratorium beim Ausbau der erneuerbaren Energien, die Rückabwicklung des Wind-an-Land-Gesetzes und die Wiederinbetriebnahme der Nord-Stream-Pipelines.
+- **[58:02](https://www.youtube.com/watch?v=smf5c2VMKLo&t=58m2s)** - **Dr. Malte Kaufmann (AfD)**: Spricht sich gegen die Abschaltung von Kohlekraftwerken und für den Wiedereinstieg in die Nukleartechnologie aus.
+- **[59:08](https://www.youtube.com/watch?v=smf5c2VMKLo&t=59m8s)** - **Lars Rover (CDU/CSU)**: Erklärt, dass das Gesetzespaket die heimische erneuerbare Energieproduktion stärkt und die Grundlage für den Ausbau schafft.
+- **[01:00:05](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h0m5s)** - **Lars Rover (CDU/CSU)**: Beschreibt die Reform des EEG und des Netzanschlusspakets als "Konjunkturpaket für Speicher" mit Fokus auf netzdienlichen Ausbau und Produktion.
+- **[01:00:39](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h0m39s)** - **Lars Rover (CDU/CSU)**: Nennt die Ausschreibung von Wind, Solar und Bioenergie sowie die Rolle von Wasserkraft und Bioenergie als "Sockelenergie".
+- **[01:01:12](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h1m12s)** - **Lars Rover (CDU/CSU)**: Hebt die Kosteneffizienz im System und die Einführung marktwirtschaftlicher Signale hervor.
+- **[01:01:26](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h1m26s)** - **Lars Rover (CDU/CSU)**: Betont die Zukunftsfähigkeit des Stromsystems, die Senkung der Netzausbaukosten und die Fortschreibung des EEG.
+- **[01:02:07](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h2m7s)** - **Sitzungsleitung**: Weist auf anstehende Abstimmungen hin und bittet die Anwesenden, im Saal zu bleiben.
+- **[01:02:42](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h2m42s)** - **Dr. Al-Hanouti (Bündnis 90/Die Grünen)**: Kritisiert Ministerin Reiche dafür, der Gaslobby Geschenke machen zu wollen und die Erneuerbaren auszubremsen, und nennt die Opfer ihrer Politik.
+- **[01:03:41](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h3m41s)** - **Dr. Al-Hanouti (Bündnis 90/Die Grünen)**: Kritisiert die Einmischung der Ministerin in parlamentarische Prozesse und das daraus resultierende Chaos.
+- **[01:04:16](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h4m16s)** - **Dr. Al-Hanouti (Bündnis 90/Die Grünen)**: Nennt das Netzanschlusspaket und das Bundesbedarfsplangesetz als problematisch und kritisiert die Ministerin Lemke für ihre Drohung mit Rücktritt.
+- **[01:05:14](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h5m14s)** - **Dr. Al-Hanouti (Bündnis 90/Die Grünen)**: Betont die Akzeptanz der Menschen für erneuerbare Energien und die Gefahr, diese durch die Politik zu gefährden.
+- **[01:06:18](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h6m18s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Erklärt, dass Deutschland mit der Zukunft Schritt halten muss und jede Kilowattstunde benötigt wird. Sie betont, dass das EEG und das Netzpaket die Grundlage für den Ausbau der erneuerbaren Energien schaffen.
+- **[01:06:43](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h6m43s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Beschreibt, dass man vom reinen Zubau erneuerbarer Energien weggekommen sei und nun die Netzkapazitäten optimiert, Erzeugung und Verbrauch besser zusammengebracht werden müssen.
+- **[01:07:17](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h7m17s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Erläutert die Weiterentwicklung des EEG hin zu mehr Markt- und Systemorientierung.
+- **[01:07:38](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h7m38s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Nennt "Gamechanger" in den Gesetzen wie den Netzanschluss im Mittelpunkt, die Stärkung von Bioenergie und Wasserkraft, sowie die Südquote für Windenergie.
+- **[01:08:17](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h8m17s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Spricht die Photovoltaik an und die schrittweise Ablösung der Einspeisevergütung durch marktorientierte Finanzierung.
+- **[01:08:41](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h8m41s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Betont, dass in Zeiten negativer Strompreise Strom gespeichert oder anderweitig genutzt werden muss.
+- **[01:09:19](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h9m19s)** - **Dr. Maria-Lena Weiss (CDU/CSU)**: Fasst zusammen, dass die Energiegesetze die Weichen für niedrigere Systemkosten und eine dezentrale, resilientere Stromversorgung stellen.
+- **[01:09:35](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h9m35s)** - **Sitzungsleitung**: Leitet die Abstimmung über den Gesetzentwurf der Bundesregierung ein. Die Unionsfraktion und die SPD-Fraktion stimmen dafür, die AfD-Fraktion und Die Linke dagegen, Bündnis 90/Die Grünen enthalten sich.
+- **[01:11:31](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h11m31s)** - **Sitzungsleitung**: Leitet die Abstimmung über den Gesetzentwurf zur Änderung des Energiewirtschaftsrechtes ab. Unionsfraktion und SPD stimmen dafür, AfD, Grüne und Die Linke dagegen.
+- **[01:13:01](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h13m1s)** - **Sitzungsleitung**: Leitet die Abstimmung über den Gesetzentwurf zur Änderung des Bundesbedarfsplangesetzes ab. Unionsfraktion und SPD stimmen dafür, AfD und Die Linke dagegen, Grüne enthalten sich.
+- **[01:14:06](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h14m6s)** - **Sitzungsleitung**: Leitet die Abstimmung über die Beschlussempfehlung zu einem Antrag der Grünen zum Netzpaket ab. Unionsfraktion, SPD und AfD stimmen dafür, Grüne dagegen, Die Linke enthält sich.
+- **[01:14:55](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h14m55s)** - **Sitzungsleitung**: Leitet die Abstimmung über die Beschlussempfehlung zu einem Antrag der Linken zum EEG ab. Unionsfraktion, SPD und AfD stimmen dafür, Die Linke dagegen, Grüne enthalten sich.
+- **[01:16:00](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h16m0s)** - **Sitzungsleitung**: Leitet die Abstimmung über die Beschlussempfehlung zu einem weiteren Antrag der Linken zu Netzengpasslösungen ab. Union, SPD und AfD stimmen dafür, Die Linke dagegen, Grüne enthalten sich.
+- **[01:16:42](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h16m42s)** - **Sitzungsleitung**: Leitet die Abstimmung über die Beschlussempfehlung zu einem Antrag der Linken zu Übertragungsnetzen in öffentlicher Hand ab. Union, AfD und SPD stimmen dafür, Die Linke dagegen, Grüne enthalten sich.
+- **[01:17:12](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h17m12s)** - **Sitzungsleitung**: Leitet die Abstimmung über eine Verordnung zur Änderung des Erneuerbaren-Energien-Gesetzes und der Marktstammdatenregisterverordnung ab. Unionsfraktion, SPD und AfD stimmen dafür, Grüne enthalten sich. Die Linke stimmt ebenfalls zu.
+- **[01:18:05](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h18m5s)** - **Sitzungsleitung**: Leitet die Abstimmung über den Gesetzentwurf der AfD zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien ab. Die AfD stimmt dafür, alle übrigen Fraktionen dagegen. Der Gesetzentwurf wird abgelehnt.
+- **[01:19:24](https://www.youtube.com/watch?v=smf5c2VMKLo&t=1h19m24s)** - **Sitzungsleitung**: Ruft den Tagesordnungspunkt 9 auf und kündigt die Beratung des Antrages der Fraktion Bündnis 90/Die Grünen an.

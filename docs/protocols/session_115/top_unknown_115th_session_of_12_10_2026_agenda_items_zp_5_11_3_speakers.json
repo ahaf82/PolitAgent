@@ -1,0 +1,149 @@
+{
+  "synthesis": "Die Abgeordneten spiegeln in ihren externen Äußerungen die bekannten politischen Positionen wider. Während die CDU/CSU-Vertreter wie Sepp Müller und Andreas Lenz die vereinbarten Energiereformen als ausgewogen und kostensenkend loben und den Ausbau erneuerbarer Energien betonen, übt die AfD, vertreten durch Matthias Wiser und Dr. Malte Kaufmann, scharfe Kritik und fordert eine Abkehr von der Energiewende. Die SPD, mit Nina Scheer und Armand Zorn, hebt ihre historische Rolle bei der Förderung erneuerbarer Energien hervor und betont die Notwendigkeit von Bezahlbarkeit und intelligenten Systemen. Die Grünen, repräsentiert durch Michael Kellner und Dr. Alaa Al-Hamwi, kritisieren das Verfahren und die Ministerin, fordern aber gleichzeitig eine Beschleunigung der Energiewende. Die Linke, mit Janine Wissler und Jörg Sessen, sieht in der Politik der Ministerin einen Angriff auf erneuerbare Energien und plädiert für öffentliche Energieversorgung.",
+  "sources": [
+    {
+      "name": "Sepp Müller",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betont, dass Deutschland mit den vereinbarten Energiereformen seine Ziele beim Ausbau erneuerbarer Energien übertreffen wird und die heimische Energieerzeugung gestärkt wird. Er hebt hervor, dass die Koalition handlungsfähig sei und mit dem Paket Kosten gesenkt und Kommunen gestärkt würden.",
+      "source_title": "Unionsfraktionsvize Müller: Reform sichert Erneuerbaren-Ziel",
+      "url": "https://www.finanzen.net/nachrichten/aktien/unionsfraktionsvize-mueller-reform-sichert-erneuerbaren-ziel-1030159847",
+      "platform": "Presse"
+    },
+    {
+      "name": "Matthias Wiser",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Aiman Mazyek",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Michael Kellner",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Warnt die Bundesregierung vor Rückschritten bei der Energiewende und betont, dass es keine Absenkung der Ziele beim Ausbau der erneuerbaren Energien geben dürfe. Er kritisiert das Ministerium dafür, dass Entscheidungen nicht getroffen werden.",
+      "source_title": "Energie: Grünen-Politiker warnt vor Rückschritten bei Energiewende",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Janine Wissler",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Kritisiert die Energiepolitik der Ministerin als Generalangriff auf erneuerbare Energien und wirft ihr vor, die Abhängigkeit von Gas zu zementieren. Sie fordert, dass Energieversorgung unter demokratische Kontrolle der öffentlichen Hand kommt.",
+      "source_title": "Janine Wissler (Linke): „Versuch, Protestbewegung zu delegitimieren“ „Energieversorgung gehört unter die demokratische Kontrolle der öffentlichen Hand“",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Andreas Lenz",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont, dass das Energiepaket der Koalition Bezahlbarkeit, Marktorientierung und Versorgungssicherheit verbindet. Er hebt hervor, dass gesicherte Leistung, Bioenergie und Wasserkraft erhalten bleiben müssen, damit der Ausbau der Erneuerbaren gelingt.",
+      "source_title": "Andreas Lenz - Redebeitrag im Deutschen Bundestag - wahl.de",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Adam Balten",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Nina Scheer",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass das EEG ein Garantieinstrument für Investitionen in erneuerbare Energien ist und Kostensenkung sowie Emissionsminderung bewirkt. Sie hebt die Bedeutung der 20-jährigen Einspeisevergütung für kleine Anlagen hervor.",
+      "source_title": "EEG und Netzpaket: Nina Scheer (SPD) sieht »entscheidende Verbesserungen« erreicht",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Katrin Ülik",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Maximilian Krah",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Jörg Sessen",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Fabian Gramling",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Verteidigt das Gesetzespaket zum Ausbau der erneuerbaren Energien als Fortschritt, der der Branche Planungssicherheit gebe und eine sichere, bezahlbare Energieversorgung ermögliche. Er betont, dass Kompromisse die Demokratie stärken.",
+      "source_title": "Fabian Gramling - Redebeitrag im Deutschen Bundestag - wahl.de",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Malte Kaufmann",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Lars Rohwer",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont, dass das Gesetzespaket die Grundlage für die Stärkung der heimischen erneuerbaren Energieproduktion darstellt und auf netzdienlichen Ausbau sowie Marktintegration setzt. Er bezeichnet das Paket als ausgewogen.",
+      "source_title": "Lars Rohwer - Redebeitrag im Deutschen Bundestag - wahl.de",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Alaa Al-Hamwi",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Kritisiert die Ministerin für die Unterstützung der Gaslobby und die Ausbremsung der Erneuerbaren. Er betont die Bedeutung von Arbeitsplätzen in der Zukunftsbranche und kritisiert die Einmischung der Ministerin in parlamentarische Prozesse.",
+      "source_title": "Dr. Alaa Alhamwi – The Greens. \"Fridays\" digs deeper before the federal election - YouTube",
+      "url": "https://www.youtube.com/watch?v=AUZIYQGwODdwwFsLks5hEkSp3DhQSwGBkqWxW_rDxaFCP2zJaxwV772E0QTUT9dk9j9knG5l2IntI-H9jfcJxiXfBWF4U6jWDz_KM9huUTcsGRfdIo723wJHLCJlTQ3C1eLeLHRVsu3_PhE",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dr. Maria-Lena Weiss",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

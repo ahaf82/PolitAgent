@@ -1,5 +1,18 @@
 [
   {
+    "id": "kRo7_B0UR6g",
+    "title": "115. Sitzung vom 10.12.2026. TOP 7, ZP 3: Modernisierung des Städtebau- und Raumordnungsrechts",
+    "session": 115,
+    "date": "2026-12-10",
+    "top": "7, ZP 3",
+    "topic": "Modernisierung des Städtebau- und Raumordnungsrechts",
+    "summary_path": "protocols/session_115/7_zp_3_modernisierung_des_staedtebau_und_raumordnungsrech.md",
+    "documents_path": "protocols/session_115/7_zp_3_modernisierung_des_staedtebau_und_raumordnungsrech_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=kRo7_B0UR6g",
+    "processed_at": "2026-12-13T08:00:53.446104"
+  },
+  {
     "id": "MpmNhqlzQy4",
     "title": "Anhörung zum Thema Denkmalschutz und Tourismus",
     "session": 0,
@@ -5027,6 +5040,84 @@
     "processed_at": "2026-06-03T21:52:15.656031",
     "speakers_path": null,
     "documents_path": "protocols/session_62/12_kernenergie_documents.json"
+  },
+  {
+    "id": "2tji4eYbTnI",
+    "title": "115th Session, Dec 10, 2026. Agenda Items 8, Addl. Item 4: Combating Right-Wing Extremism",
+    "session": 115,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Bekämpfung des Rechtsextremismus",
+    "summary_path": "protocols/session_115/top_unknown_115th_session_dec_10_2026_agenda_items_8_addl_item.md",
+    "documents_path": "protocols/session_115/top_unknown_115th_session_dec_10_2026_agenda_items_8_addl_item_documents.json",
+    "speakers_path": "protocols/session_115/top_unknown_115th_session_dec_10_2026_agenda_items_8_addl_item_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=2tji4eYbTnI",
+    "processed_at": "2026-12-13T08:02:30.067322"
+  },
+  {
+    "id": "smf5c2VMKLo",
+    "title": "115th Session from 12/10/2026. Agenda Items ZP 5 - 11, ZP 31, 32: Energy Policy",
+    "session": 115,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Energiepolitik: Weiterentwicklung des Erneuerbare-Energien-Gesetzes und des Netzausbaus",
+    "summary_path": "protocols/session_115/top_unknown_115th_session_from_12_10_2026_agenda_items_zp_5_11.md",
+    "documents_path": null,
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=smf5c2VMKLo",
+    "processed_at": "2026-12-13T08:03:13.702523"
+  },
+  {
+    "id": "S1gM30e8nVY",
+    "title": "115th Session of 12/10/2026. Agenda Items (ZP) 5 - 11, 31, 32: Energy Policy",
+    "session": 115,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Energiepolitik: Ausbau erneuerbarer Energien und Netzanbindung",
+    "summary_path": "protocols/session_115/top_unknown_115th_session_of_12_10_2026_agenda_items_zp_5_11_3.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_115/top_unknown_115th_session_of_12_10_2026_agenda_items_zp_5_11_3_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=S1gM30e8nVY",
+    "processed_at": "2026-12-13T08:03:52.853132"
+  },
+  {
+    "id": "F-3Npt36CF4",
+    "title": "115th Session of 12/10/2026. Agenda Item 9: Payment card instead of cash benefits for asylum seekers",
+    "session": 115,
+    "date": "N/A",
+    "top": "9",
+    "topic": "Bezahlkarte statt Bargeldleistungen für Asylbewerber",
+    "summary_path": "protocols/session_115/9_115th_session_of_12_10_2026_agenda_item_9_payment_.md",
+    "documents_path": "protocols/session_115/9_115th_session_of_12_10_2026_agenda_item_9_payment__documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=F-3Npt36CF4",
+    "processed_at": "2026-12-13T08:01:16.747761"
+  },
+  {
+    "id": "QWaqSxLsUes",
+    "title": "115th Session, Dec 10, 2026. Agenda Item 8, Addl. Item 4: Combatting Right-Wing Extremism",
+    "session": 115,
+    "date": "N/A",
+    "top": "8,",
+    "topic": "Bekämpfung von Rechtsextremismus und Verteidigung der Freiheit und Demokratie",
+    "summary_path": "protocols/session_115/8_115th_session_dec_10_2026_agenda_item_8_addl_item_.md",
+    "documents_path": "protocols/session_115/8_115th_session_dec_10_2026_agenda_item_8_addl_item__documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=QWaqSxLsUes",
+    "processed_at": "2026-12-13T08:00:29.008226"
+  },
+  {
+    "id": "lP6dZSST-_o",
+    "title": "115th Session of 12/10/2026. Agenda Item 14: Current Affairs Debate: Multi-billion Dollar Bureauc...",
+    "session": 115,
+    "date": "N/A",
+    "top": "14",
+    "topic": "Debatte über Bürokratieabbau in Milliardenhöhe",
+    "summary_path": "protocols/session_115/14_115th_session_of_12_10_2026_agenda_item_14_current.md",
+    "documents_path": null,
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=lP6dZSST-_o",
+    "processed_at": "2026-12-13T08:04:21.634664"
   },
   {
     "id": "P_cpTZDmU6w",
