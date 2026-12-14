@@ -1,0 +1,86 @@
+{
+  "synthesis": "Die externen Stellungnahmen der identifizierten Bundestagsabgeordneten zum Tag der Menschenrechte spiegeln die Debatten im Plenum wider. Mechthild Heil (CDU/CSU) betont die Notwendigkeit von Mitgefühl und Anstand sowie die weltweite Verschlechterung der Menschenrechtslage. Rainer Rothfuß (AfD) kritisiert die Sanktionspolitik und fordert eine primär nach innen gerichtete Betrachtung von Menschenrechten. Gabriela Heinrich (SPD) hebt die fortwährenden Menschenrechtsverletzungen weltweit hervor und die Notwendigkeit des Engagements dafür. Max Lucks (Bündnis 90/Die Grünen) verurteilt Angriffe auf Menschenrechte und kritisiert die Haltung der AfD sowie Äußerungen des Bundesinnenministers. Sören Pellmann (Die Linke) verurteilt die Regierungsübernahme eines Rechtsextremisten und kritisiert Defizite bei der Umsetzung von Behindertenrechten. Thomas Rachel (Bundesregierung) betont die globale Verschlechterung der Menschenrechtslage und das entschlossene Vorgehen der Bundesregierung zum Schutz der internationalen Menschenrechtsarchitektur. Achim Köhler (AfD) betont, dass Menschenrechte kein Geschenk der Regierung seien und kritisiert Einschränkungen der Pressefreiheit. Aygül Özkan (SPD) verurteilt die Regierungsübernahme der AfD und betont die Gültigkeit von Menschenrechten für alle. Ralph Edelhäuser (CDU/CSU) hebt die Notwendigkeit unbequemer Auseinandersetzungen im UN-Menschenrechtsrat und innerdeutschen Problemen hervor.",
+  "sources": [
+    {
+      "name": "Mechthild Heil",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betont die Bedeutung von Mitgefühl, Haltung und Anstand angesichts einer global verschlechterten Menschenrechtslage und mahnt zur Wachsamkeit gegenüber Spaltungsversuchen. Sie hebt hervor, dass gelebte Menschlichkeit das Fundament aller Gesetze sei und setzt sich für den Schutz der Schwachen ein.",
+      "source_title": "Mahnung zu entschlossener Verteidigung der Menschenrechte - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1017790-1017790",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Rainer Rothfuß",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisiert die Sanktionspolitik des Westens als völkerrechtswidrig und tödlich, mit tödlichen Folgen für Zivilisten, insbesondere Kinder. Er hebt hervor, dass Menschenrechte kein Geschenk der Regierung seien und gerade dann gelten müssten, wenn es unbequem wird.",
+      "source_title": "UN-Menschenrechte statt Scharia & Sanktionspolitik!- Dr. Rainer Rothfuß - AfD-Fraktion im Bundestag - YouTube",
+      "url": "https://www.youtube.com/watch?v=vV6x99Nn_tM",
+      "platform": "Presse"
+    },
+    {
+      "name": "Gabriele Heinrich",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass die weltweite Menschenrechtslage besorgniserregend ist und Menschenrechte durch Engagement erkämpft werden müssen. Sie hebt hervor, dass Solidarität den Menschenrechtsverteidigern gilt und die Wahl eines AfD-Politikers zum Ministerpräsidenten von Sachsen-Anhalt ein alarmierendes Signal ist.",
+      "source_title": "Menschenrechte weltweit unter Druck - SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Max Lucks",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Verurteilt scharf die Haltung der AfD in Sachsen-Anhalt und bezüglich Kindern mit Behinderungen sowie die Verächtlichmachung von Minderheiten. Er kritisiert zudem die Bundesregierung für die Beschönigung der menschenrechtlichen Lage in bestimmten Regionen und die damit verbundene Anbiederung an eine Politik von rechts.",
+      "source_title": "Max Lucks: Den Menschen im Iran die bestmögliche Unterstützung geben - Deutscher Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Sören Pellmann",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Verurteilt die Regierungsübernahme eines Rechtsextremisten in Sachsen-Anhalt als Skandal und verwerflich. Er betont das Recht auf Bildung und Inklusion für Kinder mit Beeinträchtigungen und kritisiert die Bundesregierung für Defizite bei der Umsetzung der UN-Behindertenrechtskonvention.",
+      "source_title": "Rede von Sören Pellmann am 16.10.2026 - Fraktion Die Linke im Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Thomas Rachel",
+      "party": "Bundesregierung",
+      "found": false,
+      "statement": "Berichtet von einer globalen Verschlechterung der Menschenrechtslage und wachsendem Druck auf die Religionsfreiheit. Die Bundesregierung arbeite entschlossen für den Schutz der internationalen Menschenrechtsarchitektur und Religionsfreiheit sei ein wichtiger Indikator für die Wahrung der Menschenwürde.",
+      "source_title": "Menschenwürde - Bundesbeauftragter Rachel (CDU) beklagt zunehmende Verstöße gegen Religionsfreiheit - Deutschlandfunk",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Achim Köhler",
+      "party": "AfD",
+      "found": true,
+      "statement": "Betont, dass Menschenrechte kein Geschenk der Regierung seien und gerade dann gelten müssten, wenn es unbequem wird. Er kritisiert Ausgrenzungen und Anfeindungen während der Corona-Zeit und bemängelt die Einschränkung der Pressefreiheit.",
+      "source_title": "Achim Köhler vergleicht den Europarat mit einem sinkenden Schiff! - AfD-Fraktion im Bundestag - YouTube",
+      "url": "https://www.youtube.com/watch?v=Q_yV_kHlJ-s",
+      "platform": "Presse"
+    },
+    {
+      "name": "Aygül Özkan",
+      "party": "SPD",
+      "found": true,
+      "statement": "Bekräftigt die Universalität und Gültigkeit von Menschenrechten für alle. Sie verurteilt die Regierungsübernahme der AfD in Sachsen-Anhalt als Schande und als Infragestellung der Menschenrechte, da die AfD Kinderrechte ablehne und die Gleichstellung von Frauen und Minderheiten bedrohe.",
+      "source_title": "Aygül Özkan - Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Ayg%C3%BCl_%C3%96zkan",
+      "platform": "Website"
+    },
+    {
+      "name": "Ralph Edelhäuser",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Hebt die Notwendigkeit hervor, unbequeme Auseinandersetzungen im UN-Menschenrechtsrat zu führen und thematisiert innerdeutsche Probleme wie Antisemitismus und die Auswirkungen der Regierungsübernahme der AfD in Sachsen-Anhalt. Er betont, dass der Einsatz für Menschenrechte eine Frage der politischen Haltung sei.",
+      "source_title": "Mahnung zu entschlossener Verteidigung der Menschenrechte - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1017790-1017790",
+      "platform": "Presse"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "synthesis": "Außerhalb des Bundestags wurde die Debatte um Bürokratieabbau in der Landwirtschaft und im BMELH kontrovers aufgenommen. Während die Union und die SPD die vorgestellten Maßnahmen als konkrete Schritte zur Entlastung und Vereinfachung begrüßten, kritisierte die AfD die Entlastungen als unzureichend und kosmetisch. Die Grünen bemängelten insbesondere Aspekte des Tierschutzes und sahen darin sogar eine Zunahme von Bürokratie für Tierschützer. Die Linke verwies auf strukturelle Probleme wie die Marktmacht von Großkonzernen, die durch Bürokratieabbau allein nicht gelöst würden.",
+  "sources": [
+    {
+      "name": "Benedikt Büdenbender",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Christian Reck",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Franziska Kersten",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Zoe Mayer",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Marcel Dähne",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Cem Özdemir",
+      "party": "Bundesregierung",
+      "found": true,
+      "statement": "Bundesminister Cem Özdemir vertritt das Leitbild 'mehr Vertrauen statt Kontrolle' und verteidigt die Maßnahmen des Gesetzes als Schritte zur Kostensenkung und Stärkung der Wettbewerbsfähigkeit. Er wies Kritik bezüglich Tierschutzstandards und Stoffstrombilanzverordnung zurück und verwies auf europäische und wissenschaftlich geprüfte Standards.",
+      "source_title": "Bürokratieabbau in der Landwirtschaft und im Bundesministerium für Ernährung, Landwirtschaft und Heimat",
+      "url": "https://www.youtube.com/watch?v=XPCwr_wkssg&t=19m45s",
+      "platform": "Presse"
+    },
+    {
+      "name": "Bernd Schattner",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Swantje Schäfer",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

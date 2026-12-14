@@ -1,0 +1,50 @@
+{
+  "synthesis": "Die Analyse externer Aussagen von Abgeordneten zum Thema Kindes- und Jugendschutz sowie Schulpolitik zeigt eine starke Polarisierung. Die AfD-Vertreterin Birgit Bessin kritisierte insbesondere vermeintlich ideologische Einflüsse wie Gender-Themen und Diversitäts-Workshops in Schulen und forderte mehr Elternrechte und neutrale Schulen. Die Unions-Abgeordnete Wolfgang Daler wies die Darstellungen der AfD zurück und betonte die Bedeutung von Basiskompetenzen und Sprachförderung, wobei er klarstellte, dass parteipolitische Neutralität nicht Wertneutralität bedeute. Nika Slavik von Bündnis 90/Die Grünen äußerte sich besorgt über die Ausgrenzung von vulnerablen Gruppen durch die AfD-Politik und warnte vor einem Rückschritt in der Bildungspolitik. Felix Döring von der SPD warf der AfD vor, eigene Ideologien durchsetzen zu wollen und rief zum Widerstand gegen Einschränkungen auf. Nicole Gohlke von Die Linke bemängelte, dass die AfD sich nicht um tatsächliche Probleme wie marode Schulen kümmere, sondern stattdessen Einschüchterung betreibe.",
+  "sources": [
+    {
+      "name": "Birgit Bessin",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisierte die Regierungspolitik als schädlich für Kinder und Jugendliche und sprach sich gegen \"Diversity-Workshops\" und \"Gender-Sprechblasen\" aus. Sie forderte mehr Elternrechte, neutrale Schulen und Kapazitäten in der Kinder- und Jugendpsychiatrie.",
+      "source_title": "Debatte im Bundestag: Schutz von Kindern und Jugendlichen, Schulpolitik",
+      "url": "https://www.youtube.com/watch?v=4Z13RGb5EeU&t=0m29s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Wolfgang Daler",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Wies die Argumentation der AfD als \"zusammenhanglos\" zurück und betonte die Notwendigkeit der Stärkung von Basiskompetenzen. Er verdeutlichte, dass parteipolitische Neutralität nicht Wertneutralität bedeute, insbesondere bei rassistischen Äußerungen.",
+      "source_title": "Debatte im Bundestag: Schutz von Kindern und Jugendlichen, Schulpolitik",
+      "url": "https://www.youtube.com/watch?v=4Z13RGb5EeU&t=5m57s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Nika Slavik",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Kritisierte, dass die AfD vulnerablen Gruppen wie queeren, geflüchteten und behinderten Kindern schade. Sie verglich die Ideologie der AfD mit religiösen Fanatikern und bezeichnete das Kabinett in Sachsen-Anhalt als Rückschritt.",
+      "source_title": "Debatte im Bundestag: Schutz von Kindern und Jugendlichen, Schulpolitik",
+      "url": "https://www.youtube.com/watch?v=4Z13RGb5EeU&t=10m38s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Felix Döring",
+      "party": "SPD",
+      "found": true,
+      "statement": "Warf der AfD vor, ihre eigene Ideologie durchsetzen zu wollen und nannte den Bildungsminister in Sachsen-Anhalt als Beispiel für Diskriminierung. Er betonte, dass Demokratiebildung die Verteidigung von Grundrechten einschließe und rief zum Widerstand auf.",
+      "source_title": "Debatte im Bundestag: Schutz von Kindern und Jugendlichen, Schulpolitik",
+      "url": "https://www.youtube.com/watch?v=4Z13RGb5EeU&t=15m11s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Nicole Gohlke",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Kritisierte die AfD dafür, sich nicht um tatsächliche Probleme wie marode Schulen zu kümmern, sondern stattdessen Einschüchterung zu betreiben. Sie betonte, dass der Bildungsauftrag die Verteidigung gegen Diskriminierung umfasse und die AfD den Beutelsbacher Konsens missverstehe.",
+      "source_title": "Debatte im Bundestag: Schutz von Kindern und Jugendlichen, Schulpolitik",
+      "url": "https://www.youtube.com/watch?v=4Z13RGb5EeU&t=18m12s",
+      "platform": "Plenum"
+    }
+  ]
+}

@@ -13,6 +13,19 @@
     "processed_at": "2026-12-13T08:00:53.446104"
   },
   {
+    "id": "liPx49_L5yg",
+    "title": "115th Session on 12/10/2026. Agenda Item 15: Animal and Plant Conservation",
+    "session": 115,
+    "date": "2026-12-10",
+    "top": "15",
+    "topic": "Tier- und Pflanzenschutz",
+    "summary_path": "protocols/session_115/15_animal_and_plant_conservation.md",
+    "documents_path": "protocols/session_115/15_animal_and_plant_conservation_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=liPx49_L5yg",
+    "processed_at": "2026-12-14T08:08:43.029195"
+  },
+  {
     "id": "MpmNhqlzQy4",
     "title": "Anhörung zum Thema Denkmalschutz und Tourismus",
     "session": 0,
@@ -5081,6 +5094,19 @@
     "processed_at": "2026-12-13T08:03:52.853132"
   },
   {
+    "id": "R6oaj2nKi6U",
+    "title": "115th Session, December 10, 2026. Agenda Items 15-17: Modernizing Labor Market Policy",
+    "session": 115,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "115. Sitzung, 10. Dezember 2026. Tagesordnungspunkte 15-17: Modernisierung der Arbeitsmarktpolitik",
+    "summary_path": "protocols/session_115/top_unknown_115th_session_december_10_2026_agenda_items_15_17_.md",
+    "documents_path": "protocols/session_115/top_unknown_115th_session_december_10_2026_agenda_items_15_17__documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=R6oaj2nKi6U",
+    "processed_at": "2026-12-14T08:08:20.996121"
+  },
+  {
     "id": "F-3Npt36CF4",
     "title": "115th Session of 12/10/2026. Agenda Item 9: Payment card instead of cash benefits for asylum seekers",
     "session": 115,
@@ -5118,6 +5144,58 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=lP6dZSST-_o",
     "processed_at": "2026-12-13T08:04:21.634664"
+  },
+  {
+    "id": "4Z13RGb5EeU",
+    "title": "115th Session of 12/10/2026. Agenda Item 13: Child and Youth Protection, School Policy",
+    "session": 115,
+    "date": "N/A",
+    "top": "13",
+    "topic": "Schutz von Kindern und Jugendlichen, Schulpolitik",
+    "summary_path": "protocols/session_115/13_115th_session_of_12_10_2026_agenda_item_13_child_a.md",
+    "documents_path": "protocols/session_115/13_115th_session_of_12_10_2026_agenda_item_13_child_a_documents.json",
+    "speakers_path": "protocols/session_115/13_115th_session_of_12_10_2026_agenda_item_13_child_a_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=4Z13RGb5EeU",
+    "processed_at": "2026-12-14T08:07:57.223038"
+  },
+  {
+    "id": "XPCwr_wkssg",
+    "title": "115th Session, Dec 10, 2026. Agenda Item 12: Reducing Bureaucracy in the BMLEH, Agricultural Poli...",
+    "session": 115,
+    "date": "N/A",
+    "top": "12",
+    "topic": "Bürokratieabbau in der Landwirtschaft und im Bundesministerium für Ernährung, Landwirtschaft und Heimat",
+    "summary_path": "protocols/session_115/12_115th_session_dec_10_2026_agenda_item_12_reducing_.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_115/12_115th_session_dec_10_2026_agenda_item_12_reducing__speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=XPCwr_wkssg",
+    "processed_at": "2026-12-14T08:07:28.751554"
+  },
+  {
+    "id": "KzBDhcYIGxk",
+    "title": "115th Session of 12/10/2026. Agenda Item 11: Nationwide Action Plan Against Anti-Feminism",
+    "session": 115,
+    "date": "N/A",
+    "top": "11",
+    "topic": "Bundesweiter Aktionsplan gegen Antifeminismus",
+    "summary_path": "protocols/session_115/11_115th_session_of_12_10_2026_agenda_item_11_nationw.md",
+    "documents_path": "protocols/session_115/11_115th_session_of_12_10_2026_agenda_item_11_nationw_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=KzBDhcYIGxk",
+    "processed_at": "2026-12-14T08:00:57.589698"
+  },
+  {
+    "id": "v5vlgFrFTeo",
+    "title": "115th Session of 12/10/2026. Agenda Item 10: Human Rights Day",
+    "session": 115,
+    "date": "N/A",
+    "top": "10",
+    "topic": "115. Sitzung: Tag der Menschenrechte",
+    "summary_path": "protocols/session_115/10_115th_session_of_12_10_2026_agenda_item_10_human_r.md",
+    "documents_path": "protocols/session_115/10_115th_session_of_12_10_2026_agenda_item_10_human_r_documents.json",
+    "speakers_path": "protocols/session_115/10_115th_session_of_12_10_2026_agenda_item_10_human_r_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=v5vlgFrFTeo",
+    "processed_at": "2026-12-14T08:00:34.580583"
   },
   {
     "id": "P_cpTZDmU6w",
