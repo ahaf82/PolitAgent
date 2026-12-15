@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die externen Äußerungen der im Bundestag zu Integration und Deutschland debattierenden Abgeordneten spiegeln die im Plenum geäußerten Positionen wider. Staatsministerin Natalie Pawlik (SPD) betont die Bedeutung von Chancengerechtigkeit und die positiven Beiträge von Menschen mit Einwanderungsgeschichte, während sie gleichzeitig die Notwendigkeit weiterer Anstrengungen in Bildung und Sprachförderung hervorhebt. Dr. Gottfried Curio (AfD) kritisiert den Integrationsbericht scharf als Schönfärberei und verweist auf negative Statistiken zu Kriminalität und Parallelgesellschaften, was er als Beleg für eine gescheiterte Politik sieht. Die CDU/CSU-Abgeordneten Dr. David Breisendanz und Heiko Heim betonen die Notwendigkeit von Eigenleistung und die Herausforderungen am Arbeitsmarkt, mahnen aber auch eine zu geringe Betonung dieser Aspekte im Bericht an. Filiz Polat (Bündnis 90/Die Grünen) hebt die positive Rolle von Einwanderern hervor und äußert Bedenken hinsichtlich der Sicherheit von Menschen mit Einwanderungsgeschichte. Gökay Akbulut (Die Linke) kritisiert den ständigen „Integrationsvorwurf“ und fordert die Anerkennung von Einwanderern als integralen Bestandteil der Gesellschaft und Wirtschaft. Rasha Nasr (SPD) betont die positiven Entwicklungen, hebt aber auch die Notwendigkeit staatlicher Unterstützung und die Bekämpfung von Diskriminierung hervor.",
+  "sources": [
+    {
+      "name": "Natalie Pawlik",
+      "party": "SPD",
+      "found": true,
+      "statement": "Als Staatsministerin betont sie die Bedeutung von Integration als Chance für Deutschland und hebt hervor, dass sie erfolgreich gelinge, wenn alle 83 Millionen Menschen beteiligt seien. Sie setzt sich für Chancengleichheit, gesellschaftlichen Zusammenhalt und Investitionen in Integrations- und Sprachkurse ein.",
+      "source_title": "Interview with the Federal Government Commissioner for Integration Natalie Pawlik",
+      "url": "https://www.deutschland.de/en/topic/life/integration-commissioner-natalie-pawlik-interview",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Gottfried Curio",
+      "party": "AfD",
+      "found": true,
+      "statement": "Er kritisiert den Integrationsbericht als 'schamlose Schönfärberei' und 'Realitätsleugnung'. Er verweist auf Studien, die eine zunehmende Attraktivität des Islamismus und eine steigende Gewaltbereitschaft bei Jugendlichen mit Migrationshintergrund aufzeigen, was er als Beleg für eine gescheiterte Integration sieht.",
+      "source_title": "Integration Is Failing Despite Government Promises! - Dr. Gottfried Curio - AfD Parliamentary G...",
+      "url": "https://www.youtube.com/watch?app=desktop&v=BVBB3ldJm_M",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dr. David Breisendanz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Er betont die veränderte gesellschaftliche Wirklichkeit durch 22 Millionen Menschen mit Einwanderungsgeschichte und erkennt Fortschritte an. Gleichzeitig kritisiert er, dass der Bericht zu wenig auf die Eigenleistung von Zugewanderten in Bezug auf Sprache und finanzielle Unabhängigkeit eingeht und bemängelt die hohen Ausgaben für Bürgergeld.",
+      "source_title": "Dr. David Preisendanz | CDU·CSU-Fraktion",
+      "url": "https://www.cducsu.de/abgeordnete/dr-david-preisendanz",
+      "platform": "Website"
+    },
+    {
+      "name": "Heiko Heim",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Er betont, dass Integration primär eine individuelle Leistung sei und staatliche Strukturen allein dies nicht ersetzen könnten. Er kritisiert die Ergebnisse bei Sprachtests und die Kosten für Sprachförderung und hinterfragt die Kriterien für die Einbürgerung, insbesondere Aufenthaltsdauer und Sprachniveau.",
+      "source_title": "Integration fördern – Zusammenhalt stärken - CDU/CSU-Fraktion im Deutschen Bundestag",
+      "url": "https://www.cducsu.de/sites/default/files/2017-06/CDU-CSU_FL_Integration_web.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "Filiz Polat",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Sie bestätigt Deutschland als erfolgreiches Einwanderungsland und betont die positive Rolle von Menschen mit Migrationshintergrund. Sie äußert Sorge über die Sicherheit von Menschen mit Einwanderungsgeschichte angesichts politischer Entwicklungen und kritisiert die Bundesregierung für die Entziehung von Grundlagen der Zivilgesellschaft.",
+      "source_title": "Politik: Filiz Polat, MdB",
+      "url": "https://www.filiz-polat.de/politik",
+      "platform": "Website"
+    },
+    {
+      "name": "Gökay Akbulut",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Sie kritisiert die ständige Wiederholung des Vorwurfs der mangelnden Integration und fordert, dass Menschen mit Migrationsgeschichte als selbstverständlich zugehörig anerkannt werden. Sie betont die essenzielle Rolle von Menschen mit Migrationsgeschichte für Gesellschaft und Wirtschaft und kritisiert Kürzungen bei Integrationsprojekten.",
+      "source_title": "Gökay Akbulut - Mitglied des deutschen Bundestags",
+      "url": "https://goekay-akbulut.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Rasha Nasr",
+      "party": "SPD",
+      "found": true,
+      "statement": "Sie betont, dass Integration durch staatliche Unterstützung wie Sprachkurse und Anerkennung von Abschlüssen ermöglicht werden müsse. Sie kritisiert Diskriminierung und soziale Ungleichheit und hebt hervor, dass die Würde eines Menschen nicht von wirtschaftlicher Nützlichkeit abhängt.",
+      "source_title": "Rasha Nasr: „Wir sind doch schon längst ein Einwanderungsland.“ - vorwärts.de",
+      "url": "https://vorwaerts.de/inland/rasha-nasr-wir-sind-doch-schon-langst-ein-einwanderungsland",
+      "platform": "Website"
+    }
+  ]
+}

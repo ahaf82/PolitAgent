@@ -1,0 +1,59 @@
+{
+  "synthesis": "Die externen Äußerungen der identifizierten Bundestagsabgeordneten zum Gesetzentwurf zur Änderung des Luftverkehrsgesetzes spiegeln die unterschiedlichen Fraktionspositionen wider. Während Abgeordnete der CDU/CSU und SPD die Novelle als ausgewogenen Kompromiss für Lärmschutz und Luftrettung loben, sehen Vertreter von Bündnis 90/Die Grünen und Die Linke den Gesetzesentwurf als unzureichend für den Schutz von Anwohnern und fordern stärkere Maßnahmen zur Lärmreduzierung. Die AfD kritisiert den Gesetzentwurf als bürokratisch und potenziell schädlich für die Wettbewerbsfähigkeit des Luftverkehrsstandorts Deutschland, begrüßt aber die Klarstellungen für die Luftrettung. Einzelne Abgeordnete wie Christoph Ploß (CDU/CSU) haben sich bereits vor der Debatte und auch extern stark für eine Senkung der Luftverkehrssteuer zur Stärkung des Standorts eingesetzt.",
+  "sources": [
+    {
+      "name": "Dr. Christoph Ploß",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Christoph Ploß hat sich extern wiederholt für eine Senkung der Luftverkehrssteuer eingesetzt, um die Wettbewerbsfähigkeit des Luftverkehrsstandorts Deutschland zu stärken und Airlines zu ermutigen, sich für Deutschland zu entscheiden. Er kritisiert die bisherige Steuerpolitik als Fehler der \"Ampelkoalition\".",
+      "source_title": "Ploß zur Luftverkehrssteuer: „Wir korrigieren einen schweren Fehler der Ampelkoalition“ - WELT",
+      "url": "https://www.welt.de/wirtschaft/video6a0eb842f0f7eb608db78e48/ploss-zur-luftverkehrssteuer-wir-korrigieren-einen-schweren-fehler-der-ampelkoalition.html",
+      "platform": "Website"
+    },
+    {
+      "name": "Otto Strauß",
+      "party": "AfD",
+      "found": true,
+      "statement": "Otto Strauß betrachtet die Gesetzesänderung als \"große Enttäuschung\" und kritisiert sie als Quelle zusätzlicher Bürokratie und verschärfter Anforderungen für Fluggesellschaften, die den Standort schwächen würden. Er begrüßt jedoch die Regelungen für die zivile Luftrettung und den Katastrophenschutz.",
+      "source_title": "Eine große Enttäuschung, die Änderungen zum Luftverkehrsgesetz | Otto Strauß, MdB",
+      "url": "https://www.otto-strauss.de/reden/eine-grosse-enttaeuschung-die-aenderungen-zum-luftverkehrsgesetz/",
+      "platform": "Website"
+    },
+    {
+      "name": "Anja Troff-Schaffarzik",
+      "party": "SPD",
+      "found": true,
+      "statement": "Anja Troff-Schaffarzyk bezeichnet die Neufassung als \"gelungenen Kompromiss\" zwischen den Interessen der Luftfahrt und der Flughafenanrainer. Sie betont, dass die Neufassung des Fluglärmschutzes notwendig war, um technische Standards und Bedürfnisse anzupassen, und hebt die Stärkung der lokalen Fluglärmkommissionen sowie die Anreize für leisere Flugzeuge hervor.",
+      "source_title": "Troff-Schaffarzyk verteidigt Luftverkehrsnovelle als Kompromiss zwischen Luftfahrt und Anwohnern | LOBBYALARM",
+      "url": "https://www.lobbyalarm.de/presse/2229",
+      "platform": "Website"
+    },
+    {
+      "name": "Tarek Al-Wazir",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Tarek Al-Wazir kritisiert, dass der Gesetzentwurf kaum Fortschritte für den Schutz von Anwohnern biete und bemängelt das Fehlen von konkreten Maßnahmen zur Lärmreduzierung und zur Förderung leiserer Flugzeuge. Er wirft der Koalition vor, die Menschen in Flughafennähe zu vernachlässigen.",
+      "source_title": "Novelle des Luftverkehrsgesetzes : Grüne werfen Regierung Untätigkeit vor",
+      "url": "https://background.tagesspiegel.de/verkehr-und-smart-mobility/briefing/gruene-werfen-regierung-untaetigkeit-vor",
+      "platform": "Website"
+    },
+    {
+      "name": "Lorenz Gösta Beutin",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Günther Baumgärtner",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

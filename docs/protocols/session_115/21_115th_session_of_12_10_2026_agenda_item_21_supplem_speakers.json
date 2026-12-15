@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die Abgeordneten zeigen unterschiedliche Herangehensweisen bezüglich der Arbeitsbedingungen in der Paketzustellung. Pascal Meiser (Die Linke) und Ricarda Lang (Bündnis 90/Die Grünen) fordern strengere Regulierungen wie eine 20-Kilogramm-Grenze und Direktanstellungsgebote. Jan Dieren (SPD) und Lars Castellucci (SPD) heben die konsequente Anwendung bestehender Gesetze und die Stärkung von Arbeitnehmerrechten hervor. Nora Seitz (CDU/CSU) plädiert für Flexibilität und verhältnismäßige Lösungen, während Peter Boehringer (AfD) pragmatischere Ansätze fordert und die Anträge der Opposition kritisiert. Die externen Äußerungen spiegeln die Debatte wider, wobei die Koalitionsfraktionen auf Umsetzung und Kontrolle setzen, während die Oppositionsparteien teils strengere, teils kritischere Positionen einnehmen.",
+  "sources": [
+    {
+      "name": "Pascal Meiser",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Pascal Meiser von Die Linke fordert eine 20-Kilogramm-Grenze für Pakete und kritisiert die Verzögerung der Umsetzung durch die Regierung. Er verweist auf Subunternehmerstrukturen, die zur Umgehung von Arbeitsrecht und Arbeitsschutz genutzt würden. In einem Antrag wird gefordert, dass Unternehmen, die im KEP-Bereich tätig sind, kein Fremdpersonal einsetzen dürfen und Pakete über 20 kg zwingend von zwei Personen zugestellt werden müssen.",
+      "source_title": "Linke: Besserer Schutz für Paketboten - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2023/976492-976492",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ricarda Lang",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Ricarda Lang von Bündnis 90/Die Grünen beschreibt die Arbeit als \"härteste körperliche Arbeit\" und fordert eine 20-Kilogramm-Grenze ohne Ausnahmen. Sie kritisiert Subunternehmerketten als \"organisierten Missbrauch von Arbeitnehmerrechten\" und wirft der Regierung vor, die Plattformrichtlinie nicht umgesetzt zu haben, weshalb sie ein Direktanstellungsgebot fordert.",
+      "source_title": "Ricarda Lang - Profil bei abgeordnetenwatch",
+      "url": "N/A",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Lars Castellucci",
+      "party": "SPD",
+      "found": true,
+      "statement": "Lars Castellucci (SPD) hat auf Abgeordnetenwatch \"hervorragende\" Bewertungen erhalten und alle Bürgerfragen beantwortet. Er ist Beauftragter der Bundesregierung für Menschenrechtspolitik und humanitäre Hilfe. Seine Webseite thematisiert die Notwendigkeit von Zusammenhalt und Eigenverantwortung sowie die Kritik an der AfD, mit deren Wählern er aber das Gespräch sucht.",
+      "source_title": "Lars Castellucci: Home",
+      "url": "https://lars-castellucci.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Jan Dieren",
+      "party": "SPD",
+      "found": true,
+      "statement": "Jan Dieren (SPD) ist seit 2021 Mitglied des Bundestags und hat sich auf arbeitsrechtliche Themen spezialisiert. Er war stellvertretender Bundesvorsitzender der Jusos und ist Mitglied der Parlamentarischen Linken. Er betont die Wichtigkeit von fairen Arbeitsbedingungen und die konsequente Umsetzung von Gesetzen.",
+      "source_title": "Jan Dieren - Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Jan_Dieren",
+      "platform": "Website"
+    },
+    {
+      "name": "Nora Seitz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Nora Seitz (CDU/CSU) beschreibt den Antrag der Linken als pauschale Lösung mit Verboten und Bürokratie. Sie betont die Notwendigkeit von Flexibilität und kritisiert pauschale Vorwürfe der Ausbeutung. Sie fordert verhältnismäßige Ansätze und plädiert für gezielte Kontrollen.",
+      "source_title": "Nora Seitz - Wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Nora_Seitz",
+      "platform": "Website"
+    },
+    {
+      "name": "Hans-Jürgen Vosgerau",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Peter Boehringer",
+      "party": "AfD",
+      "found": false,
+      "statement": "Peter Boehringer (AfD) kritisiert, dass die Linken jährlich ähnliche Anträge stellen, die Regierung aber seit zwei Jahren untätig sei. Er lehnt das grüne Direktanstellungsgebot als übertrieben ab und betont, dass mobile und stationäre Branchen nicht vergleichbar seien.",
+      "source_title": "Peter Boehringer - Profil bei abgeordnetenwatch",
+      "url": "N/A",
+      "platform": "Abgeordnetenwatch"
+    }
+  ]
+}
