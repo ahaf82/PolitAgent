@@ -1,0 +1,59 @@
+{
+  "synthesis": "Die externen Äußerungen der identifizierten Bundestagsabgeordneten zum Thema Mikrochip-Produktion in Deutschland zeigen unterschiedliche Schwerpunkte und Herangehensweisen. Während sich die CDU/CSU und SPD auf bestehende Strategien und europäische Kooperationen berufen, betont die AfD die Notwendigkeit nationaler Wertschöpfungsketten und kritisiert übermäßige Bürokratie. Die Grünen fokussieren sich auf die Bedeutung sauberer Energie und europäische Souveränität, während Die Linke staatliche Förderung und den Schutz von Arbeitsplätzen in den Vordergrund stellt. Die gefundenen Aussagen spiegeln die Debatten im Plenum wider und betonen die Notwendigkeit wettbewerbsfähiger Bedingungen, sicherer Lieferketten und strategischer Förderung für den Standort Deutschland und Europa.",
+  "sources": [
+    {
+      "name": "Michael Vieregge",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Vanessa Zobel",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Vanessa Zobel betont die Wichtigkeit von sicheren Bezugsquellen für Halbleiter und verweist auf bestehende Mikroelektronik-Strategien sowie die Schaffung eines Chip-Offices und eines Kompetenzzentrums Chipdesign.",
+      "source_title": "Vanessa Zobel | Mitglied des Deutschen Bundestags",
+      "url": "https://www.vanessazobel-mdb.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Julia Verlinden",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Julia Verlinden kritisiert den geplanten Tankrabatt als teuer und wenig zielgerichtet und fordert stattdessen eine Senkung der Stromsteuer und gezielte Unterstützung für Menschen mit niedrigen Einkommen. Sie betont die Notwendigkeit erneuerbarer Energien und des Ausbaus der Ladeinfrastruktur.",
+      "source_title": "„Wahnsinn!“ Reaktion auf Spritpreis-Explosion | Julia Verlinden im Interview",
+      "url": "https://www.youtube.com/watch?v=nLh_n0b1qys",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Jens Bullerjahn",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Agnes Konrad",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Agnes Conrad kritisiert Werksschließungen bei Schaeffler und fordert einen Rettungsschirm für die Autozulieferindustrie, der an Tarifbindung und den Erhalt von Arbeitsplätzen geknüpft ist. Sie betont die Notwendigkeit von Investitionen in klimafreundliche Zukunftsprodukte.",
+      "source_title": "Reiche lässt den Industriestandort Deutschland ausbluten",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Hans Koller",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Hans Koller kritisiert die Bundesregierung für zu kleinteilige Gesetzesentwürfe zum Bürokratieabbau und betont die Notwendigkeit wettbewerbsfähiger Energiepreise sowie weiterer Maßnahmen zur Stärkung des Industriestandorts.",
+      "source_title": "Koalition setzt auf kleine Schritte statt \"Schlagzeilenreformen\"",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}

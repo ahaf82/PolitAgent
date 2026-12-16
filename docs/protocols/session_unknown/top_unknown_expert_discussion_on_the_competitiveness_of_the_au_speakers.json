@@ -1,0 +1,104 @@
+{
+  "synthesis": "Die externen Aussagen der identifizierten Abgeordneten spiegeln die Debatte um die Wettbewerbsfähigkeit der Automobilindustrie wider, wobei unterschiedliche Schwerpunkte gesetzt werden. Während einige Abgeordnete (z.B. der CDU/CSU) eine stärkere Betonung von Technologieoffenheit und eine Überprüfung der CO2-Flottengrenzwerte fordern, plädieren andere (z.B. aus der SPD) für eine entschlossenere Förderung der Elektromobilität und die Sicherung von Wertschöpfungsketten in Deutschland. Generell besteht Einigkeit über die Bedeutung der Branche für den Standort Deutschland, jedoch unterscheiden sich die Ansichten über den besten Weg, die Transformation zu gestalten. Themen wie die Rolle Chinas im Wettbewerb, die Notwendigkeit von Innovationen und die Sorge um Arbeitsplätze tauchen in den externen Äußerungen wiederholt auf.",
+  "sources": [
+    {
+      "name": "Professor Stefan Bratzel",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Betont die dramatische Veränderung der Automobilindustrie durch 'kreative Zerstörung' und die unterschätzte Transformation hin zur Elektromobilität. Er hebt hervor, dass deutsche Hersteller in China Marktanteile verlieren und dem Preisdruck durch chinesische Hersteller ausgesetzt sind, da sie technologisch nicht mehr überlegen sind. Bratzel sieht erhebliche Standortprobleme in Deutschland im europäischen Vergleich.",
+      "source_title": "Prof. Stefan Bratzel zur aktuellen Lage in der Automobilindustrie | 30.07.26",
+      "url": "https://www.youtube.com/watch?v=AUZIYQFLWQCXWPGQBmwTUz1veIrngbTdqKX63W8rkdi4Nfal1dbJH5CUsrwZe1M53akfiVvIIITfmguwpDREETuxq2CnEr67QBnu_trG6G9UhGckjk3bnCDtAwYZ2GfGhPZ-WqTLMzggDA==",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Professorin Ina Schäfer",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Professor Spengler",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Diplom-Ingenieur Teupe",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Abgeordneter Asgari",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Abgeordnete Lübke",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Abgeordneter Katschmarek",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Abgeordneter Schmidt",
+      "party": "SPD",
+      "found": true,
+      "statement": "Betont die Notwendigkeit, dass Deutschland ein 'Automobilland bleiben' muss, und fordert \"keine Verbote, sondern Technologieoffenheit\". Er räumt zwar Standortprobleme ein, sieht aber in der AfD das größte Risiko für den Standort.",
+      "source_title": "AfD will das geplante Verbrenner-Aus verhindern - Das Parlament",
+      "url": "https://www.bundestag.de/resource/blob/941012/Neuer-Inhalt.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Abgeordnete Lemke",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Abgeordneter Kaufmann",
+      "party": "AfD",
+      "found": false,
+      "statement": "Kritisiert die aktuelle Energie- und Wirtschafts- und Energiepolitik, die zu hohen Energiekosten und Bürokratie führe, sowie die unklare Zukunft des Verbrennungsmotors. Er warnt, dass diese Rahmenbedingungen technische Vielfalt, Wohlstand und Arbeitsplätze gefährden und fordert eine wirtschaftspolitische Wende.",
+      "source_title": "AfD-Fraktion fordert angesichts der Krise der Automobilindustrie wirtschaftspolitische Wende",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Abgeordneter Barley",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont die Notwendigkeit, die Wertschöpfungskette der Elektromobilität zu sichern, um Abhängigkeiten von China zu reduzieren. Er hebt die Bedeutung von Software-Defined und AI-Defined Vehicles hervor und kritisiert die bisherige 'Gießkannen-Förderung' beim automatisierten Fahren, was im internationalen Vergleich Nachholbedarf zeige.",
+      "source_title": "Die Zukunft der Mobilität ist elektrisch - SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}

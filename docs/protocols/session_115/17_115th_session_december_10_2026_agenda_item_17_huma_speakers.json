@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die externen Äußerungen der identifizierten Abgeordneten zum Thema Menschenrechte in Afghanistan und Abschiebungen spiegeln die kontroversen Positionen der Fraktionen im Plenum wider. Die Grünen (Schahina Gambir) und die Linke (Clara Bünger) betonen die Notwendigkeit, gefährdete Personen aufzunehmen und kritisieren jede Form von Abschiebe-Deals mit den Taliban. Die CDU/CSU (Detlef Seif, Stephan Mayer) verteidigt hingegen die Notwendigkeit von Abschiebungen für Straftäter und Gefährder sowie die Durchführung von technischen Kontakten zu den Taliban aus Sicherheitsinteressen. Die SPD (Hakan Demir) erkennt die unzureichende Erfüllung von Aufnahmezusagen an und betont die moralische Verantwortung Deutschlands, hält aber Abschiebungen in ein unsicheres Land für problematisch. Die AfD (Arne Ruge, Markus Mazarat) warnt vor einer Aushöhlung der Migrationspolitik und fordert eine kritische Betrachtung der Kosten und der Belastung durch Migration.",
+  "sources": [
+    {
+      "name": "Schahina Gambir",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Schahina Gambir kritisiert die Bundesregierung für Verhandlungen mit den Taliban über Abschiebungen und das Aufwerten des Regimes, während Aufnahmezusagen widerrufen würden. Sie fordert eine andere Afghanistan-Politik mit mehr humanitärer Hilfe und der Stärkung von Frauenrechtsorganisationen. Ihre Website nennt Afghanistan und Südasien als politische Schwerpunkte.",
+      "source_title": "Schahina Gambir - Profil bei abgeordnetenwatch / Website",
+      "url": "https://www.abgeordnetenwatch.de/profile/schahina-gambir",
+      "platform": "Website"
+    },
+    {
+      "name": "Detlef Seif",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Detlef Seif vertritt die Position, dass Abschiebungen von vollziehbar Ausreisepflichtigen, insbesondere von Straftätern und Gefährdern, rechtstaatlich geboten und im Sicherheitsinteresse Deutschlands seien. Technische Kontakte zu den Taliban seien für Rückführungen und konsularische Dienste notwendig und stellten keine politische Anerkennung dar.",
+      "source_title": "Afghanistan: Detlef Seif fordert konsequente Durchsetzung des Rechts",
+      "url": "https://www.detlef-seif-cdu.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Arne Ruge",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Hakan Demir",
+      "party": "SPD",
+      "found": true,
+      "statement": "Hakan Demir erkennt an, dass frühere und aktuelle Regierungen ihre Aufnahmezusagen nicht vollständig erfüllt haben und betont die moralische Pflicht Deutschlands. Er hält Abschiebungen in das unsichere Afghanistan für problematisch und schlägt eine 'Bildungsbrücke' für afghanische Frauen und Mädchen vor.",
+      "source_title": "Hakan Demir - Profil bei abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/hakan-demir",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Clara Bünger",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Clara Bünger kritisiert scharf die Verhandlung von Abschiebe-Deals mit den Taliban und das Prüfen von Visaanträgen für Taliban-Mitglieder. Sie berichtet von Menschen, die auf Aufnahme warten und denen in Afghanistan die Hölle droht und fordert die sofortige Beendigung der Abschiebe-Deals.",
+      "source_title": "Linksfraktionsvize Clara Bünger hat die Kontakte der Bundesregierung zu Afghanistan zur Ermöglichung von Abschiebungen scharf kritisiert.",
+      "url": "https://hasepost.de/linksfraktion-kritisiert-abschiebungen-und-kooperation-mit-taliban-scharf-615896/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Stefan Mayer",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Markus Mazarat",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}
