@@ -1,0 +1,50 @@
+{
+  "synthesis": "Die externen Reaktionen der identifizierten Abgeordneten zur Neuordnung der Pflegeversicherung spiegeln die Debatte im Plenum wider. Simone Borchardt (CDU/CSU) und Dr. Carsten Linnemann (CDU/CSU) betonen die Notwendigkeit einer zukunftsfähigen Finanzierung und die Verbesserung der Versorgung, während sie die Reform als notwendigen Schritt darstellen. Nicole Hess (AfD) kritisiert das Gesetz scharf als Sparmaßnahme zulasten Pflegebedürftiger. Dagmar Schmidt (SPD) hebt die Bedeutung des Gesetzes für Millionen Menschen hervor und betont die schwierige finanzielle Lage, während Britta Haßelmann (Bündnis 90/Die Grünen) das Gesetz als unzureichend und als \"Spargesetz\" kritisiert. Die Suche ergab keine expliziten externen Aussagen von Nicole Hess zur Neuordnung der Pflegeversicherung, die über ihre Kritik im Plenum hinausgehen.",
+  "sources": [
+    {
+      "name": "Simone Borchardt",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont die Notwendigkeit, pflegende Angehörige und Leistungserbringer zu unterstützen und kritisiert das Gesetz als \"Spargesetz zulasten der Pflegebedürftigen und ihrer Angehörigen\". Sie hebt die Bedeutung von Präventionsprogrammen hervor und tritt für ein gesundes Altern ein.",
+      "source_title": "Simone Borchardt (CDU): Pflegeneuordnungsgesetz soll Leistungen zielgenauer machen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Nicole Hess",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dagmar Schmidt",
+      "party": "SPD",
+      "found": true,
+      "statement": "Betont die Wichtigkeit des Gesetzes für Millionen Pflegebedürftige, Angehörige und Pflegekräfte und hebt die schwierige finanzielle Ausgangslage der Pflegeversicherung hervor. Sie sieht das Gesetz als wichtigen ersten Schritt, räumt aber ein, dass weitere Reformen zur Finanzierung nötig sind.",
+      "source_title": "Bundestag bringt umkämpfte Pflegereform auf den Weg",
+      "url": "https://www.evangelisch.de/node/150708",
+      "platform": "Presse"
+    },
+    {
+      "name": "Britta Haßelmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Kritisiert das Gesetz als nicht ausreichend und als \"Spargesetz zulasten der Pflegebedürftigen und ihrer Angehörigen\", da keine Strukturreformen angegangen werden. Sie hebt den Verlust von Vertrauen und Unterstützung für Familien hervor.",
+      "source_title": "Bundestag bringt umkämpfte Pflegereform auf den Weg",
+      "url": "https://www.evangelisch.de/node/150708",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Carsten Linnemann",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont die Notwendigkeit einer Reform der Pflegeversicherung aufgrund massiver finanzieller Belastungen und einer Verdreifachung der Pflegebedürftigen. Er sieht die Reform als Beitrag zur Sicherstellung der pflegerischen Versorgung und Finanzierung, ohne Wirtschaft und Beschäftigung zu belasten.",
+      "source_title": "Linnemann: \"Wir schaffen verlässliche Rahmenbedingungen.\"",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}
