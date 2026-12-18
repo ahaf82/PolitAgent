@@ -5133,6 +5133,19 @@
     "documents_path": "protocols/session_62/12_kernenergie_documents.json"
   },
   {
+    "id": "eBuMdZ-0h6o",
+    "title": "116th Session of 12/11/2026. Agenda Items 22, Additional Items 27 - 30: Reorganization of Long-Te...",
+    "session": 116,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Neuregelung der Pflegeversicherung",
+    "summary_path": "protocols/session_116/top_unknown_116th_session_of_12_11_2026_agenda_items_22_additi.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_116/top_unknown_116th_session_of_12_11_2026_agenda_items_22_additi_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=eBuMdZ-0h6o",
+    "processed_at": "2026-12-18T08:01:32.726930"
+  },
+  {
     "id": "ua4WJWScPK0",
     "title": "116. Sitzung, TOP 23: Klima­politik",
     "session": 116,
@@ -10197,6 +10210,71 @@
     "speakers_path": "protocols/session_unknown/top_unknown_expert_discussion_on_the_competitiveness_of_the_au_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=AU3EwS0VgD0",
     "processed_at": "2026-12-16T08:01:41.980170"
+  },
+  {
+    "id": "-LHBPJmDs7Q",
+    "title": "\"Volksabstimmung\" und \"Unfruchtbarkeit als Krankheit\"",
+    "session": 0,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Volksabstimmung und Unfruchtbarkeit als Krankheit",
+    "summary_path": "protocols/session_unknown/top_unknown_volksabstimmung_und_unfruchtbarkeit_als_krankheit.md",
+    "documents_path": "protocols/session_unknown/top_unknown_volksabstimmung_und_unfruchtbarkeit_als_krankheit_documents.json",
+    "speakers_path": "protocols/session_unknown/top_unknown_volksabstimmung_und_unfruchtbarkeit_als_krankheit_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=-LHBPJmDs7Q",
+    "processed_at": "2026-12-18T08:02:22.241800"
+  },
+  {
+    "id": "kbIo2cZ7jv0",
+    "title": "Hearing on Strengthening the Cooperative Legal Form",
+    "session": 0,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Stärkung der genossenschaftlichen Rechtsform",
+    "summary_path": "protocols/session_unknown/top_unknown_hearing_on_strengthening_the_cooperative_legal_for.md",
+    "documents_path": "protocols/session_unknown/top_unknown_hearing_on_strengthening_the_cooperative_legal_for_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=kbIo2cZ7jv0",
+    "processed_at": "2026-12-18T08:02:51.995513"
+  },
+  {
+    "id": "NuZtNbz17a8",
+    "title": "Get involved! Explanatory video - Household",
+    "session": 0,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Wie entsteht der Bundeshaushalt?",
+    "summary_path": "protocols/session_unknown/top_unknown_get_involved_explanatory_video_household.md",
+    "documents_path": "protocols/session_unknown/top_unknown_get_involved_explanatory_video_household_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=NuZtNbz17a8",
+    "processed_at": "2026-12-18T08:03:39.999333"
+  },
+  {
+    "id": "6lKuddBsU0s",
+    "title": "Expert Discussion on the \"Further Development of the Loneliness Strategy\"",
+    "session": 0,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Fachgespräch zur \"Weiterentwicklung der Einsamkeitsstrategie\"",
+    "summary_path": "protocols/session_unknown/top_unknown_expert_discussion_on_the_further_development_of_th.md",
+    "documents_path": "protocols/session_unknown/top_unknown_expert_discussion_on_the_further_development_of_th_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=6lKuddBsU0s",
+    "processed_at": "2026-12-18T08:04:08.384184"
+  },
+  {
+    "id": "cOa1vHbreVk",
+    "title": "Fachgespräch \"Globale Gesundheit\"",
+    "session": 0,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Fachgespräch \"Globale Gesundheit\"",
+    "summary_path": "protocols/session_unknown/top_unknown_fachgespraech_globale_gesundheit.md",
+    "documents_path": "protocols/session_unknown/top_unknown_fachgespraech_globale_gesundheit_documents.json",
+    "speakers_path": "protocols/session_unknown/top_unknown_fachgespraech_globale_gesundheit_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=cOa1vHbreVk",
+    "processed_at": "2026-12-18T08:04:57.951614"
   },
   {
     "id": "vHNXQug-Frc",

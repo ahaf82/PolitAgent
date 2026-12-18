@@ -1,0 +1,41 @@
+{
+  "synthesis": "Die Analyse der externen Stellungnahmen zu den Themen 'Volksabstimmung' und 'Unfruchtbarkeit als Krankheit' zeigt eine klare Haltung der AfD-Fraktion zur direkten Demokratie, die sie im Grundsatzprogramm verankert hat und durch eigene Gesetzesinitiativen vorantreiben möchte. Die SPD-Fraktion betont die Wichtigkeit der Einbindung von Impulsen aus der Bevölkerung und fragt nach Übertragbarkeit von Erfahrungen aus Bundesländern. Die CDU/CSU-Fraktion teilt zwar das Ziel, das Vertrauen in die Demokratie zu stärken, äußert jedoch Bedenken hinsichtlich der praktischen Umsetzbarkeit und möglicher Dominanz von Interessengruppen. Die Bundesregierung hingegen verweist auf das Grundgesetz und das Prinzip der repräsentativen Demokratie, wobei sie für direkte Demokratie eine Verfassungsänderung als notwendig erachtet, für Bürgerräte jedoch offen ist. Bezüglich der Unfruchtbarkeit als Krankheit betont die Regierung, dass die Heilung der Grunderkrankung übernommen wird, Kinderwunschbehandlungen aber als versicherungsfremde Leistung gelten und eine gesamtgesellschaftliche Aufgabe darstellen, wobei die aktuelle Gesetzeslage und die damit verbundenen Altersgrenzen sowie Versuchsbeschränkungen als fiskalische Entscheidung des Gesetzgebers begründet werden.",
+  "sources": [
+    {
+      "name": "Ralf-Uwe Beck",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Herr Beck stellte die Petition zur Einführung direkter Demokratie auf Bundesebene vor, analog zu Landesregelungen, um das Vertrauen in die Demokratie zu stärken und Bürgerbeteiligung zwischen Wahlen zu ermöglichen. Er schlug die Einführung eines fakultativen Referendums (Vetorecht) vor und verwies auf die Notwendigkeit eines \"Demokratieupdates\", um Bürgerzorn und Politikoligarchen-Abschottung entgegenzuwirken.",
+      "source_title": "Petition \"Volksabstimmung: Bürgerbeteiligung auch zwischen den Wahlen ermöglichen\"",
+      "url": "https://www.youtube.com/watch?v=-LHBPJmDs7Q&t=3m15s",
+      "platform": "Website"
+    },
+    {
+      "name": "Thorsten Hain",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Herr Hain teilte das Anliegen, das Vertrauen in die Demokratie zu stärken, stellte jedoch Fragen nach konkreten Belegen für die messbare Vertrauensstärkung durch Volksbegehren/Bürgerräte und nach Strategien zur Verhinderung der Dominanz gut organisierter Gruppen. Er fragte die Bundesregierung nach deren Bewertung der Forderungen im Hinblick auf das Grundgesetz und die repräsentative Demokratie.",
+      "source_title": "Fragen der Unionsfraktion",
+      "url": "https://www.youtube.com/watch?v=-LHBPJmDs7Q&t=10m31s",
+      "platform": "Website"
+    },
+    {
+      "name": "Thomas Schiller",
+      "party": "AfD",
+      "found": true,
+      "statement": "Herr Schiller betonte den Bedarf an mehr Bürgerbeteiligung und fragte den Petenten nach Gemeinsamkeiten und Unterschieden zu einem AfD-Gesetzentwurf zur Einführung direktdemokratischer Elemente. Er erkundigte sich bei der Bundesregierung, welche Grundgesetzartikel für ein Initiativ- oder Vetorecht geändert werden müssten.",
+      "source_title": "Fragen der AfD-Fraktion",
+      "url": "https://www.youtube.com/watch?v=-LHBPJmDs7Q&t=17m3s",
+      "platform": "Website"
+    },
+    {
+      "name": "Bundesregierung (BMI/BMG)",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Die Bundesregierung betonte, dass das parlamentarisch-demokratische System auf Repräsentation beruht und eine direkte Demokratie eine Verfassungsänderung erfordern würde. Bezüglich Unfruchtbarkeit wurde dargelegt, dass die Heilung der Grunderkrankung von der GKV übernommen wird, Kinderwunschbehandlungen aber gesamtgesellschaftliche Aufgabe sind und die aktuelle Gesetzgebung eine fiskalische Entscheidung darstellt.",
+      "source_title": "Antwort Bundesregierung",
+      "url": "https://www.youtube.com/watch?v=-LHBPJmDs7Q&t=14m40s",
+      "platform": "Website"
+    }
+  ]
+}

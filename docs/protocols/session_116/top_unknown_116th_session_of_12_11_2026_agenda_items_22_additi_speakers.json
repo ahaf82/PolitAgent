@@ -1,0 +1,140 @@
+{
+  "synthesis": "Die externe Kommunikation der identifizierten Abgeordneten zur Neuregelung der Pflegeversicherung spiegelt die im Plenum geäußerten Positionen wider. Die Union (CDU/CSU) betont die Notwendigkeit der Stabilisierung der Pflegekassen und einer zielgerichteten Mittelverwendung, wobei Abgeordnete wie Emmi Zeulner und Katrin Staffler auf die finanzielle Herausforderung und die Vermeidung von Umbrüchen verweisen. Die SPD (Dagmar Schmidt, Christos Pantazis, Claudia Moll) hebt die Beibehaltung von Leistungen wie dem Entlastungsbetrag und die Einführung der Pflegebegleitung hervor und betont die soziale Gerechtigkeit, wobei Christos Pantazis auf einen Ausgleich zwischen privater und gesetzlicher Versicherung drängt. Die AfD (Nicole Hess, Martin Sichert) kritisiert erwartete Leistungskürzungen und ungerechte Hürden. Die Grünen (Britta Haßelmann, Simone Fischer) bemängeln fehlende Strukturreformen und eine einseitige Lastenverteilung. Die Linke (Luigi Pantisano, Evelyn Schötz) bezeichnete das Gesetz als Schlag ins Gesicht für pflegende Angehörige und Fachkräfte.",
+  "sources": [
+    {
+      "name": "Simone Borchardt",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betonte die Bedeutung des Gesetzes für pflegende Angehörige und Pflegebedürftige, stellte Änderungen wie die vorgezogene Einführung der Pflegebegleitung dar und hob die Stärkung der Tagespflege hervor. Sie wirbt für eine zielgerichtetere Anwendung von Mitteln und betont, dass das Gesetz wichtige Weichen für eine finanzielle Tragfähigkeit und stärkere Prävention stelle.",
+      "source_title": "Pflegeneuordnungsgesetz soll Leistungen zielgenauer machen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Nicole Hess",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisiert, dass das Gesetz Pflegebedürftige schlechter stelle und es zu Verlusten bei Pflegegeld und Entlastungsbetrag kommen könne, bemängelt die Einschränkung der Verhinderungspflege und fordert eine Stärkung der häuslichen Pflege.",
+      "source_title": "Strengthen home care funding, don't cut it! Nicole Hess on the nursing reform!",
+      "url": "https://www.youtube.com/watch?v=N49P9g60-7M",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dagmar Schmidt",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betonte die Notwendigkeit der schnelleren Einführung der Pflegebegleitung zur Entlastung der Angehörigen und die Beibehaltung des Entlastungsbetrags für Pflegegrad 1. Sie hebt die Schaffung eines Budgets für akute pflegerische Notlagen hervor und betont die Bedeutung von Prävention.",
+      "source_title": "Sicherheit und Verlässlichkeit in der Pflege",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Britta Haßelmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Äußerte Bedenken hinsichtlich der Unsicherheit im Gesetzgebungsverfahren und kritisierte, dass keine grundlegenden Strukturreformen angepackt würden, was zu einer einseitigen Lastenverteilung führe.",
+      "source_title": "Grüne kritisieren Pflegereform: 'Vision und Kraft fehlen'",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Luigi Pantisano",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Kritisiert das Gesetz als Schlag ins Gesicht für pflegende Angehörige und Pflegefachkräfte und fordert eine Umstellung auf eine solidarische Pflegevollversicherung.",
+      "source_title": "Bundestagsdebatte zur Neuordnung der Pflegeversicherung | 11.12.26",
+      "url": "https://www.youtube.com/watch?v=k3IqS9gQy1w",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dr. Carsten Linnemann",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betonte die Bedeutung von Sicherheit und Würde in der Pflege und die Notwendigkeit, sozialpolitischen Bedarf mit finanziellen Rahmenbedingungen in Einklang zu bringen. Er hebt die Schließung der Finanzierungslücke hervor und kündigt eine Pflegestrukturkommission an.",
+      "source_title": "Linnemann: \"Wir schaffen verlässliche Rahmenbedingungen.\"",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Martin Sichert",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Claudia Moll",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Simone Fischer",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Kritisierte, dass die Kosten der Pflege nicht verschwinden, wenn sie von der Pflegeversicherung auf die Sozialhilfe verlagert werden, und forderte eine dauerhafte Begrenzung der pflegebedingten Eigenanteile.",
+      "source_title": "Simone Fischer: Pflegekosten verschwinden nicht durch Verlagerung",
+      "url": "https://www.kobinet-nachrichten.de/de/%20%E0%AE%AE%E0%AF%87%E0%AE%B1%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F-artikel/171891/simone-fischer-pflegekosten-verschwinden-nicht-durch-verlagerung",
+      "platform": "Presse"
+    },
+    {
+      "name": "Evelyn Schötz",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Albert Stegemann",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Kritisierte die 10-Jahres-Frist bei der Schenkung von Wohneigentum und forderte eine stärkere Beteiligung von Kindern an den Pflegekosten ihrer Eltern, auch durch Einbeziehung von Wohneigentum.",
+      "source_title": "Unionsfraktions-Vize - Pflegeversicherung: Stegemann kritisiert 10-Jahres-Frist bei Schenkung von Wohneigentum",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Tobias Ebenberger",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Christos Pantazis",
+      "party": "SPD",
+      "found": false,
+      "statement": "Fordert eine faire Finanzierung der Pflegereform und einen Ausgleich zwischen gesetzlicher und privater Pflegeversicherung und betont die Notwendigkeit eines gerechten Abschlusses.",
+      "source_title": "SPD-Gesundheitsexperte 'guter Dinge' im Pflegestreit",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Emmi Zeulner",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betont die Notwendigkeit, die Finanzierung der Pflegeversicherung zu stabilisieren, und plädiert für eine breitere Beitragszahlerbasis, indem auch Privatversicherte und Beamte stärker einbezogen werden.",
+      "source_title": "Zeulner will Privatversicherte in Pflegereform einbeziehen",
+      "url": "https://www.aerzteblatt.de/news/versorgungsstaerkungsgesetz-aenderungen-bei-der-aufkaufpflicht-von-arztsitzen-5b5c581e-942e-4039-b8fe-34a6332b953f",
+      "platform": "Presse"
+    },
+    {
+      "name": "Katrin Staffler",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Betont, dass alle Akteure ihren Beitrag leisten müssen, ohne pflegebedürftige Menschen zu überfordern, und spricht sich für eine Flexibilisierung der Leistungen und einen effizienteren Mitteleinsatz aus.",
+      "source_title": "Pflegebevollmächtigte: „Ein 'Weiter so' funktioniert nicht“",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}
