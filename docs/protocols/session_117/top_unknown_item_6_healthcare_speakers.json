@@ -1,0 +1,77 @@
+{
+  "synthesis": "Die externen Äußerungen der Abgeordneten zum Thema Gesundheitswesen spiegeln die unterschiedlichen politischen Lager wider. Abgeordnete der Linken wie Julia-Christina Stange betonen die Notwendigkeit einer solidarischen Gesundheitsversorgung und kritisieren die Kommerzialisierung, während die Grünen, vertreten durch Dr. Armin Grau, ebenfalls auf die Dringlichkeit von Reformen im ambulanten Sektor und eine Begrenzung von Investoren-MVZs hinweisen. Die SPD, repräsentiert durch Dr. Lina Seitzl, hebt die Bedeutung von Vertrauen zwischen Arzt und Patient hervor und fordert garantierte Facharzttermine. Auf der anderen Seite verteidigen die Unionsabgeordneten, wie Dr. Stephan Pilsinger und Dr. Thomas Pauls, das bestehende System und kritisieren pauschale Forderungen der Opposition. Die AfD, durch Tobias Ebenberger, positioniert sich gegen Regulierungen und für die freie Arztwahl.",
+  "sources": [
+    {
+      "name": "Julia-Christina Stange",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Als Fachkinderkrankenschwester und Sprecherin des Bündnisses Pflege.Auf.Stand betont sie die Notwendigkeit einer guten Gesundheitsversorgung für alle Bürger\\*innen und die faire Entlohnung des Personals im Gesundheitswesen. Sie kritisiert die Kommerzialisierung und fordert eine Abkehr vom reinen Profitdenken im Gesundheitssystem, um eine solidarische Bürger\\*innen-Versicherung zu schaffen.",
+      "source_title": "Website von Julia-Christina Stange / Wikipedia",
+      "url": "https://www.juliacstange.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Stephan Pilsinger",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Er stellt pauschale Lösungen wie kommunale MVZs in Frage und betont die Bedeutung von mehr Wettbewerb im Gesundheitswesen. Ein generelles Verbot von individuellen Gesundheitsleistungen (IGeL) lehnt er ab, weist aber auf die Problematik von Geschäften mit IGeL hin.",
+      "source_title": "Bundestag Ausschuss für Gesundheit",
+      "url": "https://www.bundestag.de/resource/blob/191218/energieausweis.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Tobias Ebenberger",
+      "party": "AfD",
+      "found": false,
+      "statement": "Er kritisiert die Anträge der Linken als realitätsfern und betont die Wichtigkeit der Entscheidungsfreiheit des Patienten sowie der freien Arztwahl.",
+      "source_title": "Abgeordnetenwatch Profil",
+      "url": "N/A",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Dr. Lina Seitzl",
+      "party": "SPD",
+      "found": false,
+      "statement": "Sie betont das sensible Vertrauensverhältnis zwischen Arzt und Patient und verweist auf den IGeL-Monitor, der die fragwürdige Nutzenbewertung vieler IGeL zeigt. Sie befürwortet die Einführung eines patientenzentrierten Primärversorgungssystems und fordert eine Garantie für Facharzttermine innerhalb von drei Wochen.",
+      "source_title": "Website von Dr. Lina Seitzl / Abgeordnetenwatch",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Armin Grau",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Er hebt die Dringlichkeit bei der ambulanten Versorgung hervor und kritisiert die zögerliche Handlungsweise der Regierung. Er befürwortet ein Primärversorgungssystem mit multidisziplinären Teams und fordert Maßnahmen gegen investorengeführte MVZ sowie klare gesetzliche Regelungen bei IGeL-Leistungen.",
+      "source_title": "Bundestag Biografie Dr. Armin Grau",
+      "url": "https://www.bundestag.de/webarchiv/abgeordnete/biografien19/S/523406-523406",
+      "platform": "Presse"
+    },
+    {
+      "name": "Anne Janssen",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Gürpinar",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Thomas Pauls",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Er verteidigt das deutsche Gesundheitssystem und kritisiert die Anträge der Linken als von Misstrauen gegenüber Ärzten und Patienten geprägt. Er lehnt die Anträge der Linken ab und betont das Vertrauen in Verantwortung und Zusammenarbeit.",
+      "source_title": "Website von Dr. Thomas Pauls / Bundestag",
+      "url": "https://www.thomas-pauls.de/",
+      "platform": "Website"
+    }
+  ]
+}

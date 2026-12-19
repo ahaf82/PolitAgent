@@ -1,0 +1,32 @@
+{
+  "synthesis": "Die externen Reaktionen der identifizierten Abgeordneten auf die Befragung der Bundesregierung zu Arbeitsmarkt und Landwirtschaft zeigen unterschiedliche Schwerpunkte. Während René Springer (AfD) auf die vermeintlichen Probleme der Einwanderung in Sozialsysteme pocht und dies mit Statistiken zu belegen versucht, fragt Sandra Carstensen (CDU/CSU) gezielt nach dem Fortschritt bei Gesetzesvorhaben zur Arbeitszeitflexibilisierung. Dr. Armin Grau (Bündnis 90/Die Grünen) thematisiert die Rentenreform und die Ausgestaltung der Kapitalrente, wobei er auch Kritik an der GAP und Tierschutzstandards übt. Die Positionen spiegeln die jeweiligen Fraktionspositionen wider, wobei die AfD Einwanderung als Belastung darstellt, die Union nach konkreten Gesetzgebungsfortschritten fragt und die Grünen auf die Ausgestaltung von Sozialleistungen und Agrarpolitik fokussieren.",
+  "sources": [
+    {
+      "name": "René Springer",
+      "party": "AfD",
+      "found": true,
+      "statement": "René Springer kritisiert vehement die Einwanderung in die Sozialsysteme und fordert deren Stopp. Er konfrontiert den zuständigen Minister mit Statistiken zum Bürgergeldbezug bestimmter Nationalitäten, um die Problematik zu untermauern. Springer bemängelt die mangelnde Anerkennung des Problems durch die Regierung.",
+      "source_title": "Befragung der Bundesregierung (BMAS und BMEL) - 117. Sitzung",
+      "url": "https://www.youtube.com/watch?v=uu2PSomoqF4&t=7m22s",
+      "platform": "Plenarprotokoll"
+    },
+    {
+      "name": "Sandra Carstensen",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Sandra Carstensen erkundigt sich nach dem Fortschritt des Gesetzentwurfs zur Arbeitszeitflexibilisierung und dem Zeitplan für dessen parlamentarische Behandlung. Sie fragt auch nach konkreten gesetzlichen Änderungsvorschlägen und Maßnahmen des Ministeriums zur Umsetzung dieses Vorhabens.",
+      "source_title": "Befragung der Bundesregierung (BMAS und BMEL) - 117. Sitzung",
+      "url": "https://www.youtube.com/watch?v=uu2PSomoqF4&t=11m41s",
+      "platform": "Plenarprotokoll"
+    },
+    {
+      "name": "Dr. Armin Grau",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Dr. Armin Grau thematisiert die Rentenreform und fragt nach der Umsetzungsfähigkeit der Koalition und dem Zeitplan für das Rentenpaket. Er äußert zudem Bedenken bezüglich der Kapitalrente, der GAP-Ausgestaltung und der geplanten Änderungen in der Tierschutz-Schlachtverordnung.",
+      "source_title": "Befragung der Bundesregierung (BMAS und BMEL) - 117. Sitzung",
+      "url": "https://www.youtube.com/watch?v=uu2PSomoqF4&t=14m40s",
+      "platform": "Plenarprotokoll"
+    }
+  ]
+}

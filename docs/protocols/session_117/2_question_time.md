@@ -1,0 +1,125 @@
+# Fragestunde
+
+## Sitzungs-Metadaten
+- **Sitzung:** 117. Sitzung
+- **Datum:** 2026-12-16
+- **Tagesordnungspunkt (TOP):** 2
+- **Originaltitel:** 117th Session on 12/16/2026. Agenda Item 2: Question Time
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=-EJFeDFB3jM)
+
+## Kurzzusammenfassung
+Die Fragestunde befasste sich primär mit aktuellen Entwicklungen und Herausforderungen in der Baubranche, im Wohnungsbau und im Klimaschutz. Mehrere Abgeordnete stellten Fragen zur Novelle des Baugesetzbuches, zur Förderung des sozialen Wohnungsbaus, zur Klimaanpassung von Städten und zu den Auswirkungen von Bauvorhaben auf die Umwelt. Ein weiterer Schwerpunkt lag auf der Bekämpfung von Wohnungslosigkeit, der Unterbringung von Wohnungslosen und der Schaffung von bezahlbarem Wohnraum. Auch die Thematik der Fachkräfteeinwanderung im Baugewerbe wurde angesprochen.
+
+## Kernaussagen und Positionen der Fraktionen
+- **Bündnis 90/Die Grünen**:
+  - Betont die Notwendigkeit von Maßnahmen zur Klimaanpassung in Städten und zur Reduzierung von Versiegelung.
+  - Fordert Vereinfachungen bei Umbauten von Biogasanlagen zur Flexibilisierung der Energieversorgung.
+  - Hinterfragt die Wirksamkeit der Klimaschutzmaßnahmen und fordert detailliertere Berechnungen über deren Einfluss auf die globale Durchschnittstemperatur.
+  - Setzt sich für eine Stärkung der Stadtbegrünung und Frischluftschneisen ein.
+  - Unterstützt die Liberalisierung des Industrie- und Nutzhanfanbaus für ökologische Baustoffe.
+  - Drängt auf konkrete Maßnahmen zur Überwindung der Wohnungslosigkeit bis 2030, insbesondere für Kinder und Frauen.
+  - Fordert Härtefallkriterien bei Zwangsräumungen und die Verankerung des Rechts auf Wohnen im Grundgesetz.
+  - Unterstützt die Förderung von Housing-First-Projekten.
+  - Fragt nach Plänen zur Unterstützung von Frauenhäusern, insbesondere in Sachsen-Anhalt.
+  - Bevorzugt gemeinwohlorientierte Bodenpolitik und die Schaffung eines Bodenfonds.
+  - Sieht die Notwendigkeit, die Kosten für Bodenwertsteigerungen stärker bei den Eigentümern zu belassen.
+- **AfD**:
+  - Kritisiert die aktuelle Situation in der Baubranche und sieht gegenteilige Entwicklungen zu den Darstellungen der Bundesregierung.
+  - Hinterfragt die Wirksamkeit des Sondervermögens für Infrastruktur und Klimaschutz.
+  - Bezweifelt die dargestellten positiven Trends im Wohnungsbau und verweist auf Umfragen aus der Branche.
+  - Stellt die wissenschaftliche Basis des Klimawandels und den Einfluss von CO2 in Frage.
+  - Fordert die Bekämpfung der Ursachen von Wohnraummangel, insbesondere die Begrenzung der Zuwanderung und die Abschiebung von Ausreisepflichtigen.
+  - Kritisiert die Maßnahmen der Bundesregierung als reine Symptombehandlung.
+  - Betont die städtische Erwärmung als komplexeres Problem als die durch CO2-Erhöhung.
+  - Stellt die Wirksamkeit von CO2-Maßnahmen zur globalen Abkühlung in Frage.
+- **SPD**:
+  - Fragt nach der Einschätzung von Praktikern zur BauGB-Novelle.
+  - Zeigt sich erfreut über die positive Resonanz der Baubranche auf die BauGB-Novelle und das Potenzial für schnellere Planungen.
+- **CDU/CSU**:
+  - (Nicht explizit im Transkript vertreten, aber durch Redebeiträge von Abgeordneten erkennbar, die sich auf die Maßnahmen der Bundesregierung beziehen.)
+- **Die Linke**:
+  - Fragt nach der Position der Bundesregierung zu verbindlichen Mindeststandards für die Unterbringung Wohnungsloser.
+  - Kritisiert, dass kommunale Empfehlungen finanziell nicht umsetzbar sind.
+  - Hinterfragt die Nichtratifizierung der Europäischen Sozialcharta Artikel 30 und 31.
+  - Fordert die Verankerung des Rechts auf Wohnen im Grundgesetz und die Legalisierung von Besetzungen, falls das Ziel der Beendigung der Wohnungslosigkeit bis 2030 nicht erreicht wird.
+- **FDP**:
+  - (Nicht explizit im Transkript vertreten.)
+- **BSW**:
+  - (Nicht explizit im Transkript vertreten.)
+- **Fraktionslos**:
+  - (Nicht explizit im Transkript vertreten.)
+
+## Chronologischer Debattenverlauf
+- **[00:00:00](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=0s)** - **Sitzungsbeginn / Einleitung**: Die Sitzung wird eröffnet und die mündlichen Fragen auf der Drucksache 21/9740 aufgerufen. Der Geschäftsbereich des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen wird aufgerufen und Parlamentarischer Staatssekretär Sören Bartol steht zur Beantwortung bereit.
+- **[00:17](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=17s)** - **Frage 1 (Dr. Zoe Mayer, Bündnis 90/Die Grünen)**: Frage zur Schaffung von Rechtssicherheit bei der Genehmigung von Umbauten auf landwirtschaftlichen Betrieben durch Änderungen im Baugesetzbuch.
+- **[00:43](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=43s)** - **Antwort Sören Bartol**: Der Bundesregierung seien keine Rechtsunsicherheiten bekannt; die Regelungen im Baugesetzbuch seien geklärt und enthielten Erleichterungen für die Erweiterung von Wohnungen im Außenbereich, die mit dem Außenbereichsschutz vereinbar seien.
+- **[01:29](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=29s)** - **Nachfrage Dr. Zoe Mayer**: Frage nach dem Vorgehen bei Stallbauten und -umbauten, wenn es keine gesetzlichen Anforderungen für bestimmte Tierarten gibt (z.B. Puten) und ob Druck auf das Landwirtschaftsministerium ausgeübt wird, klare Haltungsbedingungen zu definieren.
+- **[02:04](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=4s)** - **Antwort Sören Bartol**: Bei der Baugesetzbuchnovelle sei klargestellt worden, dass bei Stallumbauten die Anzahl der Tiere nicht erhöht werden dürfe. Verbesserungen in alten Ställen erforderten Umbauten, aber die Tieranzahl dürfe nicht steigen.
+- **[02:42](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=42s)** - **Nachfrage Dr. Zoe Mayer**: Frage zum mangelnden Brandschutz bei Ställen und nach bundeseinheitlichen Regelungen.
+- **[03:13](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=13s)** - **Antwort Sören Bartol**: Bauordnungsrecht liege in Länderkompetenz, aber die Verbesserung der Tierbedingungen liege allen am Herzen.
+- **[03:38](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=38s)** - **Nachfrage Julia Schneider (Bündnis 90/Die Grünen)**: Frage nach Maßnahmen der Bundesregierung zum Schutz von Städten und Gemeinden vor extremer Hitze angesichts von Versiegelung und Grünflächenverlust durch Beschleunigungsmaßnahmen im Bauwesen.
+- **[04:16](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=16s)** - **Antwort Sören Bartol**: Die Baugesetzbuchnovelle enthalte Maßnahmen zur besseren Klimaanpassung, adressiere Versiegelung, Wiederherstellungsverordnung und das Schwammstadtprinzip.
+- **[04:46](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=46s)** - **Nachfrage Karl Bär (Bündnis 90/Die Grünen)**: Frage zur Vereinfachung des Baurechts, Emissionsschutzes und der Störfallverordnung für Umbauten von Biogasanlagen zur Flexibilisierung der Stromproduktion.
+- **[05:29](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=29s)** - **Antwort Sören Bartol**: Biogasanlagen seien wichtig für CO2-Reduktion; im Baugesetzbuch-Upgrade seien Erleichterungen vorgesehen. Das Bauministerium sei nicht für alle Themen zuständig, aber im Austausch mit anderen Ministerien.
+- **[06:04](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=4s)** - **Aufruf Frage 2**: Frage 2 wird aufgerufen, der Abgeordnete ist nicht anwesend.
+- **[06:14](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=14s)** - **Aufruf Frage 3 (Stephan Brandner, AfD)**: Frage zur Bewertung der Situation in der Baubranche und ihrer Auswirkungen auf den Wohnungsmarkt.
+- **[06:29](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=29s)** - **Antwort Sören Bartol**: Bauinvestitionen seien seit 2021 rückläufig, für 2026 werde ein Minus erwartet, für 2027 eine Trendwende. Tiefbau entwickle sich besser als Hoch- und Wohnungsbau. Trendwende im Wohnungsbau sei entscheidend; Baugenehmigungen und Stimmungsindikatoren zeigten nach oben. Hohe Baukosten und Zinsen bremsten. Maßnahmen wie der "Bauturbo", BauGB-Novelle, Gebäudetyp E und Mittel für sozialen Wohnungsbau setzten hier an.
+- **[07:33](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=33s)** - **Nachfrage Stephan Brandner (AfD)**: Konfrontiert mit Umfragen der Fachgemeinschaft Bau Berlin und Brandenburg, die rückläufigen Auftragseingang, Stagnation im Umsatz und Personalabbau zeigen, und fragt nach der Diskrepanz zu den positiven Trends und der Wirkung des Sondervermögens von 500 Mrd. Euro.
+- **[08:33](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=33s)** - **Antwort Sören Bartol**: Die Lage sei nicht rosarot, sondern zeige Licht und Schatten. Das Sondervermögen diene der Infrastruktur und das wirtschaftliche Wachstum zeige dessen Relevanz. Bautätigkeit zeige, dass das Sondervermögen wirke.
+- **[09:17](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=17s)** - **Nachfrage Stephan Brandner (AfD)**: Behauptet, bei einer AfD-Regierung gäbe es 5-10% Wirtschaftswachstum ohne Sondervermögen und fragt erneut nach der rückläufigen Anzahl von Baugenehmigungen und Mitarbeitern.
+- **[09:47](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=47s)** - **Antwort Sören Bartol**: Wenn die AfD regiere, gäbe es keine Investitionen mehr, und die Menschen würden das Land verlassen.
+- **[10:05](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=5s)** - **Nachfrage Hendrik Bollmann (SPD)**: Fragt nach der Einschätzung von Praktikern zur BauGB-Novelle im Hinblick auf Bauen und Wohnungsbau.
+- **[10:52](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=52s)** - **Antwort Sören Bartol**: Die BauGB-Novelle sei eine der größten Reformen seit Jahrzehnten; Verbände sähen sie positiv, versprächen sich schnellere Planungen. Kommunen sähen mehr Instrumente. Dies führe zu mehr bezahlbarem Wohnraum und kurble die Baukonjunktur an.
+- **[11:31](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=31s)** - **Nachfrage Dr. Rainer Kraft (AfD)**: Fragt nach dem Zeitplan für den Gesetzentwurf gegen Enteignungen und Vergesellschaftungen, der als Antwort auf die Pläne Berlins, einen Wohnungskonzern zu enteignen, genannt wurde.
+- **[12:14](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=14s)** - **Antwort Sören Bartol**: Die Eckpunkte für ein Investitionsschutzgesetz seien im Kabinett beschlossen worden; daraus entstehe ein Gesetz, das das Parlament erreichen werde.
+- **[12:35](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=35s)** - **Nachfrage Filiz Polat (Bündnis 90/Die Grünen)**: Frage zur zurückgehenden Zahl von EU-Bürgern und deren Auswirkungen auf das Baugewerbe sowie zur Einbindung des Bauministeriums im Austausch mit dem Bundesinnenministerium zur Fachkräfteeinwanderung.
+- **[13:42](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=42s)** - **Antwort Sören Bartol**: Es sei wichtig, ein weltoffenes Land zu bleiben und den Europäischen Wirtschaftsraum zu stärken. Die Bauindustrie sei auf Fachkräfte angewiesen, und man arbeite mit dem Bundesinnenministerium zusammen, um diese zu bekommen.
+- **[14:11](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=11s)** - **Aufruf Frage 4**: Frage 4 wurde zurückgezogen.
+- **[14:17](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=17s)** - **Aufruf Frage 5**: Frage 5 wird aufgerufen, der Abgeordnete Herr Schröder (AfD) ist nicht anwesend. Die Frage wird gestrichen.
+- **[14:25](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=25s)** - **Aufruf Frage 6 (Dr. Ingo Hahn, AfD)**: Frage zur Höhe und den Auswirkungen der Treibhausgasminderung durch das Bundesförderprogramm "Klimafreundlicher Neubau".
+- **[14:40](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=40s)** - **Antwort Sören Bartol**: Das Förderprogramm reduziere Treibhausgasemissionen. Für 2023 wurde eine Minderung von 57.000 Tonnen CO2 ermittelt, für 2024 von 49.000 Tonnen. Prognosen für 2025 und 2026 liegen vor. Ein quantifizierbarer Einfluss auf die globale Durchschnittstemperatur werde nicht bestimmt, aber die Emissionsminderung trage zur Begrenzung des Temperaturanstiegs bei.
+- **[15:53](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=53s)** - **Nachfrage Dr. Ingo Hahn (AfD)**: Hinterfragt, warum der Effekt der eingesparten CO2-Tonnen auf das Klima nicht ausgerechnet wird und bezweifelt die negative Auswirkung von CO2 auf das Klima.
+- **[16:56](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=56s)** - **Antwort Sören Bartol**: Die AfD stehe mit ihrer wissenschaftlichen Expertise alleine da. Es sei schade, dass die AfD den Klimawandel und den Einfluss von CO2 leugne. Weltweite Verpflichtungen beinhalten die CO2-Reduktion. Ziele bis 2030 sind im Gebäudebereich 67 Mio. Tonnen CO2. Förderprogramme seien ein Element zur Zielerreichung.
+- **[17:52](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=52s)** - **Nachfrage Dr. Ingo Hahn (AfD)**: Erfragt erneut, warum der Effekt auf die Temperatur nicht ausgerechnet wird und wie sichergestellt wird, dass durch das Programm mehr CO2 eingespart wird als bei Bauen unabhängig vom Programm.
+- **[18:37](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=37s)** - **Antwort Sören Bartol**: Man beziehe sich auf Abrufzahlen der Förderprogramme, aus denen Wohneinheiten und CO2-Einsparungen abgeleitet werden können. Eine Umrechnung auf die globale Durchschnittstemperatur sei nicht möglich, aber viele Einsparungen hätten einen Effekt.
+- **[19:21](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=21s)** - **Nachfrage Sylvia Rietenberg (Bündnis 90/Die Grünen)**: Frage nach Plänen der Bundesregierung zur Stadtbegrünung und Frischluftschneisen als Vorbereitung auf mögliche Hitzesommer.
+- **[20:07](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=7s)** - **Antwort Sören Bartol**: Es gibt Förderprogramme des Bundesumweltministeriums, u.a. zur Anpassung urbaner Räume an den Klimawandel. Der Bundesumweltminister habe Vorschläge gemacht; die Bundesregierung sei in Gesprächen.
+- **[20:43](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=43s)** - **Nachfrage Karl Bär (Bündnis 90/Die Grünen)**: Frage nach Unterstützung des Bundesbauministeriums für die Liberalisierung von Industrie- und Nutzhanfanbau als Baustoff.
+- **[21:26](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=26s)** - **Antwort Sören Bartol**: Hanf sei ein wichtiger Baustoff, ebenso Paludi, Lehm und Holz. Konventionelle Baustoffe müssten CO2-ärmer werden. Ein neues Forschungszentrum für zukunftsfähiges Bauen sei gegründet worden.
+- **[22:02](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=2s)** - **Nachfrage Dr. Rainer Kraft (AfD)**: Bezieht sich auf die Erwärmung in Städten und fragt, ob eine Abkühlung der urbanen Zentren durch CO2-Maßnahmen nicht in Aussicht stehe.
+- **[22:45](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=45s)** - **Antwort Sören Bartol**: Der CO2-Ausstoß habe einen erwiesenen Effekt auf die Erwärmung der Welt. Verdichtete urbane Räume heizen sich durch Versiegelung stärker auf. Man müsse zweigleisig fahren: CO2-Ausstoß begrenzen und Städte mit mehr Wasser und Grün ausstatten.
+- **[23:25](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=25s)** - **Aufruf Frage 7 (Sahra Mirow, Die Linke)**: Frage zur Position der Bundesregierung zu verbindlichen Mindeststandards für die Unterbringung wohnungsloser Menschen.
+- **[23:43](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=43s)** - **Antwort Sören Bartol**: Der Bund vernetzt Stakeholder, baut Wissen auf und teilt es, hat aber keine Regelungskompetenz für die Unterbringung Wohnungsloser und kann keine bundeseinheitlichen Mindeststandards vorschreiben. Die Zuständigkeit liege bei den Bundesländern, der Bund setze den rechtlichen Rahmen und stelle Finanzhilfen.
+- **[24:29](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=29s)** - **Nachfrage Sahra Mirow (Die Linke)**: Fragt nach der Haltung zur Nichtratifizierung der Europäischen Sozialcharta Artikel 30 und 31 und ob Handlungsbedarf zur Verbindlichmachung des Zugangs zu bezahlbarem Wohnraum bestehe.
+- **[25:10](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=10s)** - **Antwort Sören Bartol**: Der Bund sei nicht tatenlos; die hohe Relevanz des Themas sei wichtig, auch wenn keine Zuständigkeit bestehe. Es gebe eine Wissensplattform, Forschungsaufträge zur Entwicklung von Standards, mehr Geld für Initiativen gegen Wohnungslosigkeit und ein Modellprojekt sei konzipiert.
+- **[26:10](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=10s)** - **Nachfrage Sahra Mirow (Die Linke)**: Fragt, ob die Notwendigkeit gesehen werde, das Recht auf Wohnen im Grundgesetz zu verankern, im Kontext eines Zwangsräumungsfalls.
+- **[26:28](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=28s)** - **Antwort Sören Bartol**: Es sei nicht Aufgabe der Bundesregierung, Gerichtsurteile zu bewerten. Es gebe eine Veränderung bei der Schonfristzahlung im Mietrechtspaket und Präzisierungen bei Eigenbedarfskündigungen.
+- **[26:43](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=43s)** - **Nachfrage Julia Schneider (Bündnis 90/Die Grünen)**: Fragt nach der Anzahl der über die soziale Wohnraumförderung geförderten Housing-First-Projekte.
+- **[27:17](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=17s)** - **Antwort Sören Bartol**: Kann die genaue Zahl nicht nennen. Wichtig sei, dass über den sozialen Wohnungsbau Wohnungen für diese Zielgruppen bereitgestellt werden können.
+- **[27:53](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=53s)** - **Nachfrage Dr. Ingo Hahn (AfD)**: Fragt nach den Ursachen für zu wenige Wohnungen und hohe Mietpreise und fordert die Abschiebung von illegalen und ausreisepflichtigen Personen, um Sozialwohnungen für Einheimische freizugeben.
+- **[28:36](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=36s)** - **Antwort Sören Bartol**: Der Mangel an bezahlbarem Wohnraum habe vielfältige Ursachen. Ziel sei es, für alle Menschen bezahlbaren Wohnraum zur Verfügung zu stellen. Die Mittel für sozialen Wohnungsbau seien massiv erhöht worden, was zu mehr Sozialwohnungen führen werde.
+- **[29:28](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=28s)** - **Nachfrage Mayra Vriesema (Bündnis 90/Die Grünen)**: Fragt nach der Haltung der Bundesregierung zur Aufstellung von Härtefallkriterien bei Zwangsräumungen.
+- **[30:15](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=15s)** - **Antwort Sören Bartol**: Kommentiert ungern konkrete Fälle. Erleichterungen bei Schonfristzahlungen und Präzisierungen bei Eigenbedarfskündigungen seien geplant.
+- **[30:56](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=56s)** - **Aufruf Frage 8 (Sahra Mirow, Die Linke)**: Frage zur Erreichbarkeit des Ziels des Nationalen Aktionsplans gegen Wohnungslosigkeit bis 2030.
+- **[31:12](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=12s)** - **Antwort Sören Bartol**: Es gebe einen leichten Rückgang der Zahl der untergebrachten Wohnungslosen. Weitere Anstrengungen aller föderalen Ebenen seien notwendig, insbesondere der Zugang zu bezahlbarem Wohnraum und die Verzahnung präventiver Instrumente. Der Nationale Aktionsplan bekräftige das Ziel der Überwindung der Wohnungslosigkeit bis 2030. Die Bundesfinanzhilfen für sozialen Wohnungsbau seien aufgewachsen, und es gebe Mittel für neue Förderinitiativen.
+- **[32:29](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=29s)** - **Nachfrage Sahra Mirow (Die Linke)**: Hinterfragt die Wirksamkeit von Modellprojekten zur Erreichung des Ziels bis 2030 und fragt, welche Maßnahmen des Nationalen Aktionsplans unter Finanzierungsvorbehalt stehen.
+- **[33:10](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=10s)** - **Antwort Sören Bartol**: Der Haushaltsgesetzgeber entscheidet über den Bundeshaushalt. Es gebe 5 Millionen Euro für Modellprojekte und mehr Geld für Initiativen wie die BAG W. Es werde an Vernetzung, Standards und besseren Unterkünften gearbeitet.
+- **[34:20](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=20s)** - **Nachfrage Sahra Mirow (Die Linke)**: Fragt nach Konsequenzen aus der hohen Zahl Wohnungsloser, insbesondere Minderjähriger, und konkreten Maßnahmen zur Beendigung der Wohnungslosigkeit bis 2030.
+- **[35:08](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=8s)** - **Antwort Sören Bartol**: Teilt die Leidenschaft und betont die gesamtgesellschaftliche Aufgabe. Fordert Zusammenarbeit bei der Umsetzung des Nationalen Aktionsplans und bei Fragen des Sozialstaats, um junge Menschen vor Wohnungslosigkeit zu schützen.
+- **[35:57](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=57s)** - **Nachfrage Mayra Vriesema (Bündnis 90/Die Grünen)**: Schlägt eine Kampagne zur Thematisierung von verdeckter Wohnungslosigkeit vor, insbesondere bei Frauen und Kindern, und fragt nach der Zustimmung der Bundesregierung.
+- **[36:45](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=45s)** - **Antwort Sören Bartol**: Teilt die Sorge über verdeckte Wohnungslosigkeit, betont aber die Wichtigkeit der Zahlen aus dem Wohnungslosenbericht und die Notwendigkeit, sich primär um Menschen auf der Straße zu kümmern und mehr bezahlbaren Wohnraum zu schaffen.
+- **[37:35](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=35s)** - **Nachfrage Julia Schneider (Bündnis 90/Die Grünen)**: Fragt nach Notfallplänen der Bundesregierung für Frauen und Kinder in Frauenhäusern in Sachsen-Anhalt, falls die Förderung dort wegfalle.
+- **[38:15](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=15s)** - **Antwort Sören Bartol**: Ist froh über einen Antrag im Landtag von Sachsen-Anhalt zum Schutz kultureller Initiativen. Geht davon aus, dass ein starkes Landesparlament den Schutz von Frauen vor Gewalt gewährleistet. Das Familienministerium werde sich die Situation ansehen. Es gebe einen Förderaufruf zur Sanierung von Frauenhäusern.
+- **[39:04](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=4s)** - **Nachfrage Violetta Bock (Die Linke)**: Fragt, ob die Bundesregierung sich für die Legalisierung von Besetzungen einsetzen werde, falls die Wohnungslosigkeit bis 2030 nicht beendet sei.
+- **[39:47](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=47s)** - **Antwort Sören Bartol**: Die Bundesregierung tue, was in ihren Möglichkeiten liege, habe einen Nationalen Aktionsplan aufgesetzt, Ministerien und Ebenen vernetzt, Jahreskonferenzen durchgeführt, mit der Szene und Betroffenen zusammengearbeitet, wissenschaftliche Untersuchungen in Auftrag gegeben und die Mittel für sozialen Wohnungsbau auf Rekordhöhe gebracht.
+- **[40:35](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=35s)** - **Aufruf Frage 9 (Sylvia Rietenberg, Bündnis 90/Die Grünen)**: Frage nach möglicher Unterstützung der Kommunen bei einer gemeinwohlorientierten Bodenpolitik angesichts hoher Bodenpreise.
+- **[40:50](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=50s)** - **Antwort Sören Bartol**: Das Baugesetzbuch-Upgrade stärke die Position der Kommunen im Bodenrecht (Vorkaufsrechte, innerstädtische Entwicklung, Erwerbsrecht). Mit dem neuen sozialen Flächenbeitrag können Gemeinden Flächen für sozialen Wohnungsbau erhalten. Das Bauministerium habe den Mustervertrag Erbbaurecht veröffentlicht. Bodenpolitik sei ein wichtiges Thema zur Schaffung von bezahlbarem Wohnraum.
+- **[41:53](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=53s)** - **Nachfrage Sylvia Rietenberg (Bündnis 90/Die Grünen)**: Fragt nach der konkreten Haltung der Bundesregierung zur Schaffung eines Bodenfonds.
+- **[42:15](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=15s)** - **Antwort Sören Bartol**: Die Finanzverfassung setze der direkten Finanzbeziehung zwischen Bund und Kommunen Grenzen. Es werde weiter in der Koalition diskutiert. Eine Wohnungsbaugesellschaft des Bundes sei geplant. Man versuche, einen Mix an Möglichkeiten für bezahlbaren Wohnraum vorzuhalten.
+- **[43:03](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=3s)** - **Nachfrage Sylvia Rietenberg (Bündnis 90/Die Grünen)**: Fragt nach konkreten Plänen der Bundesregierung für die Kommunen bei der Flächenbevorratung.
+- **[43:12](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=12s)** - **Antwort Sören Bartol**: Stand jetzt gebe es keine konkreten Pläne, aber Diskussionen innerhalb der Koalition und Bundesregierung.
+- **[43:21](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=21s)** - **Nachfrage Dr. Ingo Hahn (AfD)**: Fragt erneut nach den Ursachen von Wohnraummangel und Mietpreisanstieg, der "ungezügelten Masseneinwanderung" und fordert Abschiebungen.
+- **[44:14](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=14s)** - **Antwort Sören Bartol**: Wiederholt, dass das Thema Bodenpolitik komplexer sei. Boden sei nicht vermehrbar, und es gebe Nutzungskonkurrenzen. Die Aufgabe sei es, Baukosten zu senken, um bezahlbaren Wohnraum zu schaffen.
+- **[44:53](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=53s)** - **Nachfrage Mayra Vriesema (Bündnis 90/Die Grünen)**: Fragt zur Grundsteuer (Bodensteuer) und ob diese stärker bei den Vermietern verbleiben sollte, da sie von Bodenwertsteigerungen profitierten.
+- **[45:32](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=32s)** - **Antwort Sören Bartol**: Die Bundesregierung plane hierzu nichts.
+- **[45:42](https://www.youtube.com/watch?v=-EJFeDFB3jM&t=42s)** - **Sitzungsende**: Die Fragestunde wird geschlossen und zur Aktuellen Stunde übergegangen.

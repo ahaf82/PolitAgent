@@ -1,5 +1,57 @@
 [
   {
+    "id": "zXlEYhjuS78",
+    "title": "117th Session on 12/16/2026. Agenda Item 5: Protection of domestic violence victims in family cou...",
+    "session": 117,
+    "date": "2026-12-16",
+    "top": "5",
+    "topic": "Schutz von Opfern häuslicher Gewalt im familien gerichtlichen Verfahren",
+    "summary_path": "protocols/session_117/5_protection_of_domestic_violence_victims_in_family_.md",
+    "documents_path": "protocols/session_117/5_protection_of_domestic_violence_victims_in_family__documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=zXlEYhjuS78",
+    "processed_at": "2026-12-19T08:01:50.208452"
+  },
+  {
+    "id": "82lxRUP73ls",
+    "title": "117th Session on 12/16/2026. Agenda Item 3, Supplementary Point 2: Criminal Protection of the Com...",
+    "session": 117,
+    "date": "2026-12-16",
+    "top": "3, Supplementary Point 2",
+    "topic": "Strafrechtlicher Schutz des Gemeinwesens und von Personen im öffentlichen Dienst",
+    "summary_path": "protocols/session_117/3_supplementary_point_2_criminal_protection_of_the_com.md",
+    "documents_path": "protocols/session_117/3_supplementary_point_2_criminal_protection_of_the_com_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=82lxRUP73ls",
+    "processed_at": "2026-12-19T08:01:26.769725"
+  },
+  {
+    "id": "-EJFeDFB3jM",
+    "title": "117th Session on 12/16/2026. Agenda Item 2: Question Time",
+    "session": 117,
+    "date": "2026-12-16",
+    "top": "2",
+    "topic": "Fragestunde",
+    "summary_path": "protocols/session_117/2_question_time.md",
+    "documents_path": "protocols/session_117/2_question_time_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=-EJFeDFB3jM",
+    "processed_at": "2026-12-19T08:02:53.743910"
+  },
+  {
+    "id": "2vyTj27OuA4",
+    "title": "117th Session on 12/16/2026. Agenda Item 1: Current Affairs Debate: Ten Years After the Breitsche...",
+    "session": 117,
+    "date": "2026-12-16",
+    "top": "1",
+    "topic": "Debatte zur aktuellen Lage: Zehn Jahre nach dem Terroranschlag am Breitscheidplatz",
+    "summary_path": "protocols/session_117/1_current_affairs_debate_ten_years_after_the_breitsc.md",
+    "documents_path": "protocols/session_117/1_current_affairs_debate_ten_years_after_the_breitsc_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=2vyTj27OuA4",
+    "processed_at": "2026-12-19T08:01:03.820276"
+  },
+  {
     "id": "eEBCjLfntWk",
     "title": "116. Sitzung, TOP 22, ZP 27 - ZP 30: Neu­ordnung der Pflege­versicherung",
     "session": 116,
@@ -5131,6 +5183,32 @@
     "processed_at": "2026-06-03T21:52:15.656031",
     "speakers_path": null,
     "documents_path": "protocols/session_62/12_kernenergie_documents.json"
+  },
+  {
+    "id": "xPLiBd7zV1s",
+    "title": "117th Session on 12/16/2026. Item 6: Healthcare",
+    "session": 117,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Gesundheitswesen",
+    "summary_path": "protocols/session_117/top_unknown_item_6_healthcare.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_117/top_unknown_item_6_healthcare_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=xPLiBd7zV1s",
+    "processed_at": "2026-12-19T08:02:19.707528"
+  },
+  {
+    "id": "uu2PSomoqF4",
+    "title": "117th Session of 12/16/2026. Agenda Item 1: Questioning of the Federal Government (BMAS and BMEL)",
+    "session": 117,
+    "date": "N/A",
+    "top": "1",
+    "topic": "Befragung der Bundesregierung (BMAS und BMEL)",
+    "summary_path": "protocols/session_117/1_117th_session_of_12_16_2026_agenda_item_1_question.md",
+    "documents_path": "protocols/session_117/1_117th_session_of_12_16_2026_agenda_item_1_question_documents.json",
+    "speakers_path": "protocols/session_117/1_117th_session_of_12_16_2026_agenda_item_1_question_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=uu2PSomoqF4",
+    "processed_at": "2026-12-19T08:00:40.237344"
   },
   {
     "id": "eBuMdZ-0h6o",

@@ -1,0 +1,184 @@
+# Befragung der Bundesregierung (BMAS und BMEL)
+
+## Sitzungs-Metadaten
+- **Sitzung:** 117. Sitzung
+- **Datum:** N/A
+- **Tagesordnungspunkt (TOP):** 1
+- **Originaltitel:** 117th Session of 12/16/2026. Agenda Item 1: Questioning of the Federal Government (BMAS and BMEL)
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=uu2PSomoqF4)
+
+## Kurzzusammenfassung
+In der 117. Sitzung des Deutschen Bundestages fand die Befragung der Bundesminister für Arbeit und Soziales (BMAS) und für Landwirtschaft, Ernährung und Heimat (BMEL) statt. Bundesminister Schweitzer sprach über die Herausforderungen des Arbeitsmarktes, die Notwendigkeit der Modernisierung des Sozialstaates und die geplante Rentenreform. Bundesminister Rainer erläuterte seine Heimatpolitik und die Unterstützung von Menschen und Unternehmen in den Regionen. Im Anschluss wurden Fragen zu verschiedenen Themen wie Einwanderung in Sozialsysteme, Arbeitszeitflexibilisierung, Rentenpolitik, Agrarpolitik, Tierschutz und Lebensmittelpreise gestellt und von den Ministern beantwortet.
+
+## Kernaussagen und Positionen der Fraktionen
+- **Bundesministerium für Arbeit und Soziales (BMAS) / Bundesminister Schweitzer**:
+  - Der Arbeitsmarkt steht aufgrund wirtschaftlicher Verunsicherung und demografischem Wandel vor Herausforderungen.
+  - Der Sozialstaat muss modernisiert und digitaler, konzentrierter sowie kosteneffizienter gestaltet werden, um den sozialen Zusammenhalt zu wahren.
+  - Eine Rentenreform mit dem Ziel, dass fleißig Arbeitende im Alter abgesichert sind, ist essenziell.
+  - Die Koalition hat die Kraft, das Rentenpaket zu beschließen, und sieht die Gemeinsamkeiten als größer an als die Dissense.
+  - Die Kapitalrente ist ein wichtiger rentenpolitischer und sozialpolitischer Fortschritt, dessen Ziel die Einführung zum 1. Januar 2028 ist.
+  - Die Sozialstaatsreform umfasst Rechtsvereinfachung, Vereinheitlichung des Leistungssystems und Digitalisierung.
+  - Die Akkordarbeit in Schlachthöfen soll nicht verboten, aber die Überwachung durch Videoaufnahmen verbessert werden.
+  - Die Abschaffung oder Einschränkung der Altersteilzeit wird als Instrument für Personalabbau gesehen, wobei Kompromisse gesucht werden.
+  - Die Bundesregierung setzt sich für eine Verbesserung der Arbeitsmarktintegration und die Stärkung des Sozialstaats ein.
+
+- **Bundesministerium für Landwirtschaft, Ernährung und Heimat (BMEL) / Bundesminister Rainer**:
+  - Heimatpolitik zielt darauf ab, Menschen, Unternehmen und das Ehrenamt zu unterstützen und regionale Wirtschaftskraft zu stärken.
+  - Die GAP (Gemeinsame Agrarpolitik) sollte europäisch harmonisiert werden, wobei Kappung und Degression kritisch gesehen werden.
+  - Der Wissenschaftliche Beirat für Agrarpolitik empfiehlt Agrarumweltleistungen, während die Flächenprämie für die deutsche Landwirtschaft essenziell bleibt.
+  - Die Agrarexportstrategie ist erfolgreich, u.a. bei der Wiederaufnahme von Exporten nach Kanada und in die USA sowie bei Getreide.
+  - Bei Tiertransporten wird eine Angleichung an nationale "High Level"-Regeln angestrebt; die EU-Tiertransportverordnung wurde abgesetzt, da sie nicht weit genug ging.
+  - Die Preise für Schweinefleisch sind historisch niedrig, und es wird ein Liquiditätsprogramm für Schweinehalter aufgelegt.
+  - Die Landwirtschaft ist explizit vom Handelsabkommen mit Indien ausgenommen.
+  - Die Tierschutz-Schlachtverordnung wird modernisiert, um Flexibilität und Möglichkeiten für lokale Behörden zu erhöhen; der Weideschuss wird als neue Option eingeführt.
+  - Die Förderung von kleinen und mittelständischen Betrieben sowie Junglandwirten im Rahmen der GAP ist ein wichtiges Anliegen.
+  - Die Lebensmittelpreise sind hauptsächlich aufgrund von Energiekosten gestiegen, nicht durch staatliche Aufschläge.
+  - Die UTP-Richtlinie wird evaluiert, um das Verhältnis zwischen Erzeugern und Lebensmittelmärkten auszugleichen.
+  - Pflanzliche Produkte sollen nicht diskriminiert werden, aber die Mehrwertsteuerfrage fällt in die Zuständigkeit des Finanzministeriums.
+  - Das Kartellamt ist dem Bundeswirtschaftsministerium zugeordnet und arbeitet unabhängig.
+
+- **AfD-Fraktion**:
+  - Kritisiert die Einwanderung in die Sozialsysteme und fordert deren Stopp und Anreizreduktion.
+  - Hinterfragt die Aussage des Ministers zur Einwanderung und verweist auf Zahlen zu Bürgergeldbezug vs. Erwerbstätigkeit bei bestimmten Nationalitäten.
+  - Bezweifelt die Aussage des Ministers, dass die Einwanderung in die Sozialsysteme kein Problem darstelle und fordert Lösungen.
+  - Kritisiert die Agrarpolitik und hinterfragt die Position des Ministers zur Kappung von Direktzahlungen.
+  - Sieht eine "dümmste Energiepolitik der Welt" und deren Auswirkungen auf die weiterverarbeitende Industrie und Landwirte.
+  - Kritisiert die geplante Rentenreform der Regierung, insbesondere den Einstieg in die Kapitaldeckung, und sieht eine mangelnde Reformfähigkeit der Koalition.
+  - Hält die Absenkung von Tierschutzstandards für fragwürdig und stellt die Aussage des Ministers in Frage.
+
+- **CDU/CSU-Fraktion**:
+  - Fragt nach dem Fortschritt und Zeitplan des Gesetzentwurfs zur Arbeitszeitflexibilisierung.
+  - Fragt nach den Erfolgen der Agrarexportstrategie und den Hauptprofiteuren.
+  - Fragt nach den Maßnahmen zur Entlastung von Schweinehaltern angesichts der Krise.
+  - Fragt nach der Position des Ministers zur Kappung der Direktzahlungen und ab welcher Höhe diese vertretbar sei.
+  - Fragt nach den Bedürfnissen hinsichtlich flexibler Arbeitszeiten in der Landwirtschaft.
+  - Fragt nach der Kombination aus flächenbezogener Junglandwirteprämie und zinsgünstigen Investitionsdarlehen zur Förderung von Hofübernahmen.
+  - Sieht die Sozialstaatskommission als Beweis für Reformkraft und fragt nach der Aufnahme von Arbeitsanreizen und Vorschlägen des ifo-Instituts.
+
+- **Bündnis 90/Die Grünen**:
+  - Kritisiert die Uneinigkeit der Koalition in der Rentenpolitik und fragt nach der Kraft und dem Zeitplan für das Rentenpaket.
+  - Hinterfragt die Dynamisierung, Erwerbsminderungsrente und Hinterbliebenenrente im Rahmen der Kapitalrente.
+  - Stellt die Ausgestaltung der GAP in Frage und kritisiert die Flächenprämie im Vergleich zu Agrarumweltleistungen.
+  - Kritisieren die geplanten Änderungen in der Tierschutz-Schlachtverordnung und sehen eine Absenkung des Tierschutzniveaus sowie mehr Bürokratie.
+  - Fordern das Verbot der Akkordarbeit in Schlachthöfen.
+  - Kritisieren die Ausweitung sachgrundloser Befristungen über alle Branchen, auch in Sektoren mit bereits bestehender prekärer Arbeit.
+  - Fragen nach der Wichtigkeit von Kühen auf der Weide und der Verschiebung der Weideprämie.
+  - Sehen die Marktmacht entlang der Wertschöpfungskette als ungerecht an und fragen nach der Berücksichtigung der Ergebnisse der Monopolkommission.
+  - Fordern die Gleichstellung von pflanzlichen und tierischen Milchprodukten bei der Mehrwertsteuer.
+
+- **Die Linke**:
+  - Kritisiert, dass primär über Kosten des Sozialstaats und zu selten über dessen garantierte Leistungen diskutiert wird.
+  - Hinterfragt die Vorgehensweise bei der Vorlage des Regelbedarfsermittlungsgesetzes und die knappe Zeit für Verbände.
+  - Kritisieren die finanzielle Belastung für Menschen mit geringem Einkommen und die mangelnde Berücksichtigung großer Vermögen bei der Armutsbekämpfung.
+  - Fragen nach Maßnahmen, um Lebensmittel bezahlbar zu halten und kritisieren die Marktmacht von Handelskonzernen.
+  - Kritisieren das Arbeitsrechtspaket der Regierung, insbesondere die sachgrundlose Befristung, und sehen eine Verschärfung der Unsicherheit.
+  - Sieht die Rentenreformpläne der Bundesregierung als beinhalten vieler Kürzungen und eine Verschärfung sozialer Ungleichheiten.
+
+## Chronologischer Debattenverlauf
+- **[00:00:00](https://www.youtube.com/watch?v=uu2PSomoqF4&t=0s)** - **Sitzungsbeginn / Einleitung**: Die Präsidentin eröffnet die Sitzung und stellt die Minister für Arbeit und Soziales, Alexander Schweitzer, und für Landwirtschaft, Ernährung und Heimat, Alois Rainer, vor, die einleitende Berichte abgeben werden.
+- **[00:32](https://www.youtube.com/watch?v=uu2PSomoqF4&t=32s)** - **Bundesminister Alexander Schweitzer (BMAS)**: Berichtet über die wirtschaftliche Unsicherheit und deren Auswirkungen auf den Arbeitsmarkt. Er betont die Notwendigkeit, die Arbeitsmarktpolitik an Demografie und KI anzupassen und den Sozialstaat zu modernisieren. Die Alterssicherung und Rentenreform werden als zentrale Herausforderungen genannt, wobei der soziale Zusammenhalt und die Sicherheit im Alter im Fokus stehen.
+- **[03:49](https://www.youtube.com/watch?v=uu2PSomoqF4&t=3m49s)** - **Bundesminister Alois Rainer (BMEL)**: Stellt seine Heimatpolitik vor, die auf mehr Freiräume, Bürokratieabbau und Stärkung regionaler Wirtschaftskraft abzielt. Er betont die Bedeutung von "Heimatmachern" und die Notwendigkeit, Politik stärker an lokalen Bedürfnissen auszurichten. Die Heimatdialoge und der Heimatreport werden als Instrumente genannt, die aufzeigen, dass die Menschen sich mit ihrer Heimat verbunden fühlen.
+- **[07:22](https://www.youtube.com/watch?v=uu2PSomoqF4&t=7m22s)** - **René Springer (AfD)**: Fragt den Minister Schweitzer nach seiner Haltung zur Einwanderung in die Sozialsysteme und ob er das Problem anerkenne, das zu Belastungen und Kürzungen führe. Er fordert die Regierung auf, die Einwanderung in Sozialsysteme zu stoppen und Anreize zu reduzieren.
+- **[08:45](https://www.youtube.com/watch?v=uu2PSomoqF4&t=8m45s)** - **Bundesminister Schweitzer (BMAS)**: Antwortet auf die Frage von Herrn Springer, dass der Sozialstaat sich durch Menschen, die für andere da sind, verwirkliche. Er betont den Beitrag von Menschen aus anderen Ländern zur Leistungsfähigkeit des Sozialstaats, der Wirtschaft und des Arbeitsmarktes.
+- **[10:12](https://www.youtube.com/watch?v=uu2PSomoqF4&t=10m12s)** - **René Springer (AfD) - Nachfrage**: Konfrontiert den Minister mit Statistiken zu Bürgergeldbezug bei bestimmten Nationalitäten und kritisiert die mangelnde Anerkennung des Problems durch die Regierung.
+- **[11:03](https://www.youtube.com/watch?v=uu2PSomoqF4&t=11m3s)** - **Bundesminister Schweitzer (BMAS) - Antwort auf Nachfrage**: Verweist auf massive Abgänge aus der Grundsicherung durch Arbeitsmarktintegration und betont, dass Arbeit besser sei, unabhängig von der Herkunft.
+- **[11:41](https://www.youtube.com/watch?v=uu2PSomoqF4&t=11m41s)** - **Sandra Carstensen (CDU/CSU)**: Fragt Minister Schweitzer nach dem Stand des Gesetzentwurfs zur Arbeitszeitflexibilisierung und dem Zeitplan für dessen parlamentarische Befassung.
+- **[12:22](https://www.youtube.com/watch?v=uu2PSomoqF4&t=12m22s)** - **Bundesminister Schweitzer (BMAS)**: Erklärt, dass die Erstellung des Gesetzentwurfs ein zentrales Projekt sei und er einen Sozialpartnerdialog dazu geführt habe. Sobald sich die Sozialpartner annäherten, könne die Gesetzgebungsarbeit beginnen.
+- **[13:30](https://www.youtube.com/watch?v=uu2PSomoqF4&t=13m30s)** - **Sandra Carstensen (CDU/CSU) - Nachfrage**: Fragt nach konkreten gesetzlichen Änderungsvorschlägen und Maßnahmen im Haus des Ministers zur Umsetzung des Koalitionsvertrags bezüglich der Arbeitszeit.
+- **[14:40](https://www.youtube.com/watch?v=uu2PSomoqF4&t=14m40s)** - **Dr. Armin Grau (Bündnis 90/Die Grünen)**: Fragt Minister Schweitzer nach der Kraft der Koalition zur Verabschiedung des Rentenpakets und zum Zeitplan sowie nach den Vorstellungen zur Kapitalrente (Dynamisierung, Erwerbsminderungsrente, Hinterbliebenenrente).
+- **[15:47](https://www.youtube.com/watch?v=uu2PSomoqF4&t=15m47s)** - **Bundesminister Schweitzer (BMAS)**: Betont, dass die Koalition die Kraft habe, das Rentenpaket zu beschließen, und dass die Gemeinsamkeiten größer seien. Die Kapitalrente wird als Paradigmenwechsel zum 1. Januar 2028 gesehen.
+- **[16:34](https://www.youtube.com/watch?v=uu2PSomoqF4&t=16m34s)** - **Dr. Armin Grau (Bündnis 90/Die Grünen) - Nachfrage**: Äußert die Sorge, dass eine Beitragssatzerhöhung um 2 Prozent Wachstum und Jobs kosten könnte und fragt, ob der Einbau der Kapitalrente in die zweite Säule eine Alternative wäre.
+- **[17:07](https://www.youtube.com/watch?v=uu2PSomoqF4&t=17m7s)** - **Bundesminister Schweitzer (BMAS) - Antwort auf Nachfrage**: Erklärt, dass ohne Maßnahmen die Beitragssätze ohnehin steigen und das Rentenniveau sinken würde. Die Kapitalrente in der ersten Säule sei daher notwendig.
+- **[17:54](https://www.youtube.com/watch?v=uu2PSomoqF4&t=17m54s)** - **Daniela Rump (SPD)**: Fragt Minister Schweitzer nach den geplanten Umsetzungen aus dem Abschlussbericht der Kommission zur Sozialstaatsreform und dem genauen Fahrplan.
+- **[18:37](https://www.youtube.com/watch?v=uu2PSomoqF4&t=18m37s)** - **Bundesminister Schweitzer (BMAS)**: Beschreibt die Reform als Teil der Staatsmodernisierung mit den Schwerpunkten Rechtsvereinfachung, Vereinheitlichung des Leistungssystems und Digitalisierung. Diesbezüglich seien bereits Gesetzgebungsverfahren eingeleitet.
+- **[19:52](https://www.youtube.com/watch?v=uu2PSomoqF4&t=19m52s)** - **Cansin Köktürk (Die Linke)**: Kritisiert die Vorgehensweise bei der Vorlage des Regelbedarfsermittlungsgesetzes und die mangelnde Zeit für Verbände. Sie fragt, wie sichergestellt werde, dass die Kritik der Sozialverbände einfließt, und warum deren Erkenntnisse oft ignoriert würden.
+- **[21:10](https://www.youtube.com/watch?v=uu2PSomoqF4&t=21m10s)** - **Bundesminister Schweitzer (BMAS)**: Betont die Wichtigkeit der Verbände und ihres Fachwissens. Er bestätigt, dass sich die Regelbedarfsermittlung an der EVS orientiert und es bis Mitte 2028 keine Absenkung geben wird.
+- **[22:19](https://www.youtube.com/watch?v=uu2PSomoqF4&t=22m19s)** - **Cansin Köktürk (Die Linke) - Nachfrage**: Hinterfragt die Akzeptanz von Zuständen, in denen Menschen sich von ihrem Geld nicht gesund ernähren können, und fragt nach der Definition von Menschenwürde im Kontext von Grundsicherung.
+- **[22:54](https://www.youtube.com/watch?v=uu2PSomoqF4&t=22m54s)** - **Bundesminister Schweitzer (BMAS) - Antwort auf Nachfrage**: Sieht die Frage als über das Regelbedarfsermittlungsgesetz hinausgehend und thematisiert Armutsbekämpfung und eine gerechte Gesellschaft. Er betont, dass Gesetze durch Rechtsprechung ausgestaltet werden und keine verfassungswidrigen Zustände geschaffen würden.
+- **[23:50](https://www.youtube.com/watch?v=uu2PSomoqF4&t=23m50s)** - **Julian Schmidt (AfD)**: Fragt Minister Rainer zur Kappung von Direktzahlungen und ab welcher Höhe eine solche für ihn vertretbar wäre.
+- **[24:44](https://www.youtube.com/watch?v=uu2PSomoqF4&t=24m44s)** - **Bundesminister Rainer (BMEL)**: Äußert kritische Haltung gegenüber Kappung und Degression und betont die Notwendigkeit, dies genau zu betrachten, da es Probleme für große Betriebe gäbe. Er ist kein Freund einer Kappung bei 300.000 Euro.
+- **[25:44](https://www.youtube.com/watch?v=uu2PSomoqF4&t=25m44s)** - **Julian Schmidt (AfD) - Nachfrage**: Fragt nach der Position des Ministers in den Verhandlungen zur Kappung von Direktzahlungen.
+- **[25:57](https://www.youtube.com/watch?v=uu2PSomoqF4&t=25m57s)** - **Bundesminister Rainer (BMEL) - Antwort auf Nachfrage**: Tritt für eine nationale Flexibilisierung der Kappungs- und Degressionsmöglichkeiten auf Länderebene ein.
+- **[26:35](https://www.youtube.com/watch?v=uu2PSomoqF4&t=26m35s)** - **Dr. Ophelia Nick (Bündnis 90/Die Grünen)**: Fragt Minister Rainer, warum er sich nicht stärker für Agrarumweltleistungen in Europa einsetze, da sein wissenschaftlicher Beirat dies vorschlage.
+- **[27:12](https://www.youtube.com/watch?v=uu2PSomoqF4&t=27m12s)** - **Bundesminister Rainer (BMEL)**: Betont, dass beides benötigt wird: finanzwirksame Entschädigungen für Agrar-, Umwelt- und Naturschutzleistungen sowie die Flächenprämie. Ein vollständiges Auslaufen der Flächenprämie wäre ein Desaster für die Landwirtschaft.
+- **[27:47](https://www.youtube.com/watch?v=uu2PSomoqF4&t=27m47s)** - **Karl Bär (Bündnis 90/Die Grünen)**: Fragt Minister Rainer nach seiner Einschätzung zu Kürzungen im EU-Finanzrahmen für die Landwirtschaft und wo stattdessen gekürzt werden sollte.
+- **[28:30](https://www.youtube.com/watch?v=uu2PSomoqF4&t=28m30s)** - **Bundesminister Rainer (BMEL)**: Erklärt, dass der Bundeskanzler den Gesamtetat und den Agraretat im Blick habe und dass Kürzungen im Agraretat ihm neu seien. Der aktuelle Entwurf bringe keine Kürzungen.
+- **[29:12](https://www.youtube.com/watch?v=uu2PSomoqF4&t=29m12s)** - **Christina Stumpp (CDU/CSU)**: Fragt Minister Rainer nach den Erfolgen der Agrarexportstrategie im ersten Jahr nach ihrer Veröffentlichung.
+- **[29:35](https://www.youtube.com/watch?v=uu2PSomoqF4&t=29m35s)** - **Bundesminister Rainer (BMEL)**: Nennt die Agrarexportstrategie ein "Herzensanliegen" und berichtet von Erfolgen wie der Wiederaufnahme von Exporten von verarbeitetem Schweinefleisch in die USA und nach Kanada, sowie von Getreideexporten.
+- **[30:52](https://www.youtube.com/watch?v=uu2PSomoqF4&t=30m52s)** - **Christina Stumpp (CDU/CSU) - Nachfrage**: Fragt nach dem Stand der Bemühungen zur Öffnung des chinesischen Marktes für deutsche Agrarprodukte.
+- **[31:08](https://www.youtube.com/watch?v=uu2PSomoqF4&t=31m8s)** - **Bundesminister Rainer (BMEL) - Antwort auf Nachfrage**: Berichtet von intensivem Austausch mit China, insbesondere zum Thema MKS-Monitoring und regionalen Maßnahmen beim Schweinefleisch, was hochpolitisch sei, aber man sei weiter als je zuvor.
+- **[31:40](https://www.youtube.com/watch?v=uu2PSomoqF4&t=31m40s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen)**: Lobt den Minister für seinen Einsatz gegen eine Verschlechterung im Bereich der Tiertransporte in der EU und fragt nach nationalen Plänen zur Verbesserung von Tiertransporten.
+- **[32:25](https://www.youtube.com/watch?v=uu2PSomoqF4&t=32m25s)** - **Bundesminister Rainer (BMEL)**: Bestätigt, dass die EU-Tiertransportverordnung abgesetzt wurde, da sie nicht weit genug ging. Nationale Regeln seien bereits auf hohem Niveau.
+- **[33:06](https://www.youtube.com/watch?v=uu2PSomoqF4&t=33m6s)** - **Dr. Ophelia Nick (Bündnis 90/Die Grünen)**: Kritisiert, dass trotz der Exportstrategie der Preis für Schweinefleisch niedrig sei und fragt, warum der Vorschlag "weniger Tiere besser halten" nicht verfolgt werde.
+- **[33:41](https://www.youtube.com/watch?v=uu2PSomoqF4&t=33m41s)** - **Bundesminister Rainer (BMEL)**: Erklärt, dass staatliche Verteuerung von Lebensmitteln vermieden werden solle. Er wolle den Markt verbreitern und Einkommensmöglichkeiten verbessern, um die Probleme der Afrikanischen Schweinepest zu lösen.
+- **[34:26](https://www.youtube.com/watch?v=uu2PSomoqF4&t=34m26s)** - **Alexander Engelhard (CDU/CSU)**: Fragt, welche Branchen am meisten von der Agrarexportstrategie profitieren und welche weiteren Verbesserungen erwartet werden können.
+- **[34:56](https://www.youtube.com/watch?v=uu2PSomoqF4&t=34m56s)** - **Bundesminister Rainer (BMEL)**: Nennt den Fleischmarkt (Schweine- und Geflügelfleisch) sowie den deutschen Wein und die Süßwarenindustrie als profitierende Branchen.
+- **[35:33](https://www.youtube.com/watch?v=uu2PSomoqF4&t=35m33s)** - **Albert Stegemann (CDU/CSU)**: Fragt nach weiteren Maßnahmen zur Entlastung von Schweinehaltern angesichts der Krise.
+- **[36:05](https://www.youtube.com/watch?v=uu2PSomoqF4&t=36m5s)** - **Bundesminister Rainer (BMEL)**: Kündigt ein Liquiditätsprogramm von ca. 500 Millionen Euro mit Zinsreduzierung für Schweinebetriebe Anfang des Jahres an.
+- **[36:41](https://www.youtube.com/watch?v=uu2PSomoqF4&t=36m41s)** - **Dr. Michael Blos (AfD)**: Fragt, welche landwirtschaftlichen Erzeugnisse durch das Handelsabkommen mit Indien besonders von zusätzlichen Einfuhren betroffen sein werden und wann eine Abschätzung vorgelegt wird.
+- **[37:15](https://www.youtube.com/watch?v=uu2PSomoqF4&t=37m15s)** - **Bundesminister Rainer (BMEL)**: Erklärt, dass die landwirtschaftliche Produktion explizit aus dem Abkommen mit Indien ausgenommen sei.
+- **[37:56](https://www.youtube.com/watch?v=uu2PSomoqF4&t=37m56s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen)**: Kritisiert den geplanten Abbau von Tierschutzstandards in Schlachthöfen und fragt, ob der Minister die Stellungnahmen von Verbänden gelesen habe und was daraus folge.
+- **[38:52](https://www.youtube.com/watch?v=uu2PSomoqF4&t=38m52s)** - **Bundesminister Rainer (BMEL)**: Stellt klar, dass die Änderungen die Tierschutzstandards nicht senken, sondern Flexibilisierung und neue Möglichkeiten wie den Weideschuss einführen. Die aktuelle Verordnung sei überholt.
+- **[40:15](https://www.youtube.com/watch?v=uu2PSomoqF4&t=40m15s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen) - Nachfrage**: Zitiert kritische Stellungnahmen von Verbänden und fragt, ob der Minister mit Experten gesprochen habe und ihm die Regelungen egal seien. Sie erwähnt auch Kritik von der SPD.
+- **[40:55](https://www.youtube.com/watch?v=uu2PSomoqF4&t=40m55s)** - **Bundesminister Rainer (BMEL) - Antwort auf Nachfrage**: Betont, dass es Gespräche mit Koalitionspartnern gebe und Lösungen erarbeitet würden, die in der letzten Legislatur gescheitert seien.
+- **[41:43](https://www.youtube.com/watch?v=uu2PSomoqF4&t=41m43s)** - **Ricarda Lang (Bündnis 90/Die Grünen)**: Fragt, ob der Minister das Verbot der Akkordarbeit in Schlachthöfen unterstütze, da diese die Beschäftigten und Tiere gefährde.
+- **[42:19](https://www.youtube.com/watch?v=uu2PSomoqF4&t=42m19s)** - **Bundesminister Rainer (BMEL)**: Erklärt, dass er für Akkordarbeit nicht zuständig sei, aber die Überwachung durch Videoaufnahmen verbessert werde.
+- **[42:50](https://www.youtube.com/watch?v=uu2PSomoqF4&t=42m50s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen)**: Fragt, ob das Friedrich-Loeffler-Institut oder der Koalitionspartner Probleme sähen und warum das Thema im Kabinett verschoben werden musste.
+- **[43:36](https://www.youtube.com/watch?v=uu2PSomoqF4&t=43m36s)** - **Bundesminister Rainer (BMEL)**: Bestreitet Probleme und spricht von Diskussionsbedarf. Er versichert, dass die Tierschutzprobleme gelöst würden, die die Grünen in der letzten Legislatur nicht gelöst hätten.
+- **[44:13](https://www.youtube.com/watch?v=uu2PSomoqF4&t=44m13s)** - **Dr. Ingo Hahn (AfD)**: Fragt nach Maßnahmen zur Förderung kleiner Schlachthöfe, um kürzere Wege und mehr Tierschutz zu ermöglichen.
+- **[44:53](https://www.youtube.com/watch?v=uu2PSomoqF4&t=44m53s)** - **Bundesminister Rainer (BMEL)**: Erklärt, dass kleine und mittlere Schlachthöfe über die GAK gefördert werden könnten, die Umsetzung aber im Ermessen der Länder liege.
+- **[45:29](https://www.youtube.com/watch?v=uu2PSomoqF4&t=45m29s)** - **Dr. Ophelia Nick (Bündnis 90/Die Grünen)**: Fragt, ob Kühe auf der Weide wichtig seien und warum die Weideprämie verschoben wurde.
+- **[46:05](https://www.youtube.com/watch?v=uu2PSomoqF4&t=46m5s)** - **Bundesminister Rainer (BMEL)**: Bestätigt, dass Weidehaltung die beste Haltung sei und unterstützt werde. Die Ökoweide-Verordnung sei auf Wunsch der Länder verschoben worden.
+- **[46:45](https://www.youtube.com/watch?v=uu2PSomoqF4&t=46m45s)** - **Dr. Rainer Kraft (AfD)**: Fragt nach der Anzahl der Betriebe mit Ausnahme vom Betäubungspflicht-Paragraphen des Tierschutzgesetzes und deren Überprüfung.
+- **[47:18](https://www.youtube.com/watch?v=uu2PSomoqF4&t=47m18s)** - **Bundesminister Rainer (BMEL)**: Kann die genaue Zahl nicht nennen, versichert aber, dass die Betriebe ebenso kontrolliert würden wie andere Schlachtbetriebe.
+- **[48:01](https://www.youtube.com/watch?v=uu2PSomoqF4&t=48m1s)** - **David Mandrella (SPD)**: Fragt, wie kleine und mittelständische Betriebe in der kommenden GAP-Periode berücksichtigt würden.
+- **[48:44](https://www.youtube.com/watch?v=uu2PSomoqF4&t=48m44s)** - **Bundesminister Rainer (BMEL)**: Erklärt, dass die ersten Hektare und Junglandwirte stärker gefördert würden, was ein wichtiges Anliegen sei.
+- **[49:51](https://www.youtube.com/watch?v=uu2PSomoqF4&t=49m51s)** - **David Mandrella (SPD) - Nachfrage**: Fragt, wie die Instrumente der Förderung der ersten Hektare und der Junglandwirte nicht gegeneinander ausgespielt würden.
+- **[50:28](https://www.youtube.com/watch?v=uu2PSomoqF4&t=50m28s)** - **Bundesminister Rainer (BMEL) - Antwort auf Nachfrage**: Betont die Unterstützung von Junglandwirtinnen und Junglandwirten sowie von Frauen in der Landwirtschaft sei essenziell und müsse bleiben. Förderung der ersten Hektare hänge mit Kappung und Degression zusammen.
+- **[51:06](https://www.youtube.com/watch?v=uu2PSomoqF4&t=51m6s)** - **Dr. Markus Reichel (CDU/CSU)**: Fragt nach den Bedürfnissen hinsichtlich flexibler Arbeitszeiten in der Landwirtschaft.
+- **[51:35](https://www.youtube.com/watch?v=uu2PSomoqF4&t=51m35s)** - **Bundesminister Rainer (BMEL)**: Hält eine Flexibilisierung der Arbeitszeiten, hin zu einer Wochenarbeitszeit, für notwendig, insbesondere bei Ernte-Spitzen. Ein Kompromiss sei möglich.
+- **[52:17](https://www.youtube.com/watch?v=uu2PSomoqF4&t=52m17s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen)**: Fragt, ob der Minister kritisch an der Schlachtbranche sei und ob mit der Videoüberwachung und Abschaffung klarer Regeln getan sei.
+- **[52:56](https://www.youtube.com/watch?v=uu2PSomoqF4&t=52m56s)** - **Bundesminister Rainer (BMEL)**: Weist pauschale Kritik an kleinen Betrieben zurück und erklärt, dass Veterinärbehörden bei Unregelmäßigkeiten Videoüberwachung anordnen können. Die Erhaltung regionaler Schlachtstätten sei wichtig.
+- **[53:48](https://www.youtube.com/watch?v=uu2PSomoqF4&t=53m48s)** - **Alexander Jordan (CDU/CSU)**: Fragt nach der Haltung zu einer Kombination aus flächenbezogener Junglandwirteprämie und zinsgünstigen Investitionsdarlehen zur Förderung von Hofübernahmen.
+- **[54:21](https://www.youtube.com/watch?v=uu2PSomoqF4&t=54m21s)** - **Bundesminister Rainer (BMEL)**: Zeigt sich offen für eine Kombination aus Einkommensstützung und gezielter Investitionsförderung, da dies einen breiteren Rahmen zur Investition biete.
+- **[55:01](https://www.youtube.com/watch?v=uu2PSomoqF4&t=55m1s)** - **Vinzenz Glaser (Die Linke)**: Fragt nach Maßnahmen, um Lebensmittel bezahlbar zu halten, angesichts stark gestiegener Preise und der Marktmacht von Handelskonzernen.
+- **[56:19](https://www.youtube.com/watch?v=uu2PSomoqF4&t=56m19s)** - **Bundesminister Rainer (BMEL)**: Nennt Energiekosten als Hauptgrund für gestiegene Lebensmittelpreise. Er sei gegen staatliche Aufschläge und befürworte die Unterstützung von Primärproduzenten. Die UTP-Richtlinie werde evaluiert.
+- **[57:50](https://www.youtube.com/watch?v=uu2PSomoqF4&t=57m50s)** - **Vinzenz Glaser (Die Linke) - Nachfrage**: Fragt, warum es in Deutschland keine unabhängige Preis- und Margenbeobachtungsstelle gebe, wie es sie in Frankreich und Spanien gebe.
+- **[58:16](https://www.youtube.com/watch?v=uu2PSomoqF4&t=58m16s)** - **Bundesminister Rainer (BMEL) - Antwort auf Nachfrage**: Verweist auf eine Ombudsstelle bei der BLE und betont, dass Vergleiche mit anderen Ländern hinken würden, da Lebensmittelpreise in Frankreich höher seien.
+- **[59:02](https://www.youtube.com/watch?v=uu2PSomoqF4&t=59m2s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen)**: Fragt, ob sich der Minister für eine Gleichstellung pflanzlicher Milchprodukte bei der Mehrwertsteuer einsetzen würde.
+- **[59:39](https://www.youtube.com/watch?v=uu2PSomoqF4&t=59m39s)** - **Bundesminister Rainer (BMEL)**: Könnte sich mit einer Anpassung der Mehrwertsteuersätze anfreunden, verweist aber auf die Zuständigkeit des Finanzministeriums.
+- **[01:00:10](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h0m10s)** - **Dr. Ophelia Nick (Bündnis 90/Die Grünen)**: Fragt, ob sich der Minister für die Berücksichtigung der Ergebnisse der Monopolkommission und die Anwendung von Kartell- und Fusionsrecht einsetzen werde.
+- **[01:00:51](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h0m51s)** - **Bundesminister Rainer (BMEL)**: Bestätigt die Diskussion der Ergebnisse der Monopolkommission, verweist aber auf die Zuständigkeit des Bundeswirtschaftsministeriums für das Kartellrecht.
+- **[01:01:20](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h1m20s)** - **Dr. Rainer Kraft (AfD)**: Fragt, was die Regierung für Landwirte tue, deren Verkaufspreise von weiterverarbeitenden Industrien aufgrund hoher Energiekosten gedrückt würden.
+- **[01:02:08](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h2m8s)** - **Bundesminister Rainer (BMEL)**: Verweist auf die Diskussionen zur UTP-Richtlinie zur Ausgleichung des Verhältnisses. Er sieht nicht, dass sich weiterverarbeitende Betriebe die Kosten komplett bei den Landwirten holen.
+- **[01:02:39](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h2m39s)** - **Dr. Armin Grau (Bündnis 90/Die Grünen)**: Fragt nach der Haltung des Ministers zum Vorschlag, Lebensmittelpakete für Grundnahrungsmittel zu schnüren, mit denen sich Handelskonzerne auf Höchstpreise committen.
+- **[01:03:23](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h3m23s)** - **Bundesminister Rainer (BMEL)**: Kann sich staatlich vorgegebene Paketpreise nicht vorstellen, verweist auf bestehende Angebote und die Kaufentscheidung der Konsumenten.
+- **[01:04:01](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h4m1s)** - **Ulrike Schielke-Ziesing (AfD)**: Fragt Minister Schweitzer, ob die Probleme bei der Rentenreform im nächsten Jahr geklärt würden oder ob keine Rentenreform mehr in dieser Koalition möglich sei.
+- **[01:05:10](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h5m10s)** - **Bundesminister Schweitzer (BMAS)**: Betont, dass die Rentenreform notwendig sei und Einigungen erzielt wurden. Die Kapitalrente sei ein Paradigmenwechsel, der sorgfältig vorbereitet werden müsse. Er ist zuversichtlich, dass dies gemeinsam gelinge.
+- **[01:06:19](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h6m19s)** - **Ulrike Schielke-Ziesing (AfD) - Nachfrage**: Fragt nach dem Vorgehen, falls es zu keiner Einigung bei der Rentenreform kommt, insbesondere angesichts bevorstehender Landtagswahlen.
+- **[01:06:56](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h6m56s)** - **Bundesminister Schweitzer (BMAS) - Antwort auf Nachfrage**: Verweist auf die Geschichte der koalitionstragenden Parteien in Sozialreformen und die gemeinsame Verantwortung für eine starke Volkswirtschaft und einen erfolgreichen Sozialstaat.
+- **[01:07:36](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h7m36s)** - **Sarah Vollath (Die Linke)**: Fragt, warum die Bundesregierung die Erkenntnisse zu Lebenserwartungsunterschieden ignoriere und soziale Ungleichheiten verschärfe, insbesondere durch die geplante Kopplung der Regelaltersgrenze an die Lebenserwartung.
+- **[01:08:23](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h8m23s)** - **Bundesminister Schweitzer (BMAS)**: Betont die Notwendigkeit, den Grundglauben an die Rentenversicherung zu erhalten und auszubauen. Die Lebenserwartung könne auch stagnieren, was den Anstieg des Renteneintrittsalters verlangsame.
+- **[01:09:19](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h9m19s)** - **Dr. Armin Grau (Bündnis 90/Die Grünen)**: Fragt, warum die Abschläge bei Renteneintritt vor 67 Jahren erhöht würden und ob dies zur Kompensation von Kürzungen bei Bundeszuschüssen diene.
+- **[01:10:23](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h10m23s)** - **Bundesminister Schweitzer (BMAS)**: Erklärt, dass der Bundeshaushalt ausreichend zur Rente beigetragen habe. Die Rentenpolitik müsse Generationengerechtigkeit, Kapitalrente und Beiträge für langjährig Arbeitende berücksichtigen.
+- **[01:11:48](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h11m48s)** - **Angelika Glöckner (SPD)**: Fragt nach der Haltung des Ministers zur Erhöhung des Reha-Bedarfs bei mehr älteren Erwerbstätigen und der Finanzierung von Reha-Maßnahmen.
+- **[01:12:54](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h12m54s)** - **Bundesminister Schweitzer (BMAS)**: Hält die Reha für ein essenzielles Instrument, das ausgebaut, nicht dezimiert werden sollte. Der bisherige Mechanismus zur Kappung des Reha-Budgets werde aufgehoben.
+- **[01:13:41](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h13m41s)** - **Mirze Edis (SPD)**: Fragt nach der Möglichkeit, dass die Abschaffung der Altersteilzeit ab 2031 zu betriebsbedingten Kündigungen führen könnte.
+- **[01:14:30](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h14m30s)** - **Bundesminister Schweitzer (BMAS)**: Berichtet von Gesprächen mit Personalvorständen und Betriebsratsvorsitzenden der DAX-40-Unternehmen, die das Instrument der Altersteilzeit als klug bezeichnen. Ein Kompromiss sei zu finden.
+- **[01:15:03](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h15m3s)** - **Peter Aumer (CDU/CSU)**: Fragt nach der Situation des Arbeitsmarktes und den Maßnahmen der Regierung zur Wiedereingliederung von Arbeitslosen.
+- **[01:15:33](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h15m33s)** - **Bundesminister Schweitzer (BMAS)**: Räumt Sorgen über den Arbeitsmarkt ein und nennt die wirtschaftliche Entwicklung sowie Zurückhaltung bei Einstellungen als Herausforderungen. Er betont die Wichtigkeit von Arbeit, die gut bezahlt wird.
+- **[01:16:26](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h16m26s)** - **Peter Aumer (CDU/CSU)**: Fragt, ob der 1.1.2028 noch der Startpunkt für die Kapitalrente sein könne und ob der Nachhaltigkeitsfaktor zum 1.1.2032 eingeführt werde.
+- **[01:17:36](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h17m36s)** - **Bundesminister Schweitzer (BMAS)**: Bestätigt, dass der 1.1.2028 das Ziel für die Kapitalrente bleibt und die Gesetzgebungsstränge zusammengeführt werden. Die Empfehlung der Alterssicherungskommission bezüglich Nachhaltigkeitsfaktor und Übergangsregelungen soll umgesetzt werden.
+- **[01:17:41](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h17m41s)** - **Peter Aumer (CDU/CSU) - Nachfrage**: Fragt, wie die Beitragssätze stabil gehalten werden könnten, trotz zusätzlicher Beitragspunkte für die Kapitalrente.
+- **[01:20:21](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h20m21s)** - **Bundesminister Schweitzer (BMAS) - Antwort auf Nachfrage**: Erklärt, dass die Ausrichtung der Gesetzgebung und die gute Beschäftigungslage zur Stabilität der Rentenversicherung beitragen. Wachstum sei die beste Rentenversicherung.
+- **[01:21:00](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h21m0s)** - **Dr. Zoe Mayer (Bündnis 90/Die Grünen)**: Fragt, ob der Minister die Akkordarbeit in der Schlachtbranche verbieten oder sich mit dem Landwirtschaftsminister austauschen werde.
+- **[01:21:29](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h21m29s)** - **Bundesminister Schweitzer (BMAS)**: Versichert, dass der Arbeits- und Landwirtschaftsminister im guten Austausch seien.
+- **[01:21:42](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h21m42s)** - **Bernd Rützel (SPD)**: Fragt, was dagegen gesprochen hätte, die Rentenreform zweigeteilt auf den Weg zu bringen, wie ursprünglich geplant.
+- **[01:22:08](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h22m8s)** - **Bundesminister Schweitzer (BMAS)**: Erklärt, dass der Zeitplan eingehalten werden könne und es wichtig sei, die Rentenreform insgesamt auf den Weg zu bringen, mit dem Ziel 1. Januar 2028.
+- **[01:33:00](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h33m0s)** - **Dr. Armin Grau (Bündnis 90/Die Grünen)**: Fragt, ob der Minister die Einschätzung teile, dass die Lebenserwartung weniger gestiegen sei als die Erhöhung des Renteneintrittsalters, und ob eine Verschnaufpause sinnvoll sei.
+- **[01:33:45](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h33m45s)** - **Bundesminister Schweitzer (BMAS)**: Erklärt, dass die Kopplung an die Lebenserwartung bedeuten könne, dass das Renteneintrittsalter bei Stagnation der Lebenserwartung langsamer steige.
+- **[01:34:22](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h34m22s)** - **Pascal Reddig (CDU/CSU)**: Fragt nach Maßnahmen zur Dämpfung des Beitragssatzanstiegs bei gleichzeitiger Erhöhung des Rentenniveaus.
+- **[01:35:03](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h35m3s)** - **Bundesminister Schweitzer (BMAS)**: Nennt die Anpassung von Abschlägen, die Entwicklung des Renteneintrittsalters und die Reduktion von Instrumenten als Schritte zur Gegenfinanzierung.
+- **[01:36:08](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h36m8s)** - **Pascal Meiser (Die Linke)**: Kritisiert das Arbeitsrechtspaket wegen der Ausweitung sachgrundloser Befristungen und fragt, wie Unsicherheit zurückgedrängt und gleichzeitig verschärft werde.
+- **[01:37:20](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h37m20s)** - **Bundesminister Schweitzer (BMAS)**: Verweist auf das Bundestariftreuegesetz und die Stärkung der Mitbestimmung. Das Flexibilisierungsinstrument sei Teil eines Kompromisses und ein gangbarer Weg.
+- **[01:37:52](https://www.youtube.com/watch?v=uu2PSomoqF4&t=1h37m52s)** - **Befragungsschluss**: Die Befragung der Bundesregierung wird beendet.
