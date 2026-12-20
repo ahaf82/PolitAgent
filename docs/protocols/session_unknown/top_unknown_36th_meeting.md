@@ -1,0 +1,143 @@
+# 36. Sitzung des Ausschusses für Sport und Ehrenamt
+
+## Sitzungs-Metadaten
+- **Sitzung:** 0. Sitzung
+- **Datum:** N/A
+- **Tagesordnungspunkt (TOP):** N/A
+- **Originaltitel:** 36th Meeting
+- **Video-Link:** [Auf YouTube ansehen](https://www.youtube.com/watch?v=LgslvTgGtUI)
+
+## Kurzzusammenfassung
+Die 36. Sitzung des Ausschusses für Sport und Ehrenamt behandelte primär das Jahresgespräch mit der Nationalen Anti Doping Agentur (NADA) sowie die Anti Doping Berichte der Nationalen Sportfachverbände für 2026. Weiterhin wurde über mögliche Gefährdungen von Athletinnen und Athleten im Parasport diskutiert. Die Debatte um Anti-Doping fokussierte sich auf die Weiterentwicklung des Anti-Doping-Codes, die datenschutzrechtlichen Aspekte bei der Veröffentlichung von Sanktionsentscheidungen und den Minderjährigenschutz. Im Bereich des Parasports lag der Schwerpunkt auf spezifischen Gesundheitsrisiken, wie dem Kopfanschlag im Schwimmsport, und der Notwendigkeit von Anpassungen im Regelwerk und der Betreuung.
+
+## Kernaussagen und Positionen der Fraktionen
+- **Bundesverwaltungsamt (BVA)**:
+  - Die Bekämpfung von Doping ist ein wichtiges sportpolitisches Anliegen Deutschlands.
+  - Die Unbedenklichkeitsbescheinigung "Antidoping" ist Voraussetzung für Bundeszuwendungen an Sportfachverbände.
+  - Das BVA prüft die Einhaltung der Antidoping-Verpflichtungen und versteht sich auch als beratende Instanz.
+  - Eine Ende-zu-Ende-Digitalisierung der Sportförderung wird vorangetrieben.
+  - Von den 68 geprüften Verbänden erfüllten 63 die Anforderungen vollständig. Fünf Verbände erhielten eine Unbedenklichkeitsbescheinigung unter Vorbehalt, von denen vier inzwischen Anpassungen vorgenommen haben.
+- **Nationale Anti Doping Agentur (NADA)**:
+  - Der Antidopingbericht und die gemeinsame Überprüfung durch NADA und BVA sind zentral für die Qualitätssicherung im deutschen Sport.
+  - Das neue Anti-Doping-Regelwerk stärkt die Rechte der Athleten, insbesondere im Ergebnismanagement, und die operative Unabhängigkeit der NADA.
+  - Die Regelung zum Umgang mit Kontaminationsfällen wird weiterentwickelt, um die Unterscheidung zwischen vorsätzlichem Doping und unbeabsichtigter Kontamination zu verbessern.
+  - Athleten und Betreuer werden stärker in die Verantwortung genommen.
+  - Eine bundesgesetzliche Regelung für die Veröffentlichung personenbezogener Sanktionsentscheidungen wird als notwendig erachtet, da hierfür eine tragfähige Rechtsgrundlage fehlt.
+  - Der Schutz Minderjähriger im Leistungssport hat Priorität, wobei Prävention und Kontrollen Hand in Hand gehen müssen.
+- **CDU/CSU-Fraktion**:
+  - Grundsätzliche Zufriedenheit mit der Aufstellung Deutschlands im Kampf gegen Doping.
+  - Dringende Notwendigkeit der Schaffung einer Rechtsgrundlage für die Veröffentlichung von Sanktionsentscheidungen nach dem EuGH-Urteil.
+  - Nachfrage zum Zeitplan und der Federführung bei der Gesetzgebung bezüglich der Rechtsgrundlage.
+  - Die NADA benötigt keine zusätzlichen Stellen, aber eine kontinuierliche Unterstützung ist wichtig.
+  - Der Weltdoping-Code hat Auswirkungen auf die NADA und die Sportverbände, was auch Finanzierungsbedarfe mit sich bringen kann.
+  - Es gibt die Idee, die Regelung zur Veröffentlichung von Sanktionen in das Bundesdatenschutzgesetz zu integrieren.
+  - Anliegen, dass im Parasport gleiche Maßstäbe weltweit herrschen und die NADA auf internationale Harmonisierung hinwirken soll.
+- **SPD-Fraktion**:
+  - Dank an die NADA für ihre Arbeit zur Gewährleistung eines sauberen Sports.
+  - Es wird betont, dass die neuen Richtlinien und der WADA Code zu Verunsicherungen bei Athleten führen können.
+  - Die NADA informiert intensiv und arbeitet an klaren Handlungsanweisungen, um unbewusste Sanktionierungen zu vermeiden.
+  - Konkrete Fragen zu den spürbaren Veränderungen im Dopingkontrollsystem, wie neue Testpools und der Wegfall des Telefonanrufs für Kontrollen.
+  - Kritik an der mangelnden Fortschrittlichkeit des Weltdoping-Codes im Hinblick auf den Kopfanschlag im Schwimmsport.
+  - Forderung nach einer klaren politischen Lösung und schnellem Handeln bei der Gesetzgebung zur Veröffentlichung von Sanktionen.
+  - Die Probleme des Athleten-Centers bezüglich Barrierefreiheit werden thematisiert.
+- **Bündnis 90/Die Grünen**:
+  - Hohe Bedeutung des Themas Anti-Doping und des Schutzes der Athleten.
+  - Besondere Besorgnis hinsichtlich der Gefährdung minderjähriger Athleten und der Rolle ihres Umfelds.
+  - Die Anti-Doping-Arbeit soll diejenigen stärker in den Fokus nehmen, die Einfluss auf junge Athleten haben.
+  - Strafrechtliche Konsequenzen bei Doping von Minderjährigen werden betont.
+  - Kritik an den langsamen Fortschritten bei der Änderung der Regularien im Weltdoping-Code im Hinblick auf den Kopfanschlag im Schwimmsport.
+  - Forderung nach einer internationalen Resolution und Übergangslösungen im Parasport.
+  - Unterstützung für zusätzliche Mittel für Physiotherapeuten und die Schaffung einer zusätzlichen Stelle für Athletikcoaches.
+- **AfD-Fraktion**:
+  - Bitte um eine Zusammenstellung der Änderungen im Weltdoping-Code und deren Auswirkungen.
+  - Frage nach der Anzahl der Sportler im ADAMS-System und der Gesamtzahl der Athleten auf der Liste der NADA.
+  - Hinterfragung der hohen Anzahl von Anfragen in der Medikamentendatenbank.
+  - Äußerung der Besorgnis über die Sperren im Zusammenhang mit dem ADAMS-System und dem Wunsch nach weltweit gleichen Maßstäben.
+  - Forderung nach einer Übersicht über ähnliche Fälle wie der von Josia Topf in anderen Nationen, um globalen Druck aufzubauen.
+  - Die AfD-Fraktion betont die Notwendigkeit eines besonderen Gesundheitsschutzes im Parasport und kritisiert die langsame Reaktion des Weltverbandes.
+- **Die Linke**:
+  - Dank für die Berichterstattung und Mahnung der fehlenden Rechtsgrundlage für die Veröffentlichung von Sanktionen seit über einem Jahr.
+  - Kritik am als "Schleichfahrt" bezeichneten Prozess der Bundesregierung bei der Schaffung der Rechtsgrundlage.
+  - Forderung nach einem konkreten Datum für den Gesetzentwurf.
+  - Nachfrage zu den Problemen mit der Barrierefreiheit des neuen Athleten-Centers und der Einschränkung der telefonischen Kontaktaufnahme bei Dopingkontrollen.
+  - Fragen zur politischen Erwartung an die Verantwortlichen, die Regularien im Parasport schnellstmöglich zu ändern.
+- **Vertreter des Deutschen Behindertensportverbandes (DBS)**:
+  - Der Parasport entwickelt sich rasant, aber die medizinische, physiotherapeutische und psychologische Betreuung bleibt unterentwickelt.
+  - Beispiele für spezifische Gesundheitsrisiken im Rollstuhlbasketball (Schulterverletzungen), bei Athleten mit Temperaturregulationsproblemen und durch Prothesen.
+  - Konkrete Darstellung des Problems des Kopfanschlags beim Schwimmen, das zu Gehirnerschütterungen führt.
+  - Forderung nach Anpassungen der Regeln und Nachteileausgleich in der Klassifizierung.
+  - Benötigt werden eine auskömmliche Finanzierung, eine engmaschigere Betreuung durch Ärzte und Physiotherapeuten, flexible Reaktionen an Olympiastützpunkten und zusätzliche Forschung.
+- **Vertreterin des Deutschen Behindertensportverbandes (DBS)**:
+  - Athleten im Parasport sind im Durchschnitt älter und haben spezifische Belastungen durch ihre Behinderung (z.B. Statik, Knochendichte, Sensibilitätsstörungen).
+  - Hilfsmittel können Gesundheitsgefährdungen darstellen.
+  - Betonung der Bedeutung der mentalen Gesundheit.
+  - Bestehende Gesundheitsschutzsysteme im DBS werden als gut, aber ausbaufähig dargestellt.
+  - Die Forderung nach Finanzierung von spezialisiertem Personal und Forschung wird bekräftigt.
+  - Das Problem der wiederkehrenden Kopfanschläge (Repetitive Head Impacts) wird als gravierend hervorgehoben.
+
+## Chronologischer Debattenverlauf
+- **[00:00:00](https://www.youtube.com/watch?v=LgslvTgGtUI&t=0s)** - **Sitzungsbeginn / Einleitung**: Die Vorsitzende eröffnet die 36. Sitzung des Ausschusses für Sport und Ehrenamt und begrüßt die Anwesenden, darunter Vertreter des Kanzleramtes, der Ressorts und der Länder. Nach einer nachträglichen Geburtstagswünsche für Stephan Mayer wird zum ersten Tagesordnungspunkt übergegangen.
+- **[00:40](https://www.youtube.com/watch?v=LgslvTgGtUI&t=40s)** - **TOP 1: Jahresgespräch mit der NADA und Anti-Doping-Berichte**: Das Jahresgespräch mit der Nationalen Anti Doping Agentur (NADA) und die Berichte der Sportfachverbände für 2026 stehen im Fokus. Die Berichte spiegeln die Bemühungen der Spitzenverbände zur Dopingbekämpfung wider.
+- **[01:59](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1m59s)** - **Begrüßung der Referenten**: Dr. Lars Mortsiefer (Vorstandsvorsitzender NADA), Dr. Eva Bunthoff (Vorständin NADA, digital zugeschaltet), Angelika Palm (Referatsgruppenleiterin BVA) und Albert Steinkrüger (Referatsleiter BVA) werden begrüßt.
+- **[03:28](https://www.youtube.com/watch?v=LgslvTgGtUI&t=3m28s)** - **Eingangsstatement Angelika Palm (BVA)**: Palm erläutert die Rolle des BVA bei der Prüfung von Antidoping-Verpflichtungen als Voraussetzung für Bundeszuwendungen. Sie betont, dass die Bekämpfung von Doping ein wichtiges sportpolitisches Anliegen sei und das BVA sich als beratende Instanz verstehe. Die Digitalisierung der Sportförderung wird als fortlaufender Prozess genannt.
+- **[06:18](https://www.youtube.com/watch?v=LgslvTgGtUI&t=6m18s)** - **Eingangsstatement Albert Steinkrüger (BVA)**: Steinkrüger präsentiert die Ergebnisse des diesjährigen Antidopingberichts. Zehn Verbände wurden einer vertieften Prüfung unterzogen. Von 68 geprüften Verbänden erfüllten 63 die Anforderungen vollständig und erhielten eine Unbedenklichkeitsbescheinigung für 2027. Fünf Verbände erhielten diese unter Vorbehalt, von denen vier inzwischen die Auflagen erfüllt haben. Die deutsche Lebens-Rettungs-Gesellschaft steht noch aus.
+- **[08:49](https://www.youtube.com/watch?v=LgslvTgGtUI&t=8m49s)** - **Eingangsstatement Dr. Lars Mortsiefer (NADA)**: Mortsiefer ergänzt die Ausführungen des BVA und schildert drei aktuelle Herausforderungen der Anti-Doping-Arbeit. Er hebt die Stärkung der Rechte von Athleten, die operative Unabhängigkeit der NADA, die Weiterentwicklung der Regelungen zu Kontaminationsfällen und die verstärkte Einbeziehung von Athleten und Betreuern in die Verantwortung hervor. Die Veröffentlichung von Sanktionsentscheidungen ist aufgrund fehlender Rechtsgrundlage problematisch. Der Minderjährigenschutz wird als besondere Verantwortung betont.
+- **[14:22](https://www.youtube.com/watch?v=LgslvTgGtUI&t=14m22s)** - **Beginn der Fragerunde**: Die Fragerunde beginnt, wobei die Fraktionen unterschiedliche Zeitbudgets erhalten.
+- **[14:46](https://www.youtube.com/watch?v=LgslvTgGtUI&t=14m46s)** - **Frage der CDU/CSU-Fraktion zur Rechtsgrundlage für Sanktionsveröffentlichungen**: Die Fraktion erkundigt sich nach dem Stand der Gespräche mit der Bundesregierung zur Schaffung einer Rechtsgrundlage für die Veröffentlichung von Sanktionsentscheidungen nach dem EuGH-Urteil und nach einem Zeitplan.
+- **[16:09](https://www.youtube.com/watch?v=LgslvTgGtUI&t=16m9s)** - **Antwort der Bundesregierung (Staatsminister) zur Rechtsgrundlage**: Es wird bestätigt, dass Gespräche mit dem Kanzleramt und positive Signale vorliegen. Ein Gesetzgebungsverfahren wird im nächsten Jahr erwartet, jedoch ohne genauen Zeitplan. Es wird darauf hingewiesen, dass das BMI oder das BVA federführend sein könnte.
+- **[17:15](https://www.youtube.com/watch?v=LgslvTgGtUI&t=17m15s)** - **Nachfrage der CDU/CSU-Fraktion zum Zeitplan**: Die Fraktion drängt auf eine Konkretisierung des Zeitplans und fragt, ob es sich um einen Marathon- oder Kurzstreckenlauf handelt.
+- **[17:43](https://www.youtube.com/watch?v=LgslvTgGtUI&t=17m43s)** - **Antwort der Bundesregierung (Staatsminister) zum Zeitplan**: Es wird von einem "Kurzstreckenlauf" gesprochen. Der Austausch mit dem BMJ und dem Datenschutzreferat läuft. Ziel ist der Abschluss im Laufe des nächsten Jahres. Die Regelung der Datenschutzbeauftragten wird als Blaupause betrachtet.
+- **[18:28](https://www.youtube.com/watch?v=LgslvTgGtUI&t=18m28s)** - **Weitere Frage der CDU/CSU-Fraktion zum Rechtsfreiraum**: Die Fraktion äußert die Vermutung, dass derzeit ein Rechtsfreiraum bezüglich der Veröffentlichung von Sanktionen besteht.
+- **[18:37](https://www.youtube.com/watch?v=LgslvTgGtUI&t=18m37s)** - **Antwort (NADA) zum Rechtsfreiraum**: Es wird bestätigt, dass die Grundlage für die Nichtveröffentlichung die fehlende Rechtsgrundlage ist.
+- **[18:50](https://www.youtube.com/watch?v=LgslvTgGtUI&t=18m50s)** - **Frage der CDU/CSU-Fraktion zum Weltdoping-Code**: Die Fraktion fragt nach Herausforderungen, die sich durch den neuen Weltdoping-Code für die NADA und Sportverbände ergeben, insbesondere im Hinblick auf Finanzierungsbedarfe und Personal.
+- **[19:22](https://www.youtube.com/watch?v=LgslvTgGtUI&t=19m22s)** - **Antwort (NADA) zum Weltdoping-Code**: Es wird betont, dass eine kontinuierliche Unterstützung notwendig ist. Die Verbände haben bei der Umsetzung des neuen Regelwerks gut mitgemacht. Technische Herausforderungen und Neuerungen bei Dopingkontrollen erfordern weitere Anstrengungen.
+- **[20:58](https://www.youtube.com/watch?v=LgslvTgGtUI&t=20m58s)** - **Nachfrage der CDU/CSU-Fraktion zu Stellen**: Es wird gefragt, ob die NADA keine weiteren Stellen benötigt.
+- **[21:03](https://www.youtube.com/watch?v=LgslvTgGtUI&t=21m3s)** - **Antwort (NADA) zu Stellen und Finanzierung**: Die NADA ist mit der Unterstützung des Bundes und der anderen Stakeholder zufrieden, betont aber, dass dies auch eine finanzielle Komponente hat.
+- **[21:34](https://www.youtube.com/watch?v=LgslvTgGtUI&t=21m34s)** - **Frage der CDU/CSU-Fraktion zur Novellierung des Bundesdatenschutzgesetzes**: Die Fraktion schlägt vor, die Regelung zur Sanktionsveröffentlichung in das ohnehin zu novellierende Bundesdatenschutzgesetz (BDSG) zu integrieren, da dies einfacher sein könnte als eine Änderung des Anti-Doping-Gesetzes.
+- **[22:58](https://www.youtube.com/watch?v=LgslvTgGtUI&t=22m58s)** - **Antwort der Bundesregierung (Staatsminister) zur Integration ins BDSG**: Es wird erwogen, ob dies zu einer schnelleren Lösung führt. Die Zuständigkeit der Datenschutzreferate im BMI wird betont.
+- **[23:34](https://www.youtube.com/watch?v=LgslvTgGtUI&t=23m34s)** - **Frage der AfD-Fraktion zu Änderungen im Weltdoping-Code**: Die Fraktion bittet um eine Zusammenstellung der Änderungen im Weltdoping-Code und deren Auswirkungen.
+- **[25:17](https://www.youtube.com/watch?v=LgslvTgGtUI&t=25m17s)** - **Antwort (NADA) zur Zusammenstellung und zum ADAMS-System**: Eine Zusammenstellung der Änderungen wird zugesagt. Bezüglich des ADAMS-Systems wird klargestellt, dass die Anfragen in der Medikamentendatenbank nicht direkt auf die Anzahl der Athleten rückschließbar sind, da auch Betreuer und Eltern zugreifen.
+- **[26:07](https://www.youtube.com/watch?v=LgslvTgGtUI&t=26m7s)** - **Antwort (NADA/Bunthoff) zum ADAMS-System und Testpools**: Die Anzahl der Athleten, die ADAMS führen müssen, liegt bei ca. 2.000. Das Testsystem umfasst mehr Athleten, die jedoch nicht ADAMS-pflichtig sind.
+- **[27:20](https://www.youtube.com/watch?v=LgslvTgGtUI&t=27m20s)** - **Frage der AfD-Fraktion zur Sperre von Laura Freigang**: Die Fraktion fragt, was die NADA tut, um weltweit gleiche Maßstäbe bei Sperren aufgrund von verpassten Dopingtests zu erreichen.
+- **[28:09](https://www.youtube.com/watch?v=LgslvTgGtUI&t=28m9s)** - **Antwort (NADA) zu gleichen Maßstäben**: Das Regelwerk kommt vom Welt Anti Doping Code. Die NADA bemüht sich um Einheitlichkeit und weist darauf hin, dass die geringe Anzahl von Fällen in Deutschland selten sei.
+- **[29:45](https://www.youtube.com/watch?v=LgslvTgGtUI&t=29m45s)** - **Frage der SPD-Fraktion zu Verunsicherungen durch neue Richtlinien**: Die Fraktion fragt, was die NADA angesichts der Verunsicherung von Athleten durch die neuen Richtlinien und den WADA Code tun kann.
+- **[30:53](https://www.youtube.com/watch?v=LgslvTgGtUI&t=30m53s)** - **Antwort (NADA) zu Verunsicherungen und dem Athleten-Center**: Die NADA informiert intensiv. Es gibt technische Probleme mit dem neuen Datensystem "Athlet Center". Die NADA fordert, dass dies nicht zulasten der Athleten geht und arbeitet an Handlungsanweisungen.
+- **[32:25](https://www.youtube.com/watch?v=LgslvTgGtUI&t=32m25s)** - **Nachfrage der SPD-Fraktion zu konkreten Veränderungen**: Es wird nach konkreten spürbaren Veränderungen im Dopingkontrollsystem gefragt.
+- **[32:49](https://www.youtube.com/watch?v=LgslvTgGtUI&t=32m49s)** - **Antwort (NADA/Bunthoff) zu Veränderungen im Dopingkontrollsystem**: Es gibt Änderungen bei den Testpools und der Kontrolldurchführung. Der Wegfall des Telefonanrufs für Kontrollen ab nächstem Jahr wird als große Veränderung genannt, die eine gute Aufklärung der Athleten erfordert.
+- **[35:05](https://www.youtube.com/watch?v=LgslvTgGtUI&t=35m5s)** - **Frage von Bündnis 90/Die Grünen zum Minderjährigenschutz**: Die Fraktion fragt nach konkreten Änderungen bezüglich minderjähriger Athleten im neuen Welt-Anti-Doping-Code und wie die Arbeit diejenigen stärker in den Fokus nehmen kann, die Einfluss auf junge Athleten haben.
+- **[36:15](https://www.youtube.com/watch?v=LgslvTgGtUI&t=36m15s)** - **Antwort (NADA) zum Minderjährigenschutz**: Der WADA-Code sieht vor, dass bei positiven Tests von Minderjährigen auch das Umfeld ermittelt wird. Die NADA betont, dass Doping von Minderjährigen ein Verbrechen ist und strafrechtliche Grundlagen zur Anwendung kommen.
+- **[38:13](https://www.youtube.com/watch?v=LgslvTgGtUI&t=38m13s)** - **Nachfrage von Bündnis 90/Die Grünen zur Aufklärung von Verbänden**: Es wird gefragt, wie die Verbände zu diesem Thema aufgeklärt werden.
+- **[38:25](https://www.youtube.com/watch?v=LgslvTgGtUI&t=38m25s)** - **Antwort (NADA) zur Aufklärung von Verbänden**: Die Verbände arbeiten im Netzwerk "gemeinsam gegen Doping" mit. Regelmäßiger Austausch findet statt, und die Informationen werden über Multiplikatoren weitergegeben.
+- **[39:03](https://www.youtube.com/watch?v=LgslvTgGtUI&t=39m3s)** - **Frage der Linken zur Rechtsgrundlage nach EuGH-Urteil**: Die Fraktion fragt, was die Bundesregierung seit dem EuGH-Urteil konkret getan hat und wann ein Gesetzentwurf vorliegt, und kritisiert den als "Schleichfahrt" bezeichneten Prozess.
+- **[40:28](https://www.youtube.com/watch?v=LgslvTgGtUI&t=40m28s)** - **Antwort der Bundesregierung (Staatsminister) zur Rechtsgrundlage**: Es wird erklärt, dass es kein Kompetenzgerangel gibt, sondern gute Zusammenarbeit mit BMJ und BMI. Anfang des Jahres soll der Gesetzestext abgestimmt und im Laufe des Jahres eine Kabinettsbefassung erfolgen.
+- **[41:11](https://www.youtube.com/watch?v=LgslvTgGtUI&t=41m11s)** - **Frage der Linken zur Barrierefreiheit des Athleten-Centers und telefonischen Kontaktaufnahme**: Die Fraktion thematisiert die Kritik der Athleten Deutschlands bezüglich der Barrierefreiheit des Athleten-Centers und die Einschränkung der telefonischen Kontaktaufnahme, die zu Kontrollversäumnissen führen kann.
+- **[41:47](https://www.youtube.com/watch?v=LgslvTgGtUI&t=41m47s)** - **Antwort (NADA) zu Athleten-Center und Barrierefreiheit**: Das Athleten-Center ist ein System der WADA. Die WADA arbeitet unter Hochdruck daran, es funktionsfähig und barrierefrei zu gestalten. Technische Probleme führen nicht zu Sanktionen.
+- **[43:50](https://www.youtube.com/watch?v=LgslvTgGtUI&t=43m50s)** - **Übergang zu TOP 2: Gefährdungen von Athleten im Parasport**: Die Sitzung wechselt zum zweiten Tagesordnungspunkt.
+- **[44:11](https://www.youtube.com/watch?v=LgslvTgGtUI&t=44m11s)** - **Einführung in TOP 2**: Der Parasport rückt stärker in die Öffentlichkeit. Es gibt aber Besonderheiten, die Fragen aufwerfen, wie Regelwerke oder fehlende Schutzmöglichkeiten, die Gesundheitsrisiken mit sich bringen.
+- **[45:38](https://www.youtube.com/watch?v=LgslvTgGtUI&t=45m38s)** - **Begrüßung der Referenten für TOP 2**: Paraschwimmer Josia Topf, Lucas Niedenzu (stellv. Sportdirektor DBS) und Prof. Dr. Anja Hirschmüller (leitende Ärztin DBS) werden begrüßt.
+- **[46:56](https://www.youtube.com/watch?v=LgslvTgGtUI&t=46m56s)** - **Eingangsstatement Josia Topf (Paraschwimmer)**: Topf betont, dass im Parasport die gesundheitlichen Anforderungen und Risiken oft anders sind. Er schildert sein persönliches Problem mit dem Kopfanschlag zur Zeitmessung, der zu Gehirnerschütterungen führen kann. Er fordert Unterstützung bei der Erarbeitung von Lösungen und der Verbesserung der medizinischen und physiotherapeutischen Versorgung.
+- **[52:45](https://www.youtube.com/watch?v=LgslvTgGtUI&t=52m45s)** - **Diskussion zur Zeitplanung für Fragen an Josia Topf**: Da Josia Topf um 15:40 Uhr die Sitzung verlassen muss, wird eine schnelle Fragerunde vereinbart.
+- **[53:18](https://www.youtube.com/watch?v=LgslvTgGtUI&t=53m18s)** - **Frage der CDU/CSU-Fraktion an Josia Topf zur Schwierigkeit der Regeländerung im Weltdoping-Code**: Mayer fragt, warum es so schwer ist, die Regularien im Weltdoping-Code zu ändern, damit Athleten gefahrlos ihren Spitzensport ausüben können.
+- **[55:19](https://www.youtube.com/watch?v=LgslvTgGtUI&t=55m19s)** - **Antwort von Josia Topf zur Schwierigkeit der Regeländerung**: Topf erklärt, dass der Weltdoping-Code Angst hat, als "nicht echter Sport" angesehen zu werden und dass Hilfsmittel nur schwer beantragt werden können. Weiterhin argumentiere man, dass Einlagen zu Vorteilen führen.
+- **[56:53](https://www.youtube.com/watch?v=LgslvTgGtUI&t=56m53s)** - **Frage der AfD-Fraktion nach ähnlichen Fällen und Lösungsvorschlägen**: Schieske fragt nach Lösungsvorschlägen wie berührungsloser Zeitmessung und ob es ähnliche Fälle wie bei Topf in anderen Nationen gibt.
+- **[57:26](https://www.youtube.com/watch?v=LgslvTgGtUI&t=57m26s)** - **Antwort von Josia Topf zu Lösungsvorschlägen und anderen Nationen**: Eine berührungslose Zeitmessung sei kostenintensiv. Eine KI-gestützte Berechnung der Zeit sei eine Alternative. International gebe es ca. 15 Athleten mit diesem Problem, wobei die Problematik in China anders bewertet werde.
+- **[59:01](https://www.youtube.com/watch?v=LgslvTgGtUI&t=59m1s)** - **Statement der SPD-Fraktion zur Erwartung an Regeländerungen**: Coße formuliert die Erwartung, dass die Regularien im Parasport schnellstmöglich geändert werden, da die aktuelle Situation dem Parasport schade.
+- **[1:00:26](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h0m26s)** - **Frage von Bündnis 90/Die Grünen nach Übergangslösungen und Unterstützung im Parasport**: Winklmann fragt nach Übergangslösungen und was Josia Topf und seine Kollegen zur Überbrückung bis 2028 benötigen.
+- **[1:01:48](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h1m48s)** - **Antwort von Josia Topf zu Übergangslösungen und benötigter Unterstützung**: Inoffiziell wird versucht, den Kopfanschlag im Training zu reduzieren. Zusätzliche Mittel für Physiotherapeuten und die Schaffung einer Stelle für einen Athletikcoach wären hilfreich.
+- **[1:03:45](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h3m45s)** - **Frage der Linken an Josia Topf zu seinem Wunschzettel für die Sportentwicklung**: Görke fragt Topf als Kommunalpolitiker nach seinem Wunschzettel für die Entwicklung des deutschen Sports.
+- **[1:04:28](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h4m28s)** - **Antwort von Josia Topf zum Wunschzettel**: Mehr öffentliche Wahrnehmung (Sendezeit) und die Öffnung von Fördertöpfen (Bundeswehr, Polizei) für Menschen mit Behinderung werden genannt.
+- **[1:06:22](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h6m22s)** - **Statement von Lucas Niedenzu (DBS)**: Niedenzu betont die rasante Entwicklung des Parasports, aber die unterentwickelte medizinische und physiotherapeutische Betreuung. Er nennt Beispiele für Gesundheitsrisiken und fordert eine engmaschigere Unterstützung, insbesondere im Hinblick auf die Bewältigung des Alltags nach Verletzungen.
+- **[1:11:31](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h11m31s)** - **Statement von Prof. Dr. Anja Hirschmüller (DBS)**: Hirschmüller erläutert die spezifischen Gesundheitsgefährdungen im Parasport, darunter das höhere Durchschnittsalter der Athleten, individuelle Belastungen durch Behinderungen, Überlastungsbeschwerden, Risiken durch Hilfsmittel und mentale Belastungen. Sie hebt die Wichtigkeit von Forschung und Entwicklung hervor.
+- **[1:17:25](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h17m25s)** - **Übergang zur Fragerunde für TOP 2**: Die Zeit ist fortgeschritten, und es wird in die Fragerunde übergegangen.
+- **[1:18:40](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h18m40s)** - **Appell der CDU/CSU-Fraktion an den Weltverband (World Para Swimming)**: Mayer appelliert an den DBS, stärker auf den Weltverband einzuwirken, die Regularien zu ändern und kritisiert, dass sich bis 2028 nichts ändern soll.
+- **[1:20:26](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h20m26s)** - **Frage der CDU/CSU-Fraktion nach weiteren Gefährdungsbereichen im Parasport**: Mayer fragt nach weiteren Bereichen mit erheblichen Gefährdungen für Para-Athleten, die eine Änderung der Regularien erfordern.
+- **[1:21:22](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h21m22s)** - **Antwort von Prof. Dr. Hirschmüller zu weiteren Gefährdungsbereichen**: Sie nennt Ski Alpin und Blindenfußball als weitere Risikosportarten und erläutert Maßnahmen wie die Erhöhung der Sitzschlittenhöhe im Para-Eishockey zur Verletzungsprävention.
+- **[1:26:50](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h26m50s)** - **Frage der AfD-Fraktion nach Fällen und internationalem Druck**: Schieske fragt nach ähnlichen Fällen wie bei Topf in anderen Nationen und ob ein größerer Druck der Athleten auf den Weltverband aufgebaut werden kann.
+- **[1:28:16](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h28m16s)** - **Antwort von Lucas Niedenzu (DBS) zu internationalen Fällen**: Es gibt ca. 15 Athleten international, die das Problem haben, hauptsächlich aus China. Der Einfluss auf den Weltverband ist jedoch begrenzt.
+- **[1:29:05](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h29m5s)** - **Nachfrage der AfD-Fraktion an Prof. Dr. Hirschmüller zu Kontakten und Schäden**: Schieske fragt nach Kontakten zu anderen Nationen und ob die täglichen Kopfanschläge im Training bereits zu Schäden führen.
+- **[1:35:19](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h35m19s)** - **Antwort von Prof. Dr. Hirschmüller zu Kontakten und Schäden**: Es gibt internationale Kontakte und eine wachsende Beachtung des Themas Gehirnerschütterungen im Para-Sport. Die wiederkehrenden Kopfanschläge können zu Gehirnschäden führen. Die Einführung von individuellen Basisscreenings wird als sinnvolle Maßnahme genannt.
+- **[1:31:46](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h31m46s)** - **Statement von Lucas Niedenzu (DBS) zu den Maßnahmen des DBS**: Niedenzu bekräftigt die Bemühungen des DBS, auf den Weltverband einzuwirken, und betont, dass man nicht aufgibt.
+- **[1:32:03](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h32m3s)** - **Frage der SPD-Fraktion zur Weigerung des Weltverbandes**: Coße fragt, warum sich der Weltverband weigert, Änderungen herbeizuführen und ob dies auf fehlende Erkenntnis oder bewusste Verweigerung zurückzuführen ist.
+- **[1:32:30](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h32m30s)** - **Antwort von Lucas Niedenzu (DBS) zur Weigerung des Weltverbandes**: Der Weltverband verweist darauf, dass Athleten auch mit der Schulter anschlagen könnten und besteht auf weiteren Studien, obwohl Experten dies für unnötig halten.
+- **[1:33:12](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h33m12s)** - **Zusätzliche Informationen des DBS zu bisherigen Bemühungen**: Niedenzu listet die verschiedenen Ebenen auf, auf denen der DBS bereits aktiv geworden ist, darunter Anschreiben an IPC, World Para Swimming und medizinische Gremien, sowie die Einleitung eigener Studien.
+- **[1:43:48](https://www.youtube.com/watch?v=LgslvTgGtUI&t=1h43m48s)** - **Schlussbemerkungen und Verabschiedung**: Die Vorsitzende bedankt sich bei den Referenten und Gästen. Die Sitzung neigt sich dem Ende zu, und es werden Weihnachtswünsche ausgesprochen.

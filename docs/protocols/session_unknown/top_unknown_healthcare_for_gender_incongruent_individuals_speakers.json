@@ -1,0 +1,77 @@
+{
+  "synthesis": "Die Debatte im Bundestag befasste sich mit der Verbesserung der Gesundheitsversorgung für geschlechtsinkongruente Personen. Die Fraktionen Bündnis 90/Die Grünen und Die Linke forderten einen gesetzlichen Anspruch auf geschlechtsangleichende Maßnahmen und kritisierten die aktuelle Versorgungssituation. Die CDU/CSU hinterfragte den Handlungsbedarf und die wissenschaftliche Evidenz. Die AfD lehnte die Anträge ab und bezeichnete die Behandlungen als Verstümmelung. Die SPD betonte die Begleitung von Jugendlichen und die psychotherapeutische Unterstützung. Außerhalb des Plenums zeigten sich die Abgeordneten, die an der Debatte teilnahmen, weiterhin in ihren politischen Positionen gefestigt. Es gab keine Hinweise auf eine Annäherung der Standpunkte oder auf neue Erkenntnisse, die über die parlamentarische Diskussion hinausgingen.",
+  "sources": [
+    {
+      "name": "Markus Slawik",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Jan Brückner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Alexander van Beek",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Christina Baum",
+      "party": "AfD",
+      "found": true,
+      "statement": "Dr. Christina Baum äußert sich kritisch zu Behandlungen im Zusammenhang mit Geschlechtsinkongruenz und betont die Wichtigkeit von Behandlungsregistern und Langzeitbeobachtungen, während sie 'körpermodifizierende Behandlungen' als Verstümmelung bezeichnet. Sie ist Mitglied im Gesundheitsausschuss und thematisiert in ihren Veröffentlichungen auch die Probleme im Gesundheitssystem allgemein, äußert sich aber nicht explizit zu externen Stellungnahmen zu diesem Thema.",
+      "source_title": "AfD fragt nach gruppenspezifischer Gesundheitsforschung - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1161236",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Nils-Peter Pantazis",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Heike Heitmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Heike Hess",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Anja Zeulner",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

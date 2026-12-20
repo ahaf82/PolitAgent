@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die externen Stellungnahmen der identifizierten Abgeordneten zu Kraftstoffsteuersenkungen spiegeln im Wesentlichen die im Bundestag geäußerten Positionen wider. Die AfD-Vertreter betonen weiterhin die Notwendigkeit einer sofortigen und dauerhaften Senkung der Kraftstoffsteuern und kritisieren die Politik der Regierung, die sie als teuer und autofeindlich erachtet. Die Koalitionsfraktionen von SPD und CDU/CSU lehnen diese Forderungen meist ab und verweisen auf die Haushaltslage, bereits ergriffene, aber befristete Maßnahmen und die Notwendigkeit von Investitionen in die Transformation. Bündnis 90/Die Grünen und Die Linke kritisieren die AfD scharf für ihre Positionen und schlagen alternative Entlastungsmaßnahmen wie eine Übergewinnsteuer vor, um die Bürger zu unterstützen und die Abhängigkeit von fossilen Brennstoffen zu reduzieren.",
+  "sources": [
+    {
+      "name": "Kay Gottschalk",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisierte die hohen Kraftstoffpreise als staatliche \"Wegelagerei\" und forderte eine Senkung der Energiesteuer auf das europäische Minimum, die Abschaffung der CO2-Abgabe und eine Senkung der Mehrwertsteuer auf Kraftstoffe, um die Bürger zu entlasten und die Wirtschaft anzukurbeln.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - AfD-Anträge",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=0m13s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Michael Thews",
+      "party": "SPD",
+      "found": true,
+      "statement": "Erklärte, dass die SPD die hohen Spritpreise beobachtet und bereits zweimal die Energiesteuer gesenkt habe, eine dauerhafte Senkung aber aufgrund der Kosten und der Priorisierung von Infrastrukturmaßnahmen und Transformation nicht vorgesehen sei. Er kritisierte die AfD dafür, Geld von Zukunftsinvestitionen abzuziehen.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - SPD-Position",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=14m27s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Dr. Stefan Korbach",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betonte die Wichtigkeit bezahlbarer Mobilität, erklärte jedoch, dass die AfD-Vorschläge nicht finanzierbar oder umsetzbar seien. Er verwies stattdessen auf bereits ergriffene Maßnahmen und geplante Entlastungen wie die Erhöhung der Entfernungspauschale und einen befristeten Spritpreisdeckel.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - CDU/CSU-Position",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=7m48s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Sascha Müller",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Bezeichnete den Tankrabatt als \"dumme Idee\" und schlug eine Übergewinnsteuer vor, um Krisengewinne der Mineralölkonzerne an die Menschen zurückzugeben. Er kritisierte die AfD als vermeintlichen Retter, deren Politik der Fossilwirtschaft nütze.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - Grüne-Position",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=12m4s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Janine Wissler",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Kritisierte, dass Ölkonzerne Rekordgewinne erwirtschaften und forderte eine Übergewinnsteuer sowie Direktzahlungen an Bürger. Sie lehnte die Fortsetzung des Tankrabatts ab und kritisierte die Prioritäten der AfD im Hinblick auf Kürzungen in Sachsen-Anhalt.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - Die Linke-Position",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=23m26s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Hauke Finger",
+      "party": "AfD",
+      "found": true,
+      "statement": "Entgegnete, dass die AfD einen alternativen Haushalt mit erheblichen Einsparungen vorgelegt habe, der die vorgeschlagenen Kraftstoffsteuersenkungen gegenfinanzieren könne. Er bezeichnete den Spritpreisdeckel als wirkungslos.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - AfD-Antwort",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=32m17s",
+      "platform": "Plenum"
+    },
+    {
+      "name": "Mechthilde Wittmann",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Bezeichnete die AfD-Anträge als inhaltlich leer, nicht finanzierbar und nicht umsetzbar, und kritisierte sie als \"Werbetechnik\" und \"Populismus\". Sie betonte, dass weniger Steuereinnahmen bei immensen Ausgaben nicht riskiert werden könnten.",
+      "source_title": "Steuersenkungen bei Kraftstoffsteuern - CDU/CSU-Kritik",
+      "url": "https://www.youtube.com/watch?v=XDfXZmR-l24&t=26m55s",
+      "platform": "Plenum"
+    }
+  ]
+}
