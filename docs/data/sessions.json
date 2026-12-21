@@ -1,5 +1,44 @@
 [
   {
+    "id": "5QdiLqjVqgI",
+    "title": "118th Session on 12/17/2026. Agenda Item ZP 4 - 9: Law on Residential and Commercial Tenancy",
+    "session": 118,
+    "date": "2026-12-17",
+    "top": "ZP 4 - 9",
+    "topic": "Gesetz zur Wohnraummiete",
+    "summary_path": "protocols/session_118/zp_4_9_law_on_residential_and_commercial_tenancy.md",
+    "documents_path": "protocols/session_118/zp_4_9_law_on_residential_and_commercial_tenancy_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=5QdiLqjVqgI",
+    "processed_at": "2026-12-21T08:02:39.535406"
+  },
+  {
+    "id": "-0CXpUY1Bho",
+    "title": "118th Session on 12/17/2026. Agenda Item 7: Amendment to the Telecommunications Act",
+    "session": 118,
+    "date": "2026-12-17",
+    "top": "7",
+    "topic": "Änderung des Telekommunikationsgesetzes",
+    "summary_path": "protocols/session_118/7_amendment_to_the_telecommunications_act.md",
+    "documents_path": "protocols/session_118/7_amendment_to_the_telecommunications_act_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=-0CXpUY1Bho",
+    "processed_at": "2026-12-21T08:00:53.335433"
+  },
+  {
+    "id": "iIeoxEcf_u8",
+    "title": "118th Session on 12/17/2026. Agenda Item 24: E-mobility promotion, EU Competitiveness Fund",
+    "session": 118,
+    "date": "2026-12-17",
+    "top": "24",
+    "topic": "Förderung der Elektromobilität, EU-Wettbewerbsfähigkeitsfonds",
+    "summary_path": "protocols/session_118/24_e_mobility_promotion_eu_competitiveness_fund.md",
+    "documents_path": "protocols/session_118/24_e_mobility_promotion_eu_competitiveness_fund_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=iIeoxEcf_u8",
+    "processed_at": "2026-12-21T08:01:47.214406"
+  },
+  {
     "id": "zXlEYhjuS78",
     "title": "117th Session on 12/16/2026. Agenda Item 5: Protection of domestic violence victims in family cou...",
     "session": 117,
@@ -5196,6 +5235,45 @@
     "processed_at": "2026-06-03T21:52:15.656031",
     "speakers_path": null,
     "documents_path": "protocols/session_62/12_kernenergie_documents.json"
+  },
+  {
+    "id": "zN4j5135coU",
+    "title": "118th Session of 12/17/2026. Agenda Item ZP 10: Commission of Inquiry on Information and Communic...",
+    "session": 118,
+    "date": "N/A",
+    "top": "ZP",
+    "topic": "Einsetzung einer Enquete-Kommission zur Informations- und Kommunikationsordnung des 21. Jahrhunderts",
+    "summary_path": "protocols/session_118/zp_118th_session_of_12_17_2026_agenda_item_zp_10_comm.md",
+    "documents_path": "protocols/session_118/zp_118th_session_of_12_17_2026_agenda_item_zp_10_comm_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=zN4j5135coU",
+    "processed_at": "2026-12-21T08:03:10.730639"
+  },
+  {
+    "id": "nbEscAmxlgE",
+    "title": "118th Session of 12/17/2026. Agenda Items/Supplementary Items 4 - 9: Residential and Commercial T...",
+    "session": 118,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Wohnraummietrecht: Reform und Neuregelungen",
+    "summary_path": "protocols/session_118/top_unknown_118th_session_of_12_17_2026_agenda_items_supplemen.md",
+    "documents_path": null,
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=nbEscAmxlgE",
+    "processed_at": "2026-12-21T08:01:17.755238"
+  },
+  {
+    "id": "Qae4ETLw3Bg",
+    "title": "118th Session of 12/17/2026. Agenda Item 10: Inquiry Commission on Information and Communication ...",
+    "session": 118,
+    "date": "N/A",
+    "top": "10",
+    "topic": "Einsetzung einer Enquete-Kommission zur Informations- und Kommunikationsordnung des 21. Jahrhunderts",
+    "summary_path": "protocols/session_118/10_118th_session_of_12_17_2026_agenda_item_10_inquiry.md",
+    "documents_path": "protocols/session_118/10_118th_session_of_12_17_2026_agenda_item_10_inquiry_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=Qae4ETLw3Bg",
+    "processed_at": "2026-12-21T08:02:12.027948"
   },
   {
     "id": "xPLiBd7zV1s",
@@ -10431,6 +10509,19 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=5b_YtHiF1cw",
     "processed_at": "2026-12-20T08:02:51.102746"
+  },
+  {
+    "id": "MsdYD1yz9zI",
+    "title": "Economy for the Common Good (ECG) - Potentials and Criticism",
+    "session": 0,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Gemeinwohlökonomie: Potenziale und Kritik",
+    "summary_path": "protocols/session_unknown/top_unknown_economy_for_the_common_good_ecg_potentials_and_cri.md",
+    "documents_path": "protocols/session_unknown/top_unknown_economy_for_the_common_good_ecg_potentials_and_cri_documents.json",
+    "speakers_path": "protocols/session_unknown/top_unknown_economy_for_the_common_good_ecg_potentials_and_cri_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=MsdYD1yz9zI",
+    "processed_at": "2026-12-21T08:00:28.239290"
   },
   {
     "id": "vHNXQug-Frc",

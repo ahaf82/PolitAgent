@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/6807",
+      "title": "Entwurf eines Gesetzes zur Änderung des Rechts der Wohn- und Geschäftsraummiete sowie zur Änderung sozialrechtlicher Regelungen",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F6807&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/9936",
+      "title": "Beschlussempfehlung des Rechtsausschusses (3. Ausschuss) zu dem Gesetzentwurf der Bundesregierung – Drucksache 21/6807 – Entwurf eines Gesetzes zur Änderung des Rechts der Wohn- und Geschäftsraummiete sowie zur Änderung sozialrechtlicher Regelungen",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9936&rows=25",
+      "type": "Beschlussempfehlung"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Der Bundestag hat das Gesetz zur Änderung des Rechts der Wohn- und Geschäftsraummiete sowie zur Änderung sozialrechtlicher Regelungen, basierend auf dem Gesetzentwurf der Bundesregierung (Drucksache 21/6807) und der Beschlussempfehlung des Rechtsausschusses (Drucksache 21/9936), angenommen. Das Gesetz zielt auf Mieterschutz durch Begrenzung von Mietsteigerungen bei Indexmieten, Regulierung möblierten Wohnraums und Kurzzeitvermietungen sowie die Einführung einer Schonfrist bei Zahlungsverzug ab. Die Debatte zeigte unterschiedliche Positionen der Fraktionen bezüglich der Wirksamkeit und des Umfangs der Maßnahmen.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": []
+  }
+}

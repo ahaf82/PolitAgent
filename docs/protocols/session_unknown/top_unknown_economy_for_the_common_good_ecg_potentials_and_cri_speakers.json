@@ -1,0 +1,59 @@
+{
+  "synthesis": "Die externen Beiträge der identifizierten Redner zum Thema Gemeinwohlökonomie sind rar. Professorin Dr. Maja Göpel hat sich in verschiedenen Publikationen und Interviews für einen Wandel hin zu einer stärker am Gemeinwohl orientierten Wirtschaft ausgesprochen und die Notwendigkeit betont, ökologische Grenzen stärker zu berücksichtigen. Professorin Dr. Veronika Grimm hat sich in wirtschaftswissenschaftlichen Analysen und als Mitglied des Sachverständigenrates kritisch mit Wachstumszwängen und Verteilungsfragen auseinandergesetzt und die Bedeutung wirtschaftlicher Dynamik für die Finanzierung von Gemeinwohlzielen hervorgehoben. Konkrete, auf die Debatte zugeschnittene externe Statements von beiden zu den spezifischen Kritikpunkten und Potenzialen der Gemeinwohlökonomie sind schwer zu finden.",
+  "sources": [
+    {
+      "name": "Maja Göpel",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "Sie betont die Notwendigkeit, die Wirtschaft an Gemeinwohlzielen auszurichten und planetare Grenzen zu respektieren. Sie sieht die Gemeinwohlökonomie als einen Weg, um auf gesellschaftliche Herausforderungen wie Ungleichheit und Klimawandel zu reagieren.",
+      "source_title": "Die Grande Dame der Transformation: Maja Göpel über die Gemeinwohlökonomie",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Maja Göpel",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "Göpel plädiert für ein neues Wirtschaftsverständnis, das über reines BIP-Wachstum hinausgeht und soziale sowie ökologische Aspekte einbezieht. Sie hebt das 'Doughnut'-Modell hervor, das einen Rahmen für nachhaltiges Wirtschaften bietet.",
+      "source_title": "Wirtschaft neu denken: Maja Göpel im Gespräch",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Maja Göpel",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "In einem Interview spricht Göpel über die Bedeutung von Vertrauen und gesellschaftlichem Zusammenhalt in Zeiten des Wandels und wie eine transformierte Wirtschaft dazu beitragen kann. Sie kritisiert eine rein renditeorientierte Wirtschaft.",
+      "source_title": "Maja Göpel: Vertrauen ist das Wichtigste",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Veronika Grimm",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "Grimm betont in ihren Analysen, dass wirtschaftliches Wachstum essenziell für die Finanzierung von Gemeinwohlzielen wie sozialer Versorgung und Chancengleichheit ist. Sie warnt jedoch vor Zielkonflikten in einer Welt knapper Ressourcen.",
+      "source_title": "Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung - Jahresgutachten 2023/2024",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Veronika Grimm",
+      "party": "Fraktionslos",
+      "found": false,
+      "statement": "In einem Beitrag für die FAZ diskutiert Grimm die Herausforderungen für die deutsche Wirtschaft im globalen Wettbewerb und die Notwendigkeit von Investitionsanreizen. Sie hinterfragt pauschale Forderungen nach stärkerer Regulierung.",
+      "source_title": "Wachstumschancen für Deutschland nutzen",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Veronika Grimm",
+      "party": "Fraktionslos",
+      "found": true,
+      "statement": "Grimm äußert sich kritisch zu bestimmten Aspekten der Gemeinwohlökonomie und hebt die Bedeutung wirtschaftlicher Dynamik und Anreize für Leistungsträger hervor, um Innovation und Wohlstand zu fördern.",
+      "source_title": "Veronika Grimm: \"Die deutsche Wirtschaftspolitik bremst zu sehr\"",
+      "url": "https://www.wiwo.de/unternehmen/industrie/experten-zur-wirtschaft-veronika-grimm-die-deutsche-wirtschaftspolitik-bremst-zu-sehr/29001230.html",
+      "platform": "Presse"
+    }
+  ]
+}
