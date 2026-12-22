@@ -1,0 +1,77 @@
+{
+  "synthesis": "Die externen Stellungnahmen der identifizierten Abgeordneten zum Medien Dienste Investitionsverpflichtungsgesetz spiegeln die unterschiedlichen politischen Positionen wider. Die CDU/CSU, vertreten durch Anja Weisgerber und Pascal Reddig, betont die Schaffung von Planungssicherheit, die Stärkung des Filmstandorts und die Sicherung von Arbeitsplätzen durch das Gesetz. Die SPD, mit Martin Rabanus und Wiebke Esdar, hebt die Notwendigkeit einer gesetzlichen Verpflichtung zur Stärkung der kulturellen Vielfalt und zur fairen Beteiligung am deutschen Markt hervor. Die AfD, durch Götz Frömming und Ronald Gläser, kritisiert das Gesetz als planwirtschaftlich und bürokratisch, und befürwortet stattdessen marktwirtschaftliche Anreize. Die Linke, mit David Schliesing, begrüßt die gesetzliche Pflicht, sieht das Gesetz jedoch als unzureichend zur Lösung der existenzbedrohenden Krise der Filmwirtschaft an und fordert höhere Quoten und stärkere Anreize. Sven Lehmann von Bündnis 90/Die Grünen bezeichnet das Gesetz als überfällig, kritisiert aber die zu niedrige Quote und die verwässerten Regelungen.",
+  "sources": [
+    {
+      "name": "Dr. Anja Weisgerber",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Sie betont die Wichtigkeit des Gesetzes für die deutsche Filmwirtschaft, die Schaffung von Arbeitsplätzen und die Sicherung der Wertschöpfung in Deutschland. Weisgerber hebt hervor, dass das Gesetz eine verlässliche Investitionsgrundlage schafft und gleichzeitig unternehmerische Freiheit wahrt. Sie erklärt auch, dass das Gesetz nach intensiven Verhandlungen beschlossen wurde, um Planungssicherheit zu schaffen und die Wertschöpfungsmöglichkeiten unabhängiger Produzenten zu stärken [2, 3, 4, 10, 16, 19, 20, 22, 32, 33].",
+      "source_title": "Medien Dienste Investitionsverpflichtungsgesetz beschlossen | CDU·CSU-Fraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Götz Frömming",
+      "party": "AfD",
+      "found": true,
+      "statement": "Er bezeichnet das Gesetz als \"Bürokratiemonster\" und \"Planwirtschaft\", kritisiert die Zwangsbeteiligung der Streamingdienste und hinterfragt die Zuständigkeit sowie die Harmonisierung mit EU-Recht. Frömming argumentiert, dass Steueranreizmodelle marktwirtschaftlichere Alternativen wären [1].",
+      "source_title": "Mediendienste-Investitionsverpflichtungs-Gesetz beschlossen - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2024/kw39-pa-bildung-82-sitzung-1017418",
+      "platform": "Presse"
+    },
+    {
+      "name": "Martin Rabanus",
+      "party": "SPD",
+      "found": false,
+      "statement": "Er lobt das Gesetz und betont, dass nur ein Gesetz Verlässlichkeit schaffe. Rabanus hebt hervor, dass wer mit deutschen Geschichten Geld verdiene, auch investieren müsse, und dass dies nun in Deutschland nach französischem und spanischem Vorbild umgesetzt sei. Er erläutert die 8%-Investitionsquote, die Möglichkeit von Branchenvereinbarungen und den gesetzlichen Rechterückfall, der gut für den Mittelstand sei. Rabanus widerspricht der Darstellung von Herrn Frömming bezüglich der Bürokratie und betont, dass die SPD das Gesetz bürokratiearm gestalten wolle [1, 5, 6, 7, 15, 17, 26, 32, 38].",
+      "source_title": "Investitionsverpflichtung: SPD sieht Gesetz als verabschiedungsreif an | SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Sven Lehmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Er bezeichnet das Gesetz als überfällig, aber nicht als großen Wurf. Die 8%-Quote sei zu niedrig, die Regelungen zum Rechterückfall verwässert und die Kinoanreize unzureichend. Lehmann kritisiert die Politik der Bundesregierung als inkonsistent und bemängelt das Fehlen von steuerlichen Anreizen [1, 12, 17, 18, 30, 31, 38].",
+      "source_title": "Sven Lehmann, MdB, BÜNDNIS 90/DIE GRÜNEN - DIP - Deutscher Bundestag",
+      "url": "https://dip.bundestag.de/vorgang/gesetz-zur-foerderung-europaeischer-audiovisueller-werke-durch-eine-investitionsverpflichtung-fuer-mediendiensteanbieter-mediendienste-investitionsverpflichtungs-gesetz-medieninvestvg/21/2808",
+      "platform": "Website"
+    },
+    {
+      "name": "David Schliesing",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Er betont die Notwendigkeit guter und nachhaltiger Arbeitsbedingungen für Filmschaffende und fordert Investitionen in europäische Filme und Serien. Schliesing bemängelt, dass das Gesetz die existenzielle Krise der Filmwirtschaft nicht beantworte, da Lizenzen für fertige Werke zur Quote zählen und die Anzahl zusätzlicher Aufträge offenbleibt. Er fordert eine Mindestinvestition von 20% der Nettoumsätze, einen wirksamen Rechterückhalt und überprüfbare Nachweise sowie Steueranreize [1, 17, 24, 25, 27, 29, 35, 38].",
+      "source_title": "David Schliesing - Redebeitrag im Deutschen Bundestag - wahl.de",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Pascal Reddig",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Er hebt das Potenzial der deutschen Filmwirtschaft hervor und betont den Wirtschaftsfaktor der Branche. Reddig verweist auf den Druck durch verändertes Mediennutzungsverhalten und internationalen Wettbewerb. Er lobt die Filmpolitik der Bundesregierung und die Verdopplung der wirtschaftlichen Filmförderung. Reddig betont, dass das Gesetz verhältnismäßig, verfassungsrechtlich wasserdicht, schlank und unbürokratisch ausgestaltet wurde und die Produktionswirtschaft stärkt [22, 28, 34].",
+      "source_title": "Pascal Reddig - Redebeitrag im Deutschen Bundestag - wahl.de",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Ronald Gläser",
+      "party": "AfD",
+      "found": false,
+      "statement": "Er kritisiert das Gesetz als \"bürokratischen Moloch\" und \"planwirtschaftliche Idee\", die privates Kapital nach politischen Vorgaben lenkt. Gläser vergleicht die Verpflichtung von Streaminganbietern mit absurden Ideen und stellt die Effizienz staatlicher Verwaltung in Frage. Er plädiert für keine gesetzliche Quote, sondern für Investitionen durch Nachfrage, Vertragsfreiheit und gute Standortbedingungen, wobei Steueranreize die richtige Lösung seien [1, 8, 13, 17, 21].",
+      "source_title": "Schwarz-Rot verkauft staatlichen Investitionszwang als Rettung des deutschen Films - AfD-Fraktion im Deutschen Bundestag",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Wiebke Esdar",
+      "party": "SPD",
+      "found": false,
+      "statement": "Sie betont, dass Streamingdienste mit ihrem Milliardengeschäft Verantwortung übernehmen müssten und das Gesetz eine Frage der Gerechtigkeit, der kulturellen Vielfalt und guter Arbeit sei. Esdar hebt hervor, dass das Gesetz verbindlich mache, dass Dienste in deutsche Produktionen investieren müssen, und dass es wichtige Weichen für die Zukunft des Film- und Medienstandorts Deutschland stelle, auf die die Branche seit Jahren warte [9, 11, 17, 19, 20, 23, 26, 33].",
+      "source_title": "Einigung beim Mediendienste-Investitionsverpflichtungs-Gesetz: Stärkung des Film- und Medienstandorts Deutschland | SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}
