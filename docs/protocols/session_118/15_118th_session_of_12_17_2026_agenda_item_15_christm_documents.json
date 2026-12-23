@@ -1,0 +1,58 @@
+{
+  "documents": [],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Die Debatte zu Weihnachtstraditionen und Sicherheit fand ohne Beschluss statt. Es gab jedoch eine namentliche Abstimmung über einen Gesetzentwurf zur Änderung der Finanzierung von Infrastrukturgesellschaften, der angenommen wurde, sowie eine Abstimmung über eine Beschlussempfehlung des Verkehrsausschusses, die ebenfalls angenommen wurde, und einen abgelehnten Entschließungsantrag der Grünen.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung",
+    "overall_result": {
+      "ja": 363,
+      "nein": 264,
+      "enthaltung": 42,
+      "nicht_abgegeben": 22
+    },
+    "faction_results": [
+      {
+        "faction": "SPD",
+        "ja": 164,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "CDU/CSU",
+        "ja": 103,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 99,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 135,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "FDP",
+        "ja": 64,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 32,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      }
+    ]
+  }
+}
