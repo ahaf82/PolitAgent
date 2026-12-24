@@ -1,0 +1,17 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Gesetzentwurf der Bundesregierung: Entwurf eines Gesetzes zur strafrechtlichen Heranziehung von Umweltschützern und zur Änderung des Zustellungspauschalen- und Gebührengesetzes",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Gesetzentwurf"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Der Gesetzentwurf zur strafrechtlichen Heranziehung von Umweltschützern und zur Änderung von Zustellungspauschalen und Gebühren wurde in zweiter und abschließender Lesung angenommen. Der Entschließungsantrag der Fraktion Bündnis 90/Die Grünen wurde abgelehnt.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": null
+  }
+}

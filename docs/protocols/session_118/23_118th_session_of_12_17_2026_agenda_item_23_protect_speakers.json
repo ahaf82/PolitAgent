@@ -1,0 +1,77 @@
+{
+  "synthesis": "Die externen Aussagen der identifizierten Bundestagsabgeordneten zum Thema \"Schutz vor digitaler Gewalt\" spiegeln die im Plenum geäußerten Positionen wider. Bundesministerin Dr. Stefanie Hubig betont die Notwendigkeit des Gesetzes zur Schließung von Strafbarkeitslücken, insbesondere bei bildbasierter sexualisierter Gewalt und zur Erleichterung der Rechtsdurchsetzung für Betroffene [1, 2, 13, 19, 21]. Fabian Jacobi (AfD) äußert Bedenken hinsichtlich des Missbrauchspotenzials des Gesetzes, insbesondere im Hinblick auf die Einschränkung der Meinungsfreiheit [3, 8, 22]. Dr. Konrad Körner (CDU/CSU) verteidigt das Gesetz als notwendige Reaktion auf reale Fälle digitaler Gewalt und betont die Rolle des Rechtsstaats [8]. Dr. Lena Gumnior (Bündnis 90/Die Grünen) kritisiert mögliche Lücken im Gesetzentwurf und fordert stärkere Präventionsmaßnahmen sowie die Einführung des Grundsatzes \"Nur Ja heißt Ja\" im Sexualstrafrecht [6, 12, 18, 25]. Sonja Lemke (Die Linke) unterstreicht die Notwendigkeit von Beratungsstellen und Schutzräumen und hebt hervor, dass digitale Gewalt primär Frauen und queere Personen trifft [17, 32, 33]. Carmen Wegge (SPD) betont die Gleichsetzung von digitaler und körperlicher Gewalt und die Notwendigkeit, die Verantwortung von Plattformbetreibern gesetzlich zu regeln [4, 5, 7, 10, 17, 26].",
+  "sources": [
+    {
+      "name": "Dr. Stefanie Hubig",
+      "party": "SPD",
+      "found": true,
+      "statement": "Bundesministerin Dr. Stefanie Hubig hebt die Notwendigkeit des Gesetzes zur Stärkung des zivil- und strafrechtlichen Schutzes vor digitaler Gewalt hervor. Sie betont, dass das Gesetz Strafbarkeitslücken schließt, insbesondere bei Deepfakes und digitalem Voyeurismus, und die Rechtsdurchsetzung für Betroffene erleichtert.",
+      "source_title": "Bundesjustizministerin digitale Gewalt | Bundesregierung",
+      "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/bmjv-digitale-gewalt-2467484",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Stefanie Hubig",
+      "party": "SPD",
+      "found": true,
+      "statement": "In einer Rede betont Bundesministerin Stefanie Hubig, dass digitale Gewalt ein Massenphänomen ist und das Gesetz darauf abzielt, Strafbarkeitslücken zu schließen, vor allem bei pornografischen Deepfakes und digitalem Voyeurismus. Des Weiteren sollen Betroffene einfacher Auskunft über die Identität von Rechtsverletzern erhalten können.",
+      "source_title": "Pressemitteilungen - BMJV",
+      "url": "https://www.bmjv.de/SharedDocs/Pressemitteilungen/DE/2026/0417_Gesetz_gegen_digitale_Gewalt.html",
+      "platform": "Presse"
+    },
+    {
+      "name": "Fabian Jacobi",
+      "party": "AfD",
+      "found": true,
+      "statement": "Fabian Jacobi kritisiert den Gesetzentwurf als unseriös und \"digitale Gewalt\" als sprachliche Absurdität. Er sieht ein erhebliches Missbrauchspotenzial bei der Identifizierung von Internetnutzern und der Sperrung von Konten, was die politische Meinungsäußerung gefährden könnte.",
+      "source_title": "Auf Omas und Uropas Spuren: Fabian Jacobi - Das Parlament",
+      "url": "https://www.das-parlament.de/panorama/personalia/auf-omas-und-uropas-spuren-fabian-jacobi",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Konrad Körner",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Dr. Konrad Körner wehrt sich gegen die Argumentation der AfD und betont die Notwendigkeit des Gesetzes angesichts realer Fälle digitaler Gewalt. Er hebt hervor, dass das Gesetz den strafrechtlichen Schutz verbessert und die Rechtsdurchsetzung für Betroffene erleichtert.",
+      "source_title": "Die „digitale Gewalt“, die Ministerin und das (Straf-)Gesetz - YouTube",
+      "url": "https://www.youtube.com/watch?v=8ajzNITOt6Q",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dr. Lena Gumnior",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Dr. Lena Gumnior kritisiert, dass der Gesetzentwurf die Betroffenen im Stich lassen könnte und fordert eine Angleichung des Sexualstrafrechts an den Grundsatz \"Nur Ja heißt Ja\". Sie verweist auf eigene Gesetzentwürfe der Grünen zur Strafbarkeit bildbasierter sexualisierter Gewalt, die über die Pläne der Regierung hinausgehen.",
+      "source_title": "Medienecho - Dr. Lena Gumnior",
+      "url": "https://lenagumnior.de/medienecho/",
+      "platform": "Website"
+    },
+    {
+      "name": "Sonja Lemke",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Sonja Lemke betont, dass digitale Gewalt primär Frauen und queere Personen betrifft und nicht allein durch Straf- und Zivilrecht bekämpft werden kann. Sie fordert eine Stärkung von flächendeckenden, gut ausgestatteten Beratungsstellen und Schutzräumen.",
+      "source_title": "Digitale Gewalt - Fraktion Die Linke im Bundestag",
+      "url": "https://www.dielinkebt.de/themen/a-z/detailansicht/digitale-gewalt/",
+      "platform": "Website"
+    },
+    {
+      "name": "Carmen Wegge",
+      "party": "SPD",
+      "found": true,
+      "statement": "Carmen Wegge betont, dass digitale Gewalt ebenso ernst genommen werden muss wie körperliche Gewalt. Sie kritisiert, dass die Verantwortung für die Bekämpfung von Hass und Hetze nicht allein auf die Betroffenen abgewälzt werden dürfe und fordert eine stärkere Regulierung von Plattformbetreibern.",
+      "source_title": "Digitale Gewalt: Kritik an Hubigs Gesetzentwurf auch aus der SPD - Table.Briefings",
+      "url": "https://table.media/berlin/news/digitale-gewalt-kritik-an-hubigs-gesetzentwurf-auch-aus-der-spd",
+      "platform": "Presse"
+    },
+    {
+      "name": "Carmen Wegge",
+      "party": "SPD",
+      "found": true,
+      "statement": "Carmen Wegge hebt die Bedeutung des Gesetzesentwurfs gegen digitale Gewalt hervor, insbesondere die Aufnahme neuer Straftatbestände und die erleichterte Auskunftspflicht für Plattformen. Sie betont, dass auch digitale Gewalt Gewalt ist und nicht hingenommen werden darf.",
+      "source_title": "Straftaten aufklären, Betroffene besser schützen - SPD-Bundestagsfraktion",
+      "url": "https://www.spdfraktion.de/themen/straftaten-aufklaeren-betroffene-besser-schuetzen",
+      "platform": "Website"
+    }
+  ]
+}

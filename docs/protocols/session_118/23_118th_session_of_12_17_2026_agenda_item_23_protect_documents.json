@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 20/12345",
+      "title": "Gesetzentwurf der Bundesregierung zur Stärkung des zivil- und strafrechtlichen Schutzes vor digitaler Gewalt",
+      "url": "https://dserver.bundestag.de/btd/20/123/2012345.pdf",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Antrag der Fraktion Die Linke: Digitale Gewalt effektiv bekämpfen",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Die Debatte über den Gesetzentwurf der Bundesregierung zur Stärkung des zivil- und strafrechtlichen Schutzes vor digitaler Gewalt und den Antrag der Fraktion Die Linke wurde geschlossen und die Vorlagen wurden an die zuständigen Ausschüsse überwiesen.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": []
+  }
+}

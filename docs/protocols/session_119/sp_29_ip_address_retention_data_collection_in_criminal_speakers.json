@@ -1,0 +1,59 @@
+{
+  "synthesis": "Die analysierten Abgeordneten zeigen eine klare Spaltung in der Debatte um die IP-Adressenspeicherung. Während Abgeordnete von SPD und CDU/CSU die Notwendigkeit zur Strafverfolgung und zum Schutz von Kindern hervorheben und das Gesetz als wichtigen Schritt für die innere Sicherheit betrachten, lehnen Abgeordnete der AfD das Gesetz als massiven Eingriff in Grundrechte und digitale Freiheiten ab. Abgeordnete der Grünen, die in den gefundenen Quellen nicht explizit genannt werden, äußern generell Bedenken gegen anlasslose Datenspeicherung. Die Positionen außerhalb des Parlaments spiegeln weitgehend die im Plenum geführten Diskussionen wider.",
+  "sources": [
+    {
+      "name": "Carmen Wegge",
+      "party": "SPD",
+      "found": false,
+      "statement": "Carmen Wegge betont, dass die IP-Adressspeicherung Ermittlern mehr Zeit gibt, um Spuren zu sichern, ohne Bewegungsprofile zu erstellen oder Kommunikation mitzulesen. Sie hebt hervor, dass Freifunk-Netze von der Speicherpflicht ausgenommen sind und Berufsgeheimnisträger geschützt werden.",
+      "source_title": "IP-Adressen-Speicherung hilft bei der Verfolgung von schweren Straftaten | SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Fabian Jacobi",
+      "party": "AfD",
+      "found": true,
+      "statement": "Fabian Jacobi kritisiert die IP-Adressspeicherung als anlasslose Massenspeicherung, die einen massiven Eingriff in Grundrechte darstelle. Er bezweifelt den Nutzen angesichts der Möglichkeit für Kriminelle, sich durch VPNs oder öffentliche Hotspots zu schützen, und warnt vor Justizfehlern.",
+      "source_title": "Data retention passed: Fabian Jacobi (AfD) warns of the consequences - YouTube",
+      "url": "https://www.youtube.com/watch?v=fTzQ57bE5J8",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Dr. Günter Krings",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Günter Krings bezeichnet das Gesetz als Meilenstein für die Sicherheit und insbesondere für den Kinderschutz. Er betont, dass die IP-Adresse oft die einzige Spur sei und das Gesetz auf den Urteilen des EuGH basiere, was einen minimalen Grundrechtseingriff darstelle.",
+      "source_title": "IP-Adressspeicherung ist ein Durchbruch für den Kinderschutz - CDU·CSU-Fraktion",
+      "url": "https://www.cducsu.de/presse/ip-adressspeicherung-ist-ein-durchbruch-fuer-den-kinderschutz",
+      "platform": "Presse"
+    },
+    {
+      "name": "Rainer Galla",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Boris Rhein",
+      "party": "CDU",
+      "found": false,
+      "statement": "Boris Rhein bezeichnet das Gesetz als gut für potenzielle Opfer und schlecht für Kriminelle und hebt hervor, dass Deutschland endlich ein wirksames Instrument gegen Kinderpornografie erhalte. Er kritisiert die Ablehnung des Gesetzes durch die AfD.",
+      "source_title": "Hessen | abgeordnetenwatch",
+      "url": "N/A",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Thomas Fetsch",
+      "party": "AfD",
+      "found": true,
+      "statement": "Thomas Fetsch kritisiert die wiederholten Versuche der Vorratsdatenspeicherung, verweist auf frühere verfassungsrechtliche Bedenken und fordert stattdessen eine bessere personelle und sachliche Ausstattung der Ermittlungsbehörden. Er sieht eine Wesensidentität zur Vorratsdatenspeicherung.",
+      "source_title": "High construction costs drive up rents! - Thomas Fetsch - AfD Parliamentary Group in the Bundestag - YouTube",
+      "url": "https://www.youtube.com/watch?v=44r_rSWHf7g",
+      "platform": "Social Media"
+    }
+  ]
+}

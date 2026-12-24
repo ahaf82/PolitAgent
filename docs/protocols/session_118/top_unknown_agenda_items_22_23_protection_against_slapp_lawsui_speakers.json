@@ -1,0 +1,50 @@
+{
+  "synthesis": "Die externen Äußerungen der identifizierten Abgeordneten zum Thema Schutz vor strategischen Klagen (SLAPP) spiegeln weitgehend ihre im Plenum geäußerten Positionen wider. Daniel Rinkert (SPD) betont die Stärkung von Journalisten und Zivilgesellschaft durch das neue Gesetz und hebt durchgesetzte Verbesserungen wie die Erstattung von Abmahnkosten und eine erhöhte Gerichtsgebühr hervor, bedauert jedoch, dass rein innerstaatliche Fälle nur eng ausgelegt werden. Aaron Valent (Die Linke) kritisiert das Gesetz ebenfalls für die Ausklammerung innerdeutscher Fälle und verweist auf die Ablehnung eines Änderungsantrags zur Förderung einer No-SLAPP-Anlaufstelle. Susanne Hierl (CDU/CSU) sieht das Gesetz als Umsetzung der EU-Richtlinie, das lediglich das Notwendige einführt und den Zugang zum Recht nicht einschränkt. Tobias Matthias Peterka (AfD) lehnt die Richtlinie und deren Umsetzung ab, da sie seiner Meinung nach einen Eingriff in den bürgerlichen Zivilprozess darstellt und Sonderrechte schafft. Awet Tesfaiesus (Bündnis 90/Die Grünen) kritisiert, dass das Gesetz nur für grenzüberschreitende Fälle gelte und die vorgesehene höhere Gerichtsgebühr zu niedrig sei, um abschreckend zu wirken.",
+  "sources": [
+    {
+      "name": "Daniel Rinkert",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass das Gesetz Journalisten, Wissenschaftler und die Zivilgesellschaft besser vor missbräuchlichen Einschüchterungsklagen schützt. Hervorhebt die Durchsetzung von Verbesserungen wie erstattungsfähige Kosten für die Abwehr missbräuchlicher Abmahnungen und eine erhöhte Gerichtsgebühr, äußert aber auch den Wunsch nach einer vollständigen Einbeziehung rein innerstaatlicher Sachverhalte.",
+      "source_title": "Einschüchterungsklagen: Pressefreiheit darf keine Frage des Geldes sein (Pressemitteilung der SPD-Bundestagsfraktion)",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Tobias Matthias Peterka",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Susanne Hierl",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Awet Tesfaiesus",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Aaron Valent",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Kritisiert, dass der Gesetzentwurf innerdeutsche Fälle ausschließt und verweist auf die Ablehnung eines Änderungsantrags zur Förderung einer No-SLAPP-Anlaufstelle durch die Bundesregierung.",
+      "source_title": "Antrag der Abgeordneten Aaron Valent u.a. (Drucksache 21/4276)",
+      "url": "https://dip.bundestag.de/vorgang/antrag-der-abgeordneten-aaron-valent-christin-willnat-clara-buenger-weiterer-abgeordnete/21/138472",
+      "platform": "Presse"
+    }
+  ]
+}

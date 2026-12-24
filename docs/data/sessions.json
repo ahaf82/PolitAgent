@@ -1,5 +1,18 @@
 [
   {
+    "id": "qtmc10czd2Q",
+    "title": "119th Session on 12/18/2026. Agenda Item SP 29: IP Address Retention, Data Collection in Criminal...",
+    "session": 119,
+    "date": "2026-12-18",
+    "top": "SP 29",
+    "topic": "Einführung einer IP-Adressspeicherung und Stärkung von Datenerhebungsbefugnissen im Strafverfahren",
+    "summary_path": "protocols/session_119/sp_29_ip_address_retention_data_collection_in_criminal.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_119/sp_29_ip_address_retention_data_collection_in_criminal_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=qtmc10czd2Q",
+    "processed_at": "2026-12-24T08:02:51.154222"
+  },
+  {
     "id": "5QdiLqjVqgI",
     "title": "118th Session on 12/17/2026. Agenda Item ZP 4 - 9: Law on Residential and Commercial Tenancy",
     "session": 118,
@@ -5315,6 +5328,19 @@
     "processed_at": "2026-12-23T08:02:53.054555"
   },
   {
+    "id": "vpWX7w2lgRo",
+    "title": "118th Session on 12/17/2026. Agenda Items 22, 23: Protection Against SLAPP Lawsuits",
+    "session": 118,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Schutz vor strategischen Klagen zur Verhinderung öffentlicher Beteiligung",
+    "summary_path": "protocols/session_118/top_unknown_agenda_items_22_23_protection_against_slapp_lawsui.md",
+    "documents_path": null,
+    "speakers_path": "protocols/session_118/top_unknown_agenda_items_22_23_protection_against_slapp_lawsui_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=vpWX7w2lgRo",
+    "processed_at": "2026-12-24T08:01:30.796164"
+  },
+  {
     "id": "CIWUj39i9Q8",
     "title": "118th Session from 12/17/2026. Agenda Item 7: Amendment to the Telecommunications Act",
     "session": 118,
@@ -5341,6 +5367,32 @@
     "processed_at": "2026-12-22T08:00:51.228407"
   },
   {
+    "id": "FAugaUNiiU4",
+    "title": "118th Session of 12/17/2026. Agenda Item 24: Criminal Protection of the Environment",
+    "session": 118,
+    "date": "N/A",
+    "top": "24",
+    "topic": "Strafrechtlicher Schutz der Umwelt und Änderung von Zustellungspauschalen und Gebühren",
+    "summary_path": "protocols/session_118/24_118th_session_of_12_17_2026_agenda_item_24_crimina.md",
+    "documents_path": "protocols/session_118/24_118th_session_of_12_17_2026_agenda_item_24_crimina_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=FAugaUNiiU4",
+    "processed_at": "2026-12-24T08:02:27.789728"
+  },
+  {
+    "id": "uxMs-R5i7No",
+    "title": "118th Session of 12/17/2026. Agenda Item 23: Protection Against Digital Violence",
+    "session": 118,
+    "date": "N/A",
+    "top": "23",
+    "topic": "Schutz vor digitaler Gewalt",
+    "summary_path": "protocols/session_118/23_118th_session_of_12_17_2026_agenda_item_23_protect.md",
+    "documents_path": "protocols/session_118/23_118th_session_of_12_17_2026_agenda_item_23_protect_documents.json",
+    "speakers_path": "protocols/session_118/23_118th_session_of_12_17_2026_agenda_item_23_protect_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=uxMs-R5i7No",
+    "processed_at": "2026-12-24T08:00:37.225031"
+  },
+  {
     "id": "2lc2SUzcvYA",
     "title": "118th Session of 12/17/2026. Agenda Item 21: Reviewing the Scientific Quality of Fields of Study",
     "session": 118,
@@ -5352,6 +5404,19 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=2lc2SUzcvYA",
     "processed_at": "2026-12-23T08:03:16.082169"
+  },
+  {
+    "id": "gl8GcKhXn18",
+    "title": "118th Session of 12/17/2026. Agenda Item 20: Inter-company vocational training for school leavers",
+    "session": 118,
+    "date": "N/A",
+    "top": "20",
+    "topic": "Berufliche Ausbildung zwischen Unternehmen und Schulabgängern: Eine Debatte über den Übergangsbereich",
+    "summary_path": "protocols/session_118/20_118th_session_of_12_17_2026_agenda_item_20_inter_c.md",
+    "documents_path": "protocols/session_118/20_118th_session_of_12_17_2026_agenda_item_20_inter_c_documents.json",
+    "speakers_path": "protocols/session_118/20_118th_session_of_12_17_2026_agenda_item_20_inter_c_speakers.json",
+    "youtube_url": "https://www.youtube.com/watch?v=gl8GcKhXn18",
+    "processed_at": "2026-12-24T08:01:09.434672"
   },
   {
     "id": "2G9EAdzrqgY",
@@ -5378,6 +5443,19 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=CBzvC3D1BP4",
     "processed_at": "2026-12-23T08:02:07.533643"
+  },
+  {
+    "id": "XOjv5Zzn_ro",
+    "title": "118th Session from 12/17/2026. Agenda Item 16: Replacing the Waste Shipment Act",
+    "session": 118,
+    "date": "N/A",
+    "top": "16",
+    "topic": "Ersatz des Abfallverbringungsgesetzes",
+    "summary_path": "protocols/session_118/16_118th_session_from_12_17_2026_agenda_item_16_repla.md",
+    "documents_path": null,
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=XOjv5Zzn_ro",
+    "processed_at": "2026-12-24T08:02:08.859595"
   },
   {
     "id": "gDNdXYEdBaI",
@@ -5417,6 +5495,19 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=HixmvsBhei4",
     "processed_at": "2026-12-23T08:00:59.097969"
+  },
+  {
+    "id": "xvVLvy7ddPY",
+    "title": "118th Session of December 17, 2026. Agenda Item 12: Reserve Strengthening Act",
+    "session": 118,
+    "date": "N/A",
+    "top": "12",
+    "topic": "Stärkung der Reserve",
+    "summary_path": "protocols/session_118/12_118th_session_of_december_17_2026_agenda_item_12_r.md",
+    "documents_path": "protocols/session_118/12_118th_session_of_december_17_2026_agenda_item_12_r_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=xvVLvy7ddPY",
+    "processed_at": "2026-12-24T08:01:49.961479"
   },
   {
     "id": "YTGWq7u4qeo",

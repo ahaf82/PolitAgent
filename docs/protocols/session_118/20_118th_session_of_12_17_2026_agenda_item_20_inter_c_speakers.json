@@ -1,0 +1,59 @@
+{
+  "synthesis": "Die analysierten externen Äußerungen der Abgeordneten spiegeln die Positionen wider, die sie im Plenum zur Beruflichen Ausbildung vertreten haben. Die AfD-Abgeordnete Gerrit Huy kritisiert die Ausbildungslücke und die Vernachlässigung von Ausbildungsberufen, während die CDU-Abgeordneten Nora Seitz und Dr. Markus Reichel auf die Wichtigkeit individueller Förderung und die Unterstützung von KMUs setzen. Sylvia Rietenberg (Grüne) und Jens Peick (SPD) betonen die bestehenden Förderinstrumente und die Notwendigkeit einer starken dualen Ausbildung. Pascal Meiser (Die Linke) hebt die hohe Zahl junger Menschen ohne Ausbildungsplatz hervor und fordert Investitionen in die Bildung.",
+  "sources": [
+    {
+      "name": "Gerrit Huy",
+      "party": "AfD",
+      "found": true,
+      "statement": "Gerrit Huy kritisiert die aktuellen Zahlen zum Ausbildungsmarkt als dramatisch und betont, dass viele Ausbildungsstellen unbesetzt bleiben. Sie bemängelt eine verfehlte Schulpolitik, die ein Studium über Ausbildungsberufe stellt, und fordert eine Umkehr in der Bildungspolitik.",
+      "source_title": "Dramatische Ausbildungslücke gefährdet Fachkräftenachwuchs",
+      "url": "https://afdbundestag.de/gerrit-huy-dramatische-ausbildungsluecke-gefaehrdet-fachkraeftenachwuchs/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Nora Seitz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Nora Seitz betont die Gleichwertigkeit von Studium und Ausbildung und setzt sich dafür ein, dass beide Wege gleichwertig gefördert werden. Sie möchte junge Menschen durch einen einfachen Übergang in den Beruf bestmöglich unterstützen.",
+      "source_title": "Bildung Und Beruf vereinen",
+      "url": "https://nora-seitz-bundestag.de/",
+      "platform": "Website"
+    },
+    {
+      "name": "Sylvia Rietenberg",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Sylvia Rietenberg bringt ihre Erfahrungen aus der Sozialarbeit in die Bundespolitik ein und möchte die in Münster begonnenen Schwerpunkte Sozial- und Wohnungspolitik fortsetzen. Sie betont die Wichtigkeit der Berufsausbildung und der Schaffung guter Chancen für junge Menschen.",
+      "source_title": "Sylvia Rietenberg MdB Über mich",
+      "url": "https://sylvia-rietenberg.de/ueber-mich/",
+      "platform": "Website"
+    },
+    {
+      "name": "Jens Peick",
+      "party": "SPD",
+      "found": true,
+      "statement": "Jens Peick betont die Bedeutung der Stärkung der dualen Berufsausbildung und unterstützt Modelle wie die Ausbildungsumlage zur Schaffung von Anreizen für betriebliche Ausbildung. Er verweist auf bereits ergriffene Maßnahmen wie die Ausbildungsgarantie und eine höhere Mindestausbildungsvergütung.",
+      "source_title": "Jens Peick MdB - NRWSPD",
+      "url": "https://www.nrwspd.de/personen/jens-peick/",
+      "platform": "Website"
+    },
+    {
+      "name": "Pascal Meiser",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Pascal Meiser kritisiert die hohe Zahl junger Menschen ohne Ausbildungsplatz und fordert mehr Investitionen in schulische Bildung sowie eine bessere Begleitung beim Übergang in die Berufswelt. Er spricht sich für eine Ausbildungsplatzumlage zur solidarischen Finanzierung der Ausbildung aus.",
+      "source_title": "Pascal Meiser - Profil bei abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/pascal-meiser",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Dr. Markus Reichel",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Dr. Markus Reichel betont die Notwendigkeit, jeden Jugendlichen individuell zu betrachten und sich auf die betriebliche Ausbildung, insbesondere in kleinen und mittleren Unternehmen, zu konzentrieren. Er fordert Entlastungen für Unternehmen und betont die Bedeutung von Bürokratieabbau.",
+      "source_title": "Der Markus - Dr. Markus Reichel, MdB",
+      "url": "https://www.markus-reichel.de/vita",
+      "platform": "Website"
+    }
+  ]
+}
