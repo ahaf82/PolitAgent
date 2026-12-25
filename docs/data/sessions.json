@@ -13,6 +13,32 @@
     "processed_at": "2026-12-24T08:02:51.154222"
   },
   {
+    "id": "zP9NjZlb8Vw",
+    "title": "119th Session on 12/18/2026. Agenda Item 32: Federal Victims' Commissioner Act",
+    "session": 119,
+    "date": "2026-12-18",
+    "top": "32",
+    "topic": "Gesetz über eine Beauftragte oder einen Beauftragten der Bundesregierung für die Anliegen von Betroffenen von terroristischen Straftaten im Inland",
+    "summary_path": "protocols/session_119/32_federal_victims_commissioner_act.md",
+    "documents_path": null,
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=zP9NjZlb8Vw",
+    "processed_at": "2026-12-25T08:04:44.040791"
+  },
+  {
+    "id": "efh2_AhWrPk",
+    "title": "119th Session on 12/18/2026. Agenda Item 14: Medical Registries",
+    "session": 119,
+    "date": "2026-12-18",
+    "top": "14",
+    "topic": "Medizinische Register",
+    "summary_path": "protocols/session_119/14_medical_registries.md",
+    "documents_path": "protocols/session_119/14_medical_registries_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=efh2_AhWrPk",
+    "processed_at": "2026-12-25T08:04:06.190801"
+  },
+  {
     "id": "5QdiLqjVqgI",
     "title": "118th Session on 12/17/2026. Agenda Item ZP 4 - 9: Law on Residential and Commercial Tenancy",
     "session": 118,
@@ -63,6 +89,19 @@
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=oywFQv5YSt0",
     "processed_at": "2026-12-22T08:01:54.836335"
+  },
+  {
+    "id": "KQOyatT7VwE",
+    "title": "118th Session on 12/17/2026. Agenda Item 10: 20 Years of the UN Convention on the Rights of Perso...",
+    "session": 118,
+    "date": "2026-12-17",
+    "top": "10",
+    "topic": "20 Jahre UN-Behindertenrechtskonvention – Inklusion bleibt kontinuierliche Aufgabe",
+    "summary_path": "protocols/session_118/10_20_years_of_the_un_convention_on_the_rights_of_per.md",
+    "documents_path": "protocols/session_118/10_20_years_of_the_un_convention_on_the_rights_of_per_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=KQOyatT7VwE",
+    "processed_at": "2026-12-25T08:01:37.353861"
   },
   {
     "id": "zXlEYhjuS78",
@@ -5261,6 +5300,45 @@
     "processed_at": "2026-06-03T21:52:15.656031",
     "speakers_path": null,
     "documents_path": "protocols/session_62/12_kernenergie_documents.json"
+  },
+  {
+    "id": "GOEeBsTHr0U",
+    "title": "119th Session on 12/18/2026. Agenda Items 22, Additional Item 30: Pension Policy",
+    "session": 119,
+    "date": "N/A",
+    "top": "N/A",
+    "topic": "Rentenpolitik",
+    "summary_path": "protocols/session_119/top_unknown_agenda_items_22_additional_item_30_pension_policy.md",
+    "documents_path": "protocols/session_119/top_unknown_agenda_items_22_additional_item_30_pension_policy_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=GOEeBsTHr0U",
+    "processed_at": "2026-12-25T08:01:13.852996"
+  },
+  {
+    "id": "48KNZolpE5I",
+    "title": "119th Session, 12/18/2026. Agenda Item 31, Agenda Item 27a: Fireworks Ban, Local Rules for Privat...",
+    "session": 119,
+    "date": "N/A",
+    "top": "31,",
+    "topic": "Böllerstopp jetzt – Für ein friedliches und farbenfrohes Silvester für alle / Lokale Regeln für privates Feuerwerk",
+    "summary_path": "protocols/session_119/31_119th_session_12_18_2026_agenda_item_31_agenda_ite.md",
+    "documents_path": "protocols/session_119/31_119th_session_12_18_2026_agenda_item_31_agenda_ite_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=48KNZolpE5I",
+    "processed_at": "2026-12-25T08:04:24.817258"
+  },
+  {
+    "id": "I_zbxDlaQns",
+    "title": "119th Session of 12/18/2026. Agenda Item 22, Supplementary Item 30: Pension Policy",
+    "session": 119,
+    "date": "N/A",
+    "top": "22,",
+    "topic": "Reform der Rentenpolitik: Kapitalrente und die Zukunft der Altersvorsorge",
+    "summary_path": "protocols/session_119/22_119th_session_of_12_18_2026_agenda_item_22_supplem.md",
+    "documents_path": "protocols/session_119/22_119th_session_of_12_18_2026_agenda_item_22_supplem_documents.json",
+    "speakers_path": null,
+    "youtube_url": "https://www.youtube.com/watch?v=I_zbxDlaQns",
+    "processed_at": "2026-12-25T08:03:42.750938"
   },
   {
     "id": "zN4j5135coU",

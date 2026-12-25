@@ -1,0 +1,83 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/5922",
+      "title": "Gesetzentwurf der Bundesregierung: Entwurf eines Gesetzes zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F5922&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/9932",
+      "title": "Beschlussempfehlung und Bericht des Ausschusses für Gesundheit (12. Ausschuss)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9932&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/1749",
+      "title": "Antrag der Abgeordneten Martin Sichert, Dr. Christina Baum, Carina Schießl, weiterer Abgeordneter und der Fraktion der AfD: Einrichtung eines nationalen Mortalitätsregisters für Forschungszwecke",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F1749&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 21/2229",
+      "title": "Antrag der Abgeordneten Martin Sichert, Dr. Christina Baum, Carina Schießl, weiterer Abgeordneter und der Fraktion der AfD: Rohdaten klinischer Prüfungen von Arzneimitteln offenlegen",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F2229&rows=25",
+      "type": "Antrag"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Gesetzentwurf zur Stärkung von Medizinregistern und zur Verbesserung der Medizinregisterdatennutzung wurde in namentlicher Abstimmung angenommen. Anträge der AfD-Fraktion zur Einrichtung eines nationalen Mortalitätsregisters und zur Offenlegung von Rohdaten klinischer Prüfungen wurden abgelehnt.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?id=647592",
+    "overall_result": {
+      "ja": 373,
+      "nein": 178,
+      "enthaltung": 0,
+      "nicht_abgegeben": 79
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 191,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 17
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 124,
+        "enthaltung": 0,
+        "nicht_abgegeben": 26
+      },
+      {
+        "faction": "SPD",
+        "ja": 110,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 10
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 71,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 14
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 53,
+        "enthaltung": 0,
+        "nicht_abgegeben": 11
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 1,
+        "nein": 1,
+        "enthaltung": 0,
+        "nicht_abgegeben": 1
+      }
+    ]
+  }
+}

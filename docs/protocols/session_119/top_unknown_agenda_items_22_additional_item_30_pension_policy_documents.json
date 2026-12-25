@@ -1,0 +1,15 @@
+{
+  "documents": [],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Die Debatte drehte sich um Rentenpolitik, insbesondere um die Einführung einer Kapitalrente, die Anpassung des Renteneintrittsalters und die Bekämpfung von Altersarmut. Es gab eine namentliche Abstimmung über die Vorlage.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?date=2026-12-18&session=119",
+    "overall_result": {
+      "ja": null,
+      "nein": null,
+      "enthaltung": null,
+      "nicht_abgegeben": null
+    },
+    "faction_results": []
+  }
+}
