@@ -1,0 +1,58 @@
+{
+  "documents": [],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Am 18. Dezember 2026 fanden im Deutschen Bundestag mehrere namentliche Abstimmungen statt. Die Debatte zur \"Befragung der Bundesregierung\" ist als Format der parlamentarischen Kontrolle zu sehen. Es gab Abstimmungen über Anträge zur Rentenpolitik und zur Stärkung von Medizinregistern. Das Protokoll der \"Befragung der Bundesregierung\" selbst liefert keine direkten Abstimmungsergebnisse zu diesem spezifischen Thema, jedoch zeigt die allgemeine Sitzungsübersicht, dass Abstimmungen stattfanden.",
+    "official_voting_url": "https://www.bundestag.de/parlament/plenum/abstimmung/liste/2026",
+    "overall_result": {
+      "ja": 373,
+      "nein": 178,
+      "enthaltung": 0,
+      "nicht_abgegeben": 79
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 191,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 17
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 124,
+        "enthaltung": 0,
+        "nicht_abgegeben": 26
+      },
+      {
+        "faction": "SPD",
+        "ja": 110,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 10
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 71,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 14
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 53,
+        "enthaltung": 0,
+        "nicht_abgegeben": 11
+      },
+      {
+        "faction": "fraktionslos",
+        "ja": 1,
+        "nein": 1,
+        "enthaltung": 0,
+        "nicht_abgegeben": 1
+      }
+    ]
+  }
+}

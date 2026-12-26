@@ -1,0 +1,122 @@
+{
+  "synthesis": "Die Debatte im Deutschen Bundestag über die IP-Adressenspeicherung und Datenerhebung im Strafverfahren offenbarte deutliche Positionen zwischen den Regierungsparteien und der Opposition. Während die Koalition aus SPD und CDU/CSU die Neuregelung als notwendiges Instrument zur Kriminalitätsbekämpfung und zum Schutz von Opfern, insbesondere von Kindern, darstellte, kritisierten die Oppositionsparteien (AfD, Grüne, Die Linke) erhebliche Eingriffe in Grundrechte und ein hohes Missbrauchspotenzial. Externe Aussagen der beteiligten Abgeordneten spiegeln diese Haltungen wider, wobei Befürworter die IP-Adressspeicherung als „Meilenstein“ für die Sicherheit bezeichnen und als Möglichkeit, Tätern die „Tarnkappen wegzunehmen“, während Gegner von „anlassloser Massenspeicherung“ und einem „Überwachungseifer“ sprechen.",
+  "sources": [
+    {
+      "name": "Carmen Wegge",
+      "party": "SPD",
+      "found": true,
+      "statement": "Vertritt die Position, dass die IP-Adressspeicherung Ermittlern mehr Zeit gibt, Spuren zu sichern, ohne Bewegungsprofile zu erstellen oder Kommunikation zu lesen. Sie hebt den Schutz von Freifunk-Netzen und das Verwertungsverbot für Berufsgeheimnisträger hervor.",
+      "source_title": "Einführung einer IP-Adressspeicherung beschlossen - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-977794",
+      "platform": "Presse"
+    },
+    {
+      "name": "Fabian Jacobi",
+      "party": "AfD",
+      "found": false,
+      "statement": "Kritisiert die anlasslose Massenspeicherung als massiven Eingriff in Grundrechte, dessen Nutzen den Eingriff nicht rechtfertigt. Er argumentiert, dass Kriminelle sich durch einfache Mittel der Speicherung entziehen können und dies zu Justizfehlern führen kann.",
+      "source_title": "Bundestag beschließt Speicherung von IP-Adressen - Die Tagespost",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Günter Krings",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Bezeichnet das Gesetz als Meilenstein für die Sicherheit und den Schutz von Kindern, da die IP-Adresse oft die einzige Spur sei, um Täter bei schweren Sexualstraftaten zu finden. Er betont, dass es sich um einen maßvollen Eingriff handelt.",
+      "source_title": "IP-Adressspeicherung ist ein Durchbruch für den Kinderschutz | Dr. Günter Krings",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Lukas Benner",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Betont, dass der Staat seine Notwendigkeit zur Datenspeicherung nicht ausreichend erkläre und die dreimonatige Speicherfrist als willkürlich in Frage stellt. Er schlägt ein gezieltes \"Quick Freeze\"-Verfahren vor.",
+      "source_title": "Kontroverse um eine Mindestspeicherung von IP-Adressen - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2024/kw05-de-finanzen-bundesrechnungshof-977694",
+      "platform": "Presse"
+    },
+    {
+      "name": "Luke Hoß",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Lehnt die anlasslose Massenspeicherung entschieden ab, da sie ein immenses Missbrauchspotenzial berge und nicht zu mehr Sicherheit führe. Er plädiert für Prävention und Beratungsstellen anstelle von Überwachungsbefugnissen.",
+      "source_title": "Linken-Rechtspolitiker Hoß lehnt IP-Speicherung als „Überwachungseifer“ mit Missbrauchspotenzial ab | LOBBYALARM",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Stefanie Hubig",
+      "party": "SPD",
+      "found": false,
+      "statement": "Erklärt, dass der Gesetzentwurf den 20-jährigen Streit beende und eine Lösung biete, die Sicherheit, Freiheit und das Grundgesetz in Einklang bringe. Sie betont, dass es um die Aufklärung massiver Verbrechen gehe und die IP-Adresse oft die einzige Spur sei.",
+      "source_title": "Bundesjustizministerin zur IP-Adressspeicherung | Bundesregierung",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Rainer Galla",
+      "party": "AfD",
+      "found": false,
+      "statement": "Beschreibt den Gesetzentwurf als tiefen Eingriff in die digitale Grundrechtsordnung mit gravierenden Risiken für Bürgerrechte. Er kritisiert, dass Sicherungsanordnungen ohne Richtervorbehalt erfolgen und es keine Benachrichtigungspflicht für Betroffene gebe.",
+      "source_title": "Bundestag beschließt Speicherung von IP-Adressen - Die Tagespost",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Alexander Dobrindt",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "Beschreibt den Gesetzentwurf als Mittel, um Licht in digitale Schattenräume zu bringen und Täter zu erkennen. Er betont, dass das Gesetz die Freiheit der Kinder und Frauen verteidige, indem es Kriminellen die Tarnkappen wegnehme.",
+      "source_title": "Bundesinnenminister zur IP-Adressspeicherung | Bundesregierung",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Helge Limburg",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Kritisiert, dass die Koalition einen falschen \"Gamechanger\" gegen Kriminalität im Internet präsentiere, der nur Enttäuschung bringen werde. Er bemängelt, dass die dreimonatige Speicherung willkürlich sei und tief in die Grundrechte eingreife.",
+      "source_title": "Helge Limburg - Redebeitrag im Deutschen Bundestag - wahl.de",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Jan Krampe",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "Vergleicht die Debatte mit \"Und täglich grüßt das Murmeltier\" und lehnt die Vorratsdatenspeicherung als \"miese Idee\" ab. Er warnt vor der Datenflut und der Gefahr, dass KI menschliche Vorurteile reproduziere.",
+      "source_title": "Bundestag | IP-Adressspeicherung, Datenerhebung im Strafverfahren | 18.12.2026",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Sonja Eichwede",
+      "party": "SPD",
+      "found": false,
+      "statement": "Betont, dass das Internet kein rechtsfreier Raum sei und die Abwägung zwischen Sicherheit und Freiheit neu getroffen werden müsse. Sie verteidigt den Gesetzentwurf als verhältnismäßig und grundrechtsschonend.",
+      "source_title": "IP-Adressspeicherung: Ermittlungen stärken, Freifunk erhalten - SPD-Bundestagsfraktion",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Boris Rhein",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Bezeichnet den Tag als gut für potenzielle Opfer, insbesondere Kinder, und schlecht für Kriminelle. Er erklärt, dass Deutschland mit diesem Gesetz ein wirksames Instrument gegen Kinderpornografie beschließe und kritisiert die Ablehnung als Bankrotterklärung.",
+      "source_title": "Rhein bezeichnet Bundestagsbeschluss zur IP-Adressspeicherung als Meilenstein für mehr Kinderschutz | MKK-Echo",
+      "url": "https://mkk-echo.de/rhein-bezeichnet-bundestagsbeschluss-zur-ip-adressspeicherung-als-meilenstein-fuer-mehr-kinderschutz/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Thomas Fetsch",
+      "party": "AfD",
+      "found": false,
+      "statement": "Klagt, dass die Mär von der Ermittlung allein durch IP-Adressspeicherung erzählt werde, und fordert stattdessen eine bessere personelle und sachliche Ausstattung der Ermittlungsbehörden. Er kritisiert, dass das aktuelle Vorhaben an der Wesensidentität der Vorratsdatenspeicherung festhalte.",
+      "source_title": "Bundestag beschließt Speicherung von IP-Adressen - Die Tagespost",
+      "url": "N/A",
+      "platform": "Presse"
+    }
+  ]
+}
