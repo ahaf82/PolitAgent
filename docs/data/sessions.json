@@ -7,7 +7,7 @@
     "top": "ZP 33",
     "topic": "Bezahlbare Festtage – Entlastungsoffensive jetzt",
     "summary_path": "protocols/session_119/zp_33_aktuelle_stunde_bezahlbare_festtage.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_119/zp_33_aktuelle_stunde_bezahlbare_festtage_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=vl7XrRq_ilY",
     "processed_at": "2026-12-26T08:02:17.845525"
@@ -33,7 +33,7 @@
     "top": "SP 29",
     "topic": "Einführung einer IP-Adressspeicherung und Stärkung von Datenerhebungsbefugnissen im Strafverfahren",
     "summary_path": "protocols/session_119/sp_29_ip_address_retention_data_collection_in_criminal.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_119/sp_29_ip_address_retention_data_collection_in_criminal_documents.json",
     "speakers_path": "protocols/session_119/sp_29_ip_address_retention_data_collection_in_criminal_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=qtmc10czd2Q",
     "processed_at": "2026-12-24T08:02:51.154222"
@@ -46,7 +46,7 @@
     "top": "N/A",
     "topic": "119. Sitzung des Bundestages",
     "summary_path": "protocols/session_119/top_unknown_119_sitzung_des_bundestages_live.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_119/top_unknown_119_sitzung_des_bundestages_live_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=rPLGNf-W390",
     "processed_at": "2026-12-26T08:01:35.125595"
