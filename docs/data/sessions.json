@@ -47,7 +47,7 @@
     "topic": "119. Sitzung des Bundestages",
     "summary_path": "protocols/session_119/top_unknown_119_sitzung_des_bundestages_live.md",
     "documents_path": "protocols/session_119/top_unknown_119_sitzung_des_bundestages_live_documents.json",
-    "speakers_path": null,
+    "speakers_path": "protocols/session_119/top_unknown_119_sitzung_des_bundestages_live_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=rPLGNf-W390",
     "processed_at": "2026-12-26T08:01:35.125595"
   },

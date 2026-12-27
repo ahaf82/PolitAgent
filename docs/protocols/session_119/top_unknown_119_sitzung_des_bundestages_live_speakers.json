@@ -1,0 +1,122 @@
+{
+  "synthesis": "Die Debatte im Bundestag am 18. Dezember 2026 über die Einführung einer IP-Adressenspeicherung zeigte deutliche parteipolitische Gräben. Während die Koalitionsfraktionen SPD und CDU/CSU das Gesetz als notwendiges Werkzeug zur Kriminalitätsbekämpfung, insbesondere zum Schutz von Kindern, verteidigten, lehnten AfD und Die Linke es als unverhältnismäßigen Eingriff in Grundrechte und anlasslose Massenüberwachung ab. Bündnis 90/Die Grünen äußerten ebenfalls Bedenken bezüglich der Grundrechte, schlugen jedoch Alternativen vor. Externe Reaktionen spiegeln diese Positionen wider: Die SPD betont die Ausgewogenheit zwischen Sicherheit und Freiheit, die CDU/CSU hebt den Kinderschutz hervor, während die Opposition vor Missbrauch und Überwachung warnt.",
+  "sources": [
+    {
+      "name": "Carmen Wegge",
+      "party": "SPD",
+      "found": true,
+      "statement": "Sie verteidigt das Gesetz zur IP-Adressen-Speicherung, da es Ermittlern mehr Zeit gebe, Spuren zu verfolgen und betont den Schutz von Freifunk-Netzen sowie Berufsgeheimnisträgern. Sie hebt hervor, dass das Internet kein rechtsfreier Raum sei und eine Abwägung zwischen Sicherheit und Freiheit notwendig sei. Sie ist Teil des Verhandlungsteams zur IP-Adressspeicherung.",
+      "source_title": "SPD-Bundestagsfraktion; wahl.de; Abgeordnetenwatch; Tagesspiegel Background",
+      "url": "https://www.abgeordnetenwatch.de/profile/carmen-wegge",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Fabian Jacobi",
+      "party": "AfD",
+      "found": true,
+      "statement": "Er lehnt das Gesetz ab, kritisiert die anlasslose Massenspeicherung als massiven Grundrechtseingriff ohne hinreichenden Nutzen und warnt vor Justizfehlern durch überschätzte Beweiskraft der IP-Adresszuordnung. Er betont, dass Kriminelle sich leicht der Speicherung entziehen können.",
+      "source_title": "wahl.de; AfD-Fraktion im Deutschen Bundestag (YouTube)",
+      "url": "https://afdbundestag.de/abgeordnete/fabian-jacobi/",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Günter Krings",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Er bezeichnet das Gesetz als \"sehr guten Tag für die Sicherheit\" und betont den Schutz von Kindern vor sexuellem Missbrauch, da die IP-Adresse oft der einzige Ermittlungsansatz sei. Er kritisiert die Haltung der AfD und betont, dass Datenschutz nicht zum Täterschutz werden dürfe. Er setzt sich für eine dreimonatige Mindestspeicherung von IP-Adressen ein.",
+      "source_title": "CDU·CSU-Fraktion; Abgeordnetenwatch; CDU",
+      "url": "https://www.abgeordnetenwatch.de/profile/guenter-krings",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Lukas Benner",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Er äußert Bedenken hinsichtlich der Grundrechtseingriffe und des fehlenden Schutzes der Privatsphäre, kritisiert die dreimonatige Speicherfrist als willkürlich und schlägt eine Alternative in Form eines gezielten \"Quick-Freeze\"-Verfahrens unter Richtervorbehalt vor. Eine anlasslose IP-Speicherung überwacht unbescholtene Bürger.",
+      "source_title": "Abgeordnetenwatch; wahl.de",
+      "url": "https://www.abgeordnetenwatch.de/profile/lukas-benner",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Lukrez",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Die Fraktion lehnt die anlasslose Massenspeicherung ab und warnt vor Missbrauchspotenzial und Eingriffen in Grundrechte. Es wird argumentiert, dass das Gesetz weder mehr Sicherheit noch eine bessere Kriminalitätsbekämpfung erreiche und stattdessen in Prävention investiert werden sollte.",
+      "source_title": "Deutscher Bundestag (Protokoll)",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Katarina Barley",
+      "party": "SPD",
+      "found": true,
+      "statement": "Sie verteidigt das Gesetz als notwendiges Instrument zur Aufklärung schwerer Verbrechen wie Kindesmissbrauch und digitale Gewalt, das Sicherheit und Freiheit gleichermaßen berücksichtige. Sie betont, dass die IP-Adresse oft die einzige Spur zum Täter sei.",
+      "source_title": "Deutscher Bundestag (Protokoll)",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Reiner Gallert",
+      "party": "AfD",
+      "found": true,
+      "statement": "Er bekräftigt die Ablehnung des Gesetzes aufgrund gravierender Risiken für Bürgerrechte und verfassungsrechtlicher Bedenken. Er kritisiert die anlasslose Speicherung und die Begleitmaßnahmen. Er argumentiert, dass die anlasslose Speicherung aller IP-Adressen ein tiefster Grundrechtseingriff sei.",
+      "source_title": "Deutscher Bundestag (Protokoll); wahl.de",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Alexander Dobrindt",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Er verteidigt das Gesetz als \"Licht in digitale Schattenräume\", betont den Schutz von Opfern und die Notwendigkeit, Tätern ihre Tarnkappen zu nehmen. Er argumentiert, dass das Gesetz die Freiheit verteidige, indem es Kinder und Frauen schütze.",
+      "source_title": "Deutscher Bundestag (Protokoll)",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Boris Rhein",
+      "party": "CDU",
+      "found": true,
+      "statement": "Er begrüßt das Gesetz als \"guten Tag\" und \"wichtigstes und wirksamstes Werkzeug im Kampf gegen Kinderpornografie\". Er betont, dass Datenschutz kein Täter sein dürfe und Kinderschänder kein Recht auf Privatsphäre hätten. Er kritisiert die Ablehnung des Gesetzes durch die AfD und die fehlende Rechtsgrundlage für die Speicherung von IP-Adressen.",
+      "source_title": "Deutscher Bundestag (Protokoll); CDU",
+      "url": "N/A",
+      "platform": "Presse"
+    },
+    {
+      "name": "Helge Limburg",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Er kritisiert das Gesetz erneut als \"Gamechanger\", der nur Enttäuschung bringen werde, moniert die pauschale Speicherfrist von drei Monaten und die fehlende Begründung dafür. Er äußert Bedenken hinsichtlich der Datensicherheit und der Gefahr von Hackerangriffen. Er appelliert, das Gesetz abzulehnen.",
+      "source_title": "Abgeordnetenwatch; Deutscher Bundestag (Protokoll)",
+      "url": "https://www.abgeordnetenwatch.de/profile/helge-limburg",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Jan Korte",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Er lehnt die Vorratsdatenspeicherung ab und betont, dass mehr Daten nicht automatisch mehr Erkenntnisse oder Sicherheit bedeuteten. Er vergleicht die Debatte mit \"Täglich grüßt das Murmeltier\" und warnt vor Missbrauchspotenzial und Eingriffen in Grundrechte.",
+      "source_title": "Abgeordnetenwatch; Deutscher Bundestag (Protokoll)",
+      "url": "https://www.abgeordnetenwatch.de/profile/jan-korte",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Sonja Eichwede",
+      "party": "SPD",
+      "found": true,
+      "statement": "Sie betont, dass das Internet kein rechtsfreier Raum sei und die Abwägung zwischen Sicherheit und Freiheit neu getroffen werden müsse. Sie verteidigt die IP-Adressenspeicherung als notwendiges Instrument zur Strafverfolgung und hebt hervor, dass Berufsgeheimnisträger und Freifunk geschützt seien.",
+      "source_title": "SPD-Bundestagsfraktion; Abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/sonja-eichwede",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Thomas Seitz",
+      "party": "AfD",
+      "found": true,
+      "statement": "Er kritisiert die alleinige Fokussierung auf IP-Adressenspeicherung und fordert eine bessere personelle und sachliche Ausstattung der Ermittlungsbehörden. Er wiederholt die historische Ablehnung der Vorratsdatenspeicherung durch Gerichte und kritisiert die geplante Sicherungsanordnung und die Speicherdauer von drei Monaten.",
+      "source_title": "Deutscher Bundestag (Protokoll); Abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/thomas-seitz",
+      "platform": "Abgeordnetenwatch"
+    }
+  ]
+}
