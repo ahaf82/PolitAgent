@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 20/XXXXX",
+      "title": "Gesetzentwurf der Bundesregierung zur Neuordnung der Pflegeversicherung",
+      "url": "N/A",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Antrag der Fraktion der AfD: Sofortige Rücknahme der geplanten Kürzungen bei der Verhinderungspflege und dem Entlastungsbetrag und stattdessen eine echte Reform zur Stärkung pflegender Angehöriger und zur Finanzierung der Pflege",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Antrag"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": false,
+    "decision_text": "Die Debatte zur Neuordnung der Pflegeversicherung fand am 14. Dezember 2026 statt. Es wurde ein Gesetzentwurf der Bundesregierung sowie Anträge der AfD und der Grünen beraten. Eine namentliche Abstimmung fand nicht statt, und das Protokoll impliziert, dass die Vorlage zur weiteren Beratung an die Ausschüsse überwiesen wurde, ohne dass ein endgültiger Beschluss in dieser Sitzung gefasst wurde.",
+    "official_voting_url": "N/A",
+    "overall_result": null,
+    "faction_results": []
+  }
+}
