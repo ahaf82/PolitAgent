@@ -1,0 +1,95 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 21/9866",
+      "title": "Entwurf eines Gesetzes über die Polizei beim Deutschen Bundestag (Bundestagspolizeigesetz – BTPolG)",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F9866&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/3051",
+      "title": "Entwurf eines Gesetzes zur Modernisierung des Bundespolizeigesetzes",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F3051&rows=25",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/6990",
+      "title": "Beschlussempfehlung und Bericht des Innenausschusses (4. Ausschuss) a) zu dem Gesetzentwurf der Bundesregierung – Drucksache 21/3051 – Entwurf eines Gesetzes zur Modernisierung des Bundespolizeigesetzes",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F6990&rows=25",
+      "type": "Beschlussempfehlung"
+    },
+    {
+      "number": "Drucksache 21/3306",
+      "title": "Antrag der Abgeordneten Clara Bünger, Anne-Mieke Bremer, Katrin Fey, weiterer Abgeordneter und der Fraktion Die Linke – Bundespolizei rechtsstaatlich modernisieren – Menschenrechte in Vollzugspraxis und Ausbildung stärken",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F3306&rows=25",
+      "type": "Antrag"
+    },
+    {
+      "number": "Drucksache 20/14247",
+      "title": "Entwurf eines Gesetzes über die Polizei beim Deutschen Bundestag (BundestagspolizeiG - BTPolG)",
+      "url": "https://dserver.bundestag.de/btd/20/142/2014247.pdf",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/6850",
+      "title": "Unterrichtung durch den Polizeibeauftragten des Bundes beim Deutschen Bundestag",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F6850&rows=25",
+      "type": "Unterrichtung"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Bundestag hat am 17. Dezember 2026 in dritter Beratung das Gesetz über die Polizei beim Deutschen Bundestag (Bundestagspolizeigesetz) in der Fassung der Beschlussempfehlung des Innenausschusses (Drucksache 21/9866) angenommen. Ziel des Gesetzes ist die Schaffung einer eigenständigen Rechtsgrundlage für die Bundestagspolizei.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung?id=770040",
+    "overall_result": {
+      "ja": 322,
+      "nein": 134,
+      "enthaltung": 118,
+      "nicht_abgegeben": 56
+    },
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 207,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 1
+      },
+      {
+        "faction": "SPD",
+        "ja": 115,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 5
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 3,
+        "enthaltung": 117,
+        "nicht_abgegeben": 30
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 76,
+        "enthaltung": 0,
+        "nicht_abgegeben": 9
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 55,
+        "enthaltung": 0,
+        "nicht_abgegeben": 9
+      },
+      {
+        "faction": "Fraktionslos",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 1,
+        "nicht_abgegeben": 2
+      }
+    ]
+  }
+}
