@@ -1,0 +1,59 @@
+{
+  "synthesis": "Außerhalb des Bundestages äußerten sich die identifizierten Abgeordneten primär im Rahmen der Debatte selbst und zeigten hier ihre unterschiedlichen Positionen zum Gesetz über einen Bundesopferbeauftragten auf. Johannes Fechner (SPD) betonte die Notwendigkeit des Amtes zur Unterstützung von Terroropfern und zur Sicherstellung ihrer Rechte [5]. Stefan Möller (AfD) kritisierte das Gesetz als unzureichend zur Ursachenbekämpfung von Terrorismus und als überteuert [23]. Axel Müller (CDU/CSU) verwies auf die Bedeutung des Gesetzes als staatliches Schutzversprechen [20]. Helge Limburg (Bündnis 90/Die Grünen) bemängelte das Verfahren und die fehlende Ambition des Gesetzesentwurfs [16, 20]. Ferat Koçak (Die Linke) hob die Notwendigkeit der Unterstützung für Opfer rassistischer und rechter Gewalt hervor [20]. Christian Moser (CDU/CSU) unterstrich die symbolische Bedeutung des Gesetzes für die Wahrnehmung des Opferleids durch den Staat [20].",
+  "sources": [
+    {
+      "name": "Dr. Johannes Fechner",
+      "party": "SPD",
+      "found": true,
+      "statement": "Erörtert die Bedeutung des Gesetzes für Opfer und Angehörige terroristischer und extremistischer Straftaten und betont, dass der Bundesopferbeauftragte ein zentraler Ansprechpartner für Hilfe und Unterstützung sein soll. Die Schaffung des Amtes wird als klares Zeichen des Staates gesehen, die Opfer nicht allein zu lassen.",
+      "source_title": "Unterstützung für Terroropfer dauerhaft sichern | SPD-Bundestagsfraktion",
+      "url": "https://www.spdfraktion.de/presse/pressemitteilungen/unterstuetzung-terroropfer-dauerhaft-sichern",
+      "platform": "Presse"
+    },
+    {
+      "name": "Stefan Möller",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisiert die Euphorie bezüglich des Gesetzes, da es die Ursachen von Terror nicht bekämpfe. Er bezeichnet die Aufgaben des Beauftragten für über eine Million Euro jährlich als \"Luftnummer\" und bemängelt, dass keine neuen materiellen Ansprüche geschaffen werden.",
+      "source_title": "06 Stefan Möller AfD Agenda Item 32 Federal Victims' Commissioner - YouTube",
+      "url": "https://www.youtube.com/watch?v=zP9NjZlb8Vw&t=04m25s",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Axel Müller",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Verweist auf die Bedeutung des Gesetzes als Reaktion auf Terroranschläge wie am Breitscheidplatz und betont, dass die gesetzliche Verankerung des Bundesopferbeauftragten das staatliche Schutzversprechen stärkt.",
+      "source_title": "Bundestag beschließt das Bundesopferbeauftragtengesetz - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-956826",
+      "platform": "Presse"
+    },
+    {
+      "name": "Helge Limburg",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Kritisiert das Verfahren, da keine Anhörung stattgefunden habe und der Gesetzentwurf als \"ambitionslos\" gilt. Er bemängelt, dass die Chance, den Beauftragten beim Bundestag anzusiedeln, verpasst wurde und ein Beirat fehle.",
+      "source_title": "Bundestag beschließt das Bundesopferbeauftragtengesetz - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-956826",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ferat Koçak",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Schildert Beispiele von Opfern rechter und rassistischer Gewalt, die jahrelang um Anerkennung kämpfen mussten. Er fordert Unterstützung unabhängig von der staatlichen Einstufung der Tat und unbürokratische Entschädigungen.",
+      "source_title": "Bundestag beschließt das Bundesopferbeauftragtengesetz - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-956826",
+      "platform": "Presse"
+    },
+    {
+      "name": "Christian Moser",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betont die Bedeutung der gesetzlichen Verankerung des Bundesopferbeauftragten als Zeichen, dass das Leid der Opfer wahrgenommen wird und der Staat nicht gleichgültig ist. Er hebt hervor, dass das Amt erstmals eine gesetzliche Grundlage erhält.",
+      "source_title": "Bundestag beschließt das Bundesopferbeauftragtengesetz - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-956826",
+      "platform": "Presse"
+    }
+  ]
+}

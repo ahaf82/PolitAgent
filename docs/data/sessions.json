@@ -59,8 +59,8 @@
     "top": "32",
     "topic": "Gesetz über eine Beauftragte oder einen Beauftragten der Bundesregierung für die Anliegen von Betroffenen von terroristischen Straftaten im Inland",
     "summary_path": "protocols/session_119/32_federal_victims_commissioner_act.md",
-    "documents_path": null,
-    "speakers_path": null,
+    "documents_path": "protocols/session_119/32_federal_victims_commissioner_act_documents.json",
+    "speakers_path": "protocols/session_119/32_federal_victims_commissioner_act_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=zP9NjZlb8Vw",
     "processed_at": "2026-12-25T08:04:44.040791"
   },
