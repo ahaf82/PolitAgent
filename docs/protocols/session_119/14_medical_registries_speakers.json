@@ -1,0 +1,68 @@
+{
+  "synthesis": "Die Debatte über das Medizinregistergesetz im Deutschen Bundestag im Dezember 2026 zeigte unterschiedliche Positionen. Während die Koalitionsfraktionen von CDU/CSU und SPD die Chancen für medizinischen Fortschritt, insbesondere bei seltenen Erkrankungen, betonten und die Schaffung eines einheitlichen Rechtsrahmens lobten, äußerten Oppositionsfraktionen wie die AfD und Die Linke Bedenken hinsichtlich des Datenschutzes und der möglichen kommerziellen Nutzung von Patientendaten. Die Grünen unterstützten das Gesetz grundsätzlich, kritisierten aber verpasste Gelegenheiten zur Stärkung der Patientenrechte. Externe Äußerungen der Abgeordneten spiegeln diese Debatten wider, wobei die AfD auf Datenschutzrisiken und die Linke auf die Aushebelung von DSGVO-Rechten hinwies, während SPD- und CDU/CSU-Abgeordnete den Nutzen für Forschung und Patientenversorgung hervorhoben. Einzelne Abgeordnete wie Dr. Michael Kaufmann (AfD) brachten spezifische Anträge zur Mortalitätsstatistik und zur Offenlegung von Rohdaten klinischer Prüfungen ein, die jedoch abgelehnt wurden. Die Debatte verdeutlichte die Spannung zwischen dem Wunsch nach Datennutzung für medizinischen Fortschritt und dem Schutz individueller Patientendaten.",
+  "sources": [
+    {
+      "name": "Nora Seitz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betonte die Bedeutung des Datenschutzes im Kontext der medizinischen Register und lobte das Gesetz für die Schaffung eines einheitlichen Rechtsrahmens, die Reduzierung bürokratischen Aufwands und die Gewährleistung von Datenschutz und Datensicherheit. Sie hob hervor, dass Datenschutz kein Hemmschuh für medizinischen Fortschritt sein dürfe.",
+      "source_title": "Bundestag beschließt Medizinregistergesetz – Deutsches Ärzteblatt",
+      "url": "https://www.aerzteblatt.de/news/bundestag-beschliesst-medizinregistergesetz-9e67c079-0c67-44ac-bcaa-493b3794a25e",
+      "platform": "Presse"
+    },
+    {
+      "name": "Joachim Bloch",
+      "party": "AfD",
+      "found": true,
+      "statement": "Kritisierte den Gesetzentwurf für die Weitergabe von Patientendaten und das Widerspruchsmodell anstelle einer aktiven Einwilligungslösung. Er äußerte Bedenken hinsichtlich des Datenschutzrisikos und der möglichen kommerziellen Nutzung von Daten und forderte eine Gesetzgebung basierend auf freiwilliger Zustimmung und Zweckbindung.",
+      "source_title": "10 Joachim Bloch AfD AGENDA ITEM 14 Medical Registers - YouTube",
+      "url": "https://www.youtube.com/watch?v=kW7t8C3bA9M",
+      "platform": "Social Media"
+    },
+    {
+      "name": "Matthias David Mieves",
+      "party": "SPD",
+      "found": true,
+      "statement": "Betonte die Bedeutung des Gesetzes für Menschen mit seltenen Erkrankungen und hob hervor, dass Register helfen, Ursachen, Therapien und Nebenwirkungen besser zu verstehen. Er verwies auf die über vier Millionen Menschen in Deutschland, die an seltenen Erkrankungen leiden und für die das Gesetz ein Fortschritt sei.",
+      "source_title": "“A good day for people with rare diseases”: Bundestag passes Medical Registry Act",
+      "url": "https://elhks.de/en/medical-registry-act-rare-diseases/",
+      "platform": "Presse"
+    },
+    {
+      "name": "Linda Heitmann",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "Bezeichnete das Gesetz als sinnvoll, kritisierte jedoch, dass die Koalition die Chance verpasst habe, Patientenrechte und -sicherheit weiter zu stärken. Sie bemängelte die Nichtumsetzung von Vorschlägen wie einer zentralen Vertrauensstelle und einem sichereren Pseudonymisierungsverfahren.",
+      "source_title": "Linda Heitmann MdB Bündnis90/Die Grünen",
+      "url": "N/A",
+      "platform": "Website"
+    },
+    {
+      "name": "Stella Merendino",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Kritisierte, dass das Gesetz Rechte aus der DSGVO ausheble, indem es die Folgen zurückgezogener Zustimmung einschränke und Bedenken hinsichtlich Speicherfristen, Datenverknüpfungen und KI-Nutzung äußerte. Sie warf der Koalition vor, ein kommerzialisiertes Geschäftsmodell auf Kosten der Versicherten zu schaffen.",
+      "source_title": "Stella Merendino - Wikipedia",
+      "url": "https://elhks.de/en/medical-registry-act-rare-diseases/",
+      "platform": "Website"
+    },
+    {
+      "name": "Dr. Hendrik Streeck",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Unterstrich die Bedeutung von Daten für medizinischen Fortschritt und Behandlungserfolg und lobte das Gesetz für die Schaffung eines gemeinsamen Rechtsrahmens und eines Zentrums für Medizinregister. Er betonte, dass Register mit hohen Anforderungen an Datenschutz und Datensicherheit qualifiziert werden müssten.",
+      "source_title": "Bundestag beschließt Medizinregistergesetz – Deutsches Ärzteblatt",
+      "url": "https://www.aerzteblatt.de/news/bundestag-beschliesst-medizinregistergesetz-9e67c079-0c67-44ac-bcaa-493b3794a25e",
+      "platform": "Presse"
+    },
+    {
+      "name": "Dr. Michael Kaufmann",
+      "party": "AfD",
+      "found": true,
+      "statement": "Bemängelte das Fehlen eines umfassenden Forschungsdatengesetzes und die Überschneidungen mehrerer Gesetzesvorhaben. Er kritisierte, dass der Zugang zu Rohdaten aus Zulassungsstudien nicht geregelt sei, was für unabhängige Überprüfungen notwendig sei, und forderte die Bereitstellung anonymisierter Rohdaten für die medizinische Forschung.",
+      "source_title": "Bundestag beschließt Stärkung von Medizinregistern",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-medizinregister-1244640",
+      "platform": "Presse"
+    }
+  ]
+}
