@@ -1,0 +1,122 @@
+{
+  "synthesis": "Die externen Stellungnahmen der identifizierten Abgeordneten zum Thema 'Bezahlbare Festtage – Entlastungsoffensive jetzt' spiegeln die im Bundestag geführte Debatte wider. Die Linke fordert umfassende staatliche Hilfen wie ein Energiegeld und Mietpreisdeckel, während die CDU/CSU auf Leistung und Stärkung von Unternehmen setzt und Kritik an „sozialistischen“ Ansätzen übt. Die AfD betont Steuersenkungen und die Beendigung der Energiewende, während die SPD gezielte Entlastungen wie eine Mehrwertsteuersenkung auf Grundnahrungsmittel vorschlägt. Die Grünen fordern ebenfalls gezielte Hilfen und kritisieren die aktuelle Energiepolitik.",
+  "sources": [
+    {
+      "name": "Janine Wissler",
+      "party": "Die Linke",
+      "found": true,
+      "statement": "Janine Wissler vertritt die Positionen ihrer Partei, die Sofortmaßnahmen wie ein Energiegeld, einen bundesweiten Mietendeckel und die Abschöpfung von Krisengewinnen fordert. Sie betont die Notwendigkeit höherer Löhne und einer Vermögensteuer.",
+      "source_title": "Fragen und Antworten bei Abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/janine-wissler/fragen-antworten",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Olav Gutting",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Steffen Kotré",
+      "party": "AfD",
+      "found": true,
+      "statement": "Steffen Kotré kritisiert die aktuelle Politik als Ursache für hohe Kosten und fordert eine Beendigung der Energiewende sowie Steuersenkungen. Er betont die Bedeutung von Leistung und Marktwirtschaft.",
+      "source_title": "Fragen und Antworten bei Abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/steffen-kotre/fragen-antworten",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Sebastian Roloff",
+      "party": "SPD",
+      "found": false,
+      "statement": "Sebastian Roloff betont die Notwendigkeit, die Kaufkraft zu stärken und setzt sich für Maßnahmen wie die Senkung der Mehrwertsteuer auf Grundnahrungsmittel und einen 'Deutschlandkorb' ein. Er hebt gestiegene Reallöhne und den Nutzen des Mindestlohns hervor.",
+      "source_title": "Profil bei abgeordnetenwatch",
+      "url": "N/A",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Michael Kellner",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Matthias Hiller",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Marcel Queckemeyer",
+      "party": "AfD",
+      "found": true,
+      "statement": "Marcel Queckemeyer kritisiert die hohe Steuerlast und fordert die Abschaffung der CO2-Abgabe sowie Steuersenkungen. Er tritt für staatliche Sparmaßnahmen ein und kritisiert die Politik der Linken und der Regierung.",
+      "source_title": "Profil bei abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/marcel-queckemeyer",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Jürgen Coße",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Ricarda Lang",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Cansin Köktürk",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Florian Dorn",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Christian Douglas",
+      "party": "AfD",
+      "found": true,
+      "statement": "Christian Douglas kritisiert die Linke und bestreitet, dass die AfD für staatlich finanzierte Entlastungen sei. Er sieht die Ursache hoher Kosten in staatlichen Abgaben wie der Energiesteuer und CO2-Abgabe.",
+      "source_title": "Fragen und Antworten bei Abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de/profile/christian-douglas/fragen-antworten",
+      "platform": "Abgeordnetenwatch"
+    },
+    {
+      "name": "Georg Günther",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

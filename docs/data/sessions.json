@@ -8,7 +8,7 @@
     "topic": "Bezahlbare Festtage – Entlastungsoffensive jetzt",
     "summary_path": "protocols/session_119/zp_33_aktuelle_stunde_bezahlbare_festtage.md",
     "documents_path": "protocols/session_119/zp_33_aktuelle_stunde_bezahlbare_festtage_documents.json",
-    "speakers_path": null,
+    "speakers_path": "protocols/session_119/zp_33_aktuelle_stunde_bezahlbare_festtage_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=vl7XrRq_ilY",
     "processed_at": "2026-12-26T08:02:17.845525"
   },
@@ -5621,7 +5621,7 @@
     "top": "15",
     "topic": "Finanzierung von Autobahnen und Bundesfernstraßen",
     "summary_path": "protocols/session_118/15_118th_session_of_12_17_2026_agenda_item_15_financi.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_118/15_118th_session_of_12_17_2026_agenda_item_15_financi_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=gDNdXYEdBaI",
     "processed_at": "2026-12-23T08:01:20.524284"
@@ -5699,7 +5699,7 @@
     "top": "N/A",
     "topic": "Gesundheitswesen",
     "summary_path": "protocols/session_117/top_unknown_item_6_healthcare.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_117/top_unknown_item_6_healthcare_documents.json",
     "speakers_path": "protocols/session_117/top_unknown_item_6_healthcare_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=xPLiBd7zV1s",
     "processed_at": "2026-12-19T08:02:19.707528"
