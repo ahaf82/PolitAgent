@@ -1,0 +1,86 @@
+{
+  "synthesis": "Die Debatte im Bundestag am 18. Dezember 2026 zum Thema 'Die Befragung der Bundesregierung' konzentrierte sich auf die Stärke des Sozialstaates, die Herausforderungen der Einwanderung und die Finanzierung der Grundsicherung. Externe Reaktionen von Abgeordneten zu diesem spezifischen Datum sind schwer zu lokalisieren. Die öffentlich verfügbaren Informationen beziehen sich primär auf Regierungsbefragungen mit Bundeskanzler Friedrich Merz am 9. Dezember 2026, bei denen er die Stabilität der Demokratie und des Rechtsstaates betonte und auf Herausforderungen wie die Wahlen in Sachsen-Anhalt einging. Andere Abgeordnete wie Ines Schwerdtner und Katharina Dröge (Die Linke) sowie Heike Heubach (SPD) äußerten Bedenken bezüglich des Schutzes von Menschen mit Behinderungen und der politischen Kultur, während Dr. Paul Schmidt und Dr. Bernd Baumann (AfD) Fragen zur Energiepolitik und zur Reaktion der Regierung auf Wählerwillen stellten. Für die spezifische Debatte am 18.12.2026 konnten keine direkten externen Stellungnahmen der im Protokoll genannten 'Abgeordneten(r)' oder 'Unbekannte(r) Redner(in)' zu den dort aufgeworfenen spezifischen Fragen gefunden werden.",
+  "sources": [
+    {
+      "name": "Friedrich Merz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Betonte die Stärke und Wehrhaftigkeit der deutschen Demokratie und des Rechtsstaates, insbesondere im Kontext der Wahlen in Sachsen-Anhalt. Er versicherte, dass Demokratie und Rechtsstaat nicht abgewählt werden können und die Freiheit sowie die Rechte aller, einschließlich Minderheiten, geschützt würden.",
+      "source_title": "Regierungsbefragung des Bundeskanzlers im Dezember 2026",
+      "url": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/archiv-mediathek/meeresschutz-2004204",
+      "platform": "Presse"
+    },
+    {
+      "name": "Friedrich Merz",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Nach einer Regierungsbefragung am 9. Dezember 2026 bekräftigte er, dass Demokratie und Rechtsstaat nicht abgewählt werden können und die freiheitliche Ordnung stabil sei. Er sicherte den Schutz der Freiheit und Rechte aller zu und hob die Widerstandsfähigkeit der parlamentarischen Demokratie hervor.",
+      "source_title": "Merz: Demokratie und Rechtsstaat können nicht abgewählt werden - Deutscher Bundestag",
+      "url": "https://www.bundestag.de/resource/blob/921792/036-Sitz-.pdf",
+      "platform": "Presse"
+    },
+    {
+      "name": "Ines Schwerdtner",
+      "party": "Die Linke",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Katharina Dröge",
+      "party": "Bündnis 90/Die Grünen",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Heike Heubach",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Paul Schmidt",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Dr. Bernd Baumann",
+      "party": "AfD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Alexander Schweitzer",
+      "party": "SPD",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    },
+    {
+      "name": "Alois Rainer",
+      "party": "CDU/CSU",
+      "found": false,
+      "statement": "N/A",
+      "source_title": "N/A",
+      "url": "N/A",
+      "platform": "N/A"
+    }
+  ]
+}

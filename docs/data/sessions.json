@@ -99,7 +99,7 @@
     "topic": "Die Befragung der Bundesregierung",
     "summary_path": "protocols/session_unknown/top_unknown_das_ist_das_format_befragung_der_bundesregierung.md",
     "documents_path": "protocols/session_unknown/top_unknown_das_ist_das_format_befragung_der_bundesregierung_documents.json",
-    "speakers_path": null,
+    "speakers_path": "protocols/session_unknown/top_unknown_das_ist_das_format_befragung_der_bundesregierung_speakers.json",
     "youtube_url": "https://www.youtube.com/watch?v=rWaoAFAM8Xw",
     "processed_at": "2026-12-26T08:00:41.255344"
   },
@@ -5608,7 +5608,7 @@
     "top": "16",
     "topic": "Ersatz des Abfallverbringungsgesetzes",
     "summary_path": "protocols/session_118/16_118th_session_from_12_17_2026_agenda_item_16_repla.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_118/16_118th_session_from_12_17_2026_agenda_item_16_repla_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=XOjv5Zzn_ro",
     "processed_at": "2026-12-24T08:02:08.859595"
@@ -5764,7 +5764,7 @@
     "top": "N/A",
     "topic": "Energiepolitik: Weiterentwicklung des Erneuerbare-Energien-Gesetzes und des Netzausbaus",
     "summary_path": "protocols/session_115/top_unknown_115th_session_from_12_10_2026_agenda_items_zp_5_11.md",
-    "documents_path": null,
+    "documents_path": "protocols/session_115/top_unknown_115th_session_from_12_10_2026_agenda_items_zp_5_11_documents.json",
     "speakers_path": null,
     "youtube_url": "https://www.youtube.com/watch?v=smf5c2VMKLo",
     "processed_at": "2026-12-13T08:03:13.702523"
