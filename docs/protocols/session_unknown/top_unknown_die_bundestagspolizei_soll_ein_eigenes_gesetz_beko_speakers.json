@@ -1,0 +1,50 @@
+{
+  "synthesis": "Die Debatte zur Schaffung eines eigenen Gesetzes für die Bundestagspolizei am 18.12.2026 brachte gemeinsame Initiativen von CDU/CSU, SPD und Bündnis 90/Die Grünen hervor, die eine Modernisierung und Erweiterung der Befugnisse der Bundestagspolizei anstrebten. Externe Stellungnahmen zeigen, dass die Grünen das Gesetz als überfällig und notwendig für die Absicherung des Parlaments erachten, während die CDU/CSU und SPD eine solide und rechtssichere Grundlage betonen. Die AfD äußerte Bedenken und kritisierte ähnliche Gesetzesvorhaben als verfassungswidrig und als Angriff auf ihre Partei. Die FDP äußerte sich zurückhaltend und forderte eine genaue Prüfung einzelner Punkte, insbesondere im Hinblick auf unklare Rechtsbegriffe und Freiheitsrechte.",
+  "sources": [
+    {
+      "name": "Irene Mihalic",
+      "party": "Bündnis 90/Die Grünen",
+      "found": true,
+      "statement": "Irene Mihalic von den Grünen bezeichnete das Gesetz als überfällig und betonte die Notwendigkeit moderner, rechtsstaatlicher Grundlagen für die Bundestagspolizei, insbesondere im Hinblick auf Bedrohungen wie den \"Sturm auf den Reichstag\".",
+      "source_title": "Polizei beim Deutschen Bundestag : Eigenes Gesetz für die eigene Polizei",
+      "url": "https://www.bundestag.de/resource/blob/976404/Stellungnahme_SV_Timm_Fuchs_Kommunale_Spitzenverbaende.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "Dorothee Martin",
+      "party": "SPD",
+      "found": true,
+      "statement": "Dorothee Martin von der SPD erklärte, dass das Gesetz der Parlamentspolizei Rechts- und Handlungssicherheit geben und eine bessere Überprüfung von Zugangsberechtigten ermöglichen solle, auch unter Einbeziehung von Verfassungsschutz-Erkenntnissen bei Verdachtsfällen.",
+      "source_title": "Polizei beim Deutschen Bundestag : Eigenes Gesetz für die eigene Polizei",
+      "url": "https://www.bundestag.de/resource/blob/976404/Stellungnahme_SV_Timm_Fuchs_Kommunale_Spitzenverbaende.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "Michael Breilmann",
+      "party": "CDU/CSU",
+      "found": true,
+      "statement": "Michael Breilmann von der CDU zeigte sich offen für gesetzliche Regelungen, betonte jedoch die Notwendigkeit juristischer Wasserdichtigkeit und die Beachtung der Freiheit des Abgeordnetenmandats, wobei er eine solide und rechtssichere Lösung anstrebte.",
+      "source_title": "Polizei beim Deutschen Bundestag : Eigenes Gesetz für die eigene Polizei",
+      "url": "https://www.bundestag.de/resource/blob/976404/Stellungnahme_SV_Timm_Fuchs_Kommunale_Spitzenverbaende.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "Stephan Brandner",
+      "party": "AfD",
+      "found": true,
+      "statement": "Stephan Brandner von der AfD kritisierte das Gesetz als \"verfassungswidrig\" und als \"weiteren Frontalangriff\" auf seine Partei, mit dem Versuch, das Grundgesetz \"zu filetieren\".",
+      "source_title": "Polizei beim Deutschen Bundestag : Eigenes Gesetz für die eigene Polizei",
+      "url": "https://www.bundestag.de/resource/blob/976404/Stellungnahme_SV_Timm_Fuchs_Kommunale_Spitzenverbaende.pdf",
+      "platform": "Website"
+    },
+    {
+      "name": "Manuel Höferlin",
+      "party": "FDP",
+      "found": true,
+      "statement": "Manuel Höferlin von der FDP verwies auf \"äußere Bedrohungen, aber auch Bedrohungen aus dem Inneren des Hauses\" und hielt eine rechtliche Grundlage für \"höchste Zeit\", mahnte aber eine genaue Prüfung \"unklarer Rechtsbegriffe\" an.",
+      "source_title": "Polizei beim Deutschen Bundestag : Eigenes Gesetz für die eigene Polizei",
+      "url": "https://www.bundestag.de/resource/blob/976404/Stellungnahme_SV_Timm_Fuchs_Kommunale_Spitzenverbaende.pdf",
+      "platform": "Website"
+    }
+  ]
+}
