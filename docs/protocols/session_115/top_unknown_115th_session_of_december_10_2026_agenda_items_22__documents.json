@@ -1,0 +1,66 @@
+{
+  "documents": [
+    {
+      "number": "Drucksache 20/XXXXX",
+      "title": "Gesetzentwurf der Bundesregierung: Entwurf eines Gesetzes zur Änderung des Wärmeplanungsgesetzes und des Energiewirtschaftsgesetzes zur Umsetzung der europäischen Gas- und Wasserstoff-Binnenmarktrichtlinie",
+      "url": "N/A",
+      "type": "Gesetzentwurf"
+    },
+    {
+      "number": "Drucksache 21/4463",
+      "title": "Gesetzentwurf der Bundesregierung zur Änderung des Wärmeplanungsgesetzes und des Energiewirtschaftsgesetzes zur Umsetzung der europäischen Gas- und Wasserstoff-Binnenmarktrichtlinie",
+      "url": "https://dip.bundestag.de/suche?term=Drucksache%2021%2F4463&rows=25",
+      "type": "Gesetzentwurf"
+    }
+  ],
+  "voting": {
+    "has_namentliche_abstimmung": true,
+    "decision_text": "Der Gesetzentwurf zur Änderung des Wärmeplanungsgesetzes wurde mit den Stimmen der Union und SPD angenommen. Der Gesetzentwurf zur Umsetzung des europäischen Gas- und Wasserstoff-Binnenmarktpakets wurde ebenfalls mit den Stimmen der Union und SPD angenommen.",
+    "official_voting_url": "https://www.bundestag.de/abstimmung",
+    "overall_result": null,
+    "faction_results": [
+      {
+        "faction": "CDU/CSU",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "SPD",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Bündnis 90/Die Grünen",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "FDP",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "AfD",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      },
+      {
+        "faction": "Die Linke",
+        "ja": 0,
+        "nein": 0,
+        "enthaltung": 0,
+        "nicht_abgegeben": 0
+      }
+    ]
+  }
+}
